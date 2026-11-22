@@ -157,3 +157,6 @@ Rules for Flow:
 For Instagram draft, build and revise runs, load the `tarot-post-craft` skill and follow it for the hook, slides and caption. If it isn't installed, carry on without it and say so in Run Log. This file still wins over that skill.
 
 Where the hook is new, put the two hooks not chosen in Run Log so Rajat can swap one in.
+
+## 9. Bottom image label on Google posts (Rajat, 22 Nov 2026)
+Rajat on the 23/25/27 Nov drafts: "I don't like the second statement at bottom for any of these. Remove them or keep them simple like 'ask charu'." Default the bottom pill on Google images to "Ask Charu." Don't write a second sentence there (e.g. "Clarity first, then the move.", "A fresh start can be gentle.", "Talk it through here first."). The hook question at the top stays.
