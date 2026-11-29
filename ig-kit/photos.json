@@ -1,158 +1,194 @@
 {
- "_rules": "Text-free photos only. Gemini's small visible mark is allowed (Rajat, 2 Nov 2026): never crop, cover or remove it, and keep slide text clear of it. No unnatural shimmer or glow. Add new photos as <name>.jpg plus an entry here. Never reuse a photo used in the last 4 posts (check 'Photos Used' in Notion).",
- "family": {
-  "tags": [
-   "festival",
-   "family",
-   "diwali",
-   "evening",
-   "warm"
-  ],
-  "desc": "Indian family gathering in a lit living room, festival evening",
-  "use": "hook"
- },
- "kitchen": {
-  "tags": [
-   "work",
-   "home",
-   "overwhelm",
-   "woman",
-   "festival"
-  ],
-  "desc": "Woman juggling laptop and kitchen work during festive prep",
-  "use": "hook"
- },
- "balcony": {
-  "tags": [
-   "calm",
-   "evening",
-   "diya",
-   "woman",
-   "reflection"
-  ],
-  "desc": "Woman on a balcony at dusk with diyas",
-  "use": "message"
- },
- "diya": {
-  "tags": [
-   "diya",
-   "light",
-   "festival",
-   "calm",
-   "close-up"
-  ],
-  "desc": "Close-up of a lit diya, dark background",
-  "use": "message"
- },
- "bedroom-night": {
-  "tags": [
-   "night",
-   "2am",
-   "anxiety",
-   "bed",
-   "phone",
-   "woman"
-  ],
-  "desc": "Woman awake in bed at night, phone glow",
-  "use": "hook"
- },
- "hands-velvet": {
-  "tags": [
-   "tarot",
-   "hands",
-   "velvet",
-   "daylight",
-   "reading"
-  ],
-  "desc": "Hands laying tarot cards on dark green velvet",
-  "use": "message"
- },
- "window-chai": {
-  "tags": [
-   "calm",
-   "morning",
-   "home",
-   "woman",
-   "relief",
-   "hope",
-   "chai"
-  ],
-  "desc": "Woman by a sunlit window with chai and plants, quiet relief, face turned away",
-  "use": "hook"
- },
- "office-evening": {
-  "tags": [
-   "work",
-   "office",
-   "evening",
-   "woman",
-   "recognition",
-   "hope"
-  ],
-  "desc": "Woman at an office desk in golden evening light, closing her laptop with a small smile",
-  "use": "hook"
- },
- "wedding-mithai": {
-  "tags": [
-   "wedding",
-   "family",
-   "aunt",
-   "evening",
-   "woman",
-   "relatives",
-   "mithai",
-   "log-kya-kahenge"
-  ],
-  "desc": "Woman in a green saree with a plate of mithai, talking to an older aunt at a wedding function. Google Flow, Nano Banana 2.1. Visible mark bottom right",
-  "use": "hook"
- },
- "wedding-terrace": {
-  "tags": [
-   "wedding",
-   "woman",
-   "dusk",
-   "calm",
-   "alone",
-   "log-kya-kahenge"
-  ],
-  "desc": "Woman in a saree at a wedding terrace railing at dusk, hall lit behind her. Google Flow, Nano Banana 2.1. Visible mark bottom right",
-  "use": "message"
- },
- "chai-hands": {
-  "tags": [
-   "family",
-   "mother",
-   "hands",
-   "chai",
-   "tender",
-   "daylight",
-   "no-faces"
-  ],
-  "desc": "A younger hand resting on an older hand on a wooden table with two cups of chai, no faces. Google Flow, Nano Banana 2.1. Visible mark bottom right",
-  "use": "message"
- },
- "friend-sangeet": {
-  "tags": [
-   "wedding",
-   "friend",
-   "woman",
-   "alone",
-   "evening",
-   "log-kya-kahenge"
-  ],
-  "desc": "Woman in a teal lehenga with a small plate, a little apart from friends around the bride at a sangeet. Google Flow, Nano Banana 2.1. Visible mark bottom right",
-  "use": "hook"
- },
- "friend-dupatta": {
-  "tags": [
-   "wedding",
-   "friend",
-   "bride",
-   "home",
-   "daylight",
-   "tender"
-  ],
-  "desc": "Friend in a teal lehenga gently adjusts a bride's red dupatta in a bright cream room, bride seen from behind. Google Flow, Nano Banana 2.1. Visible mark bottom right",
-  "use": "message"
- }
+  "_rules": "Text-free photos only. Gemini's small visible mark is allowed (Rajat, 2 Nov 2026): never crop, cover or remove it, and keep slide text clear of it. No unnatural shimmer or glow. Add new photos as <name>.jpg plus an entry here. Never reuse a photo used in the last 4 posts (check 'Photos Used' in Notion).",
+  "family": {
+    "tags": [
+      "festival",
+      "family",
+      "diwali",
+      "evening",
+      "warm"
+    ],
+    "desc": "Indian family gathering in a lit living room, festival evening",
+    "use": "hook"
+  },
+  "kitchen": {
+    "tags": [
+      "work",
+      "home",
+      "overwhelm",
+      "woman",
+      "festival"
+    ],
+    "desc": "Woman juggling laptop and kitchen work during festive prep",
+    "use": "hook"
+  },
+  "balcony": {
+    "tags": [
+      "calm",
+      "evening",
+      "diya",
+      "woman",
+      "reflection"
+    ],
+    "desc": "Woman on a balcony at dusk with diyas",
+    "use": "message"
+  },
+  "diya": {
+    "tags": [
+      "diya",
+      "light",
+      "festival",
+      "calm",
+      "close-up"
+    ],
+    "desc": "Close-up of a lit diya, dark background",
+    "use": "message"
+  },
+  "bedroom-night": {
+    "tags": [
+      "night",
+      "2am",
+      "anxiety",
+      "bed",
+      "phone",
+      "woman"
+    ],
+    "desc": "Woman awake in bed at night, phone glow",
+    "use": "hook"
+  },
+  "hands-velvet": {
+    "tags": [
+      "tarot",
+      "hands",
+      "velvet",
+      "daylight",
+      "reading"
+    ],
+    "desc": "Hands laying tarot cards on dark green velvet",
+    "use": "message"
+  },
+  "window-chai": {
+    "tags": [
+      "calm",
+      "morning",
+      "home",
+      "woman",
+      "relief",
+      "hope",
+      "chai"
+    ],
+    "desc": "Woman by a sunlit window with chai and plants, quiet relief, face turned away",
+    "use": "hook"
+  },
+  "office-evening": {
+    "tags": [
+      "work",
+      "office",
+      "evening",
+      "woman",
+      "recognition",
+      "hope"
+    ],
+    "desc": "Woman at an office desk in golden evening light, closing her laptop with a small smile",
+    "use": "hook"
+  },
+  "wedding-mithai": {
+    "tags": [
+      "wedding",
+      "family",
+      "aunt",
+      "evening",
+      "woman",
+      "relatives",
+      "mithai",
+      "log-kya-kahenge"
+    ],
+    "desc": "Woman in a green saree with a plate of mithai, talking to an older aunt at a wedding function. Google Flow, Nano Banana 2.1. Visible mark bottom right",
+    "use": "hook"
+  },
+  "wedding-terrace": {
+    "tags": [
+      "wedding",
+      "woman",
+      "dusk",
+      "calm",
+      "alone",
+      "log-kya-kahenge"
+    ],
+    "desc": "Woman in a saree at a wedding terrace railing at dusk, hall lit behind her. Google Flow, Nano Banana 2.1. Visible mark bottom right",
+    "use": "message"
+  },
+  "chai-hands": {
+    "tags": [
+      "family",
+      "mother",
+      "hands",
+      "chai",
+      "tender",
+      "daylight",
+      "no-faces"
+    ],
+    "desc": "A younger hand resting on an older hand on a wooden table with two cups of chai, no faces. Google Flow, Nano Banana 2.1. Visible mark bottom right",
+    "use": "message"
+  },
+  "friend-sangeet": {
+    "tags": [
+      "wedding",
+      "friend",
+      "woman",
+      "alone",
+      "evening",
+      "log-kya-kahenge"
+    ],
+    "desc": "Woman in a teal lehenga with a small plate, a little apart from friends around the bride at a sangeet. Google Flow, Nano Banana 2.1. Visible mark bottom right",
+    "use": "hook"
+  },
+  "friend-dupatta": {
+    "tags": [
+      "wedding",
+      "friend",
+      "bride",
+      "home",
+      "daylight",
+      "tender"
+    ],
+    "desc": "Friend in a teal lehenga gently adjusts a bride's red dupatta in a bright cream room, bride seen from behind. Google Flow, Nano Banana 2.1. Visible mark bottom right",
+    "use": "message"
+  },
+  "tara-google-night": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "night",
+      "marriage",
+      "phone",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Tara cross-legged on the sofa at night, speaking into her phone, cat watching. Subjects in the lower half. Flow original 864x1152.",
+    "use": "hook"
+  },
+  "tara-flatmate-night": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "night",
+      "friend",
+      "flatmate",
+      "cat"
+    ],
+    "desc": "Illustration, look B: flatmate and Tara on the sofa at night, soft smiles, phone face down on the table, cat between them. Flow original 864x1152.",
+    "use": "hook"
+  },
+  "tara-morning-chai": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "morning",
+      "calm",
+      "chai",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Tara leaning back on cushions with chai in morning light, cat asleep on her lap. Flow original 864x1152.",
+    "use": "message"
+  }
 }

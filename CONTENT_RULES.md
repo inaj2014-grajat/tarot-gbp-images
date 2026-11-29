@@ -2,7 +2,7 @@
 
 Read this file at the start of every draft and revise run, for Instagram and Google. These rules come from Rajat's own feedback, and they sit on top of each skill's brand canon. When a skill default conflicts with this file, this file wins. Add new rules here whenever Rajat rejects or reworks something, quoting his words, so the same rework never happens twice.
 
-Last updated: 15 Nov 2026.
+Last updated: 29 Nov 2026.
 
 ## 1. Every post ends on hope
 Every post and video, whatever the theme, must leave her feeling good, or hopeful that talking to Charu will help.
@@ -160,3 +160,16 @@ Where the hook is new, put the two hooks not chosen in Run Log so Rajat can swap
 
 ## 9. Bottom image label on Google posts (Rajat, 22 Nov 2026)
 Rajat on the 23/25/27 Nov drafts: "I don't like the second statement at bottom for any of these. Remove them or keep them simple like 'ask charu'." Default the bottom pill on Google images to "Ask Charu." Don't write a second sentence there (e.g. "Clarity first, then the move.", "A fresh start can be gentle.", "Talk it through here first."). The hook question at the top stays.
+
+## 10. Instagram restart: the Tara series (Rajat, 29 Nov 2026)
+This section is for Instagram series posts only. Google posts do not change.
+
+Rajat: "i want to restart publishing for instagram.. i want you to look at aprtmentiq marketing project and learn the themem style and approach being used there". He then said "yes" to carrying over the ApartmentIQ method and series idea (a recurring cast, stories from daily life, story first and the card after), while keeping Tarot's own look, the hopeful ending, Devanagari Hindi and real cards.
+
+- **Look: flat 2D illustration.** He picked "b" from three style stills of one scene (A stylised 3D, B flat 2D gouache in emerald, gold, cream and terracotta, C photoreal). On series posts the cast pictures replace the lifestyle photos of section 5. Everything else in sections 4, 5 and 7 still holds: no text in pictures, calm expressions, never crop or cover a watermark, pictures made in Flow.
+- **Cast.** Core four: Tara (about 30, single, emerald kurta, the viewer's stand-in), Mummy (late fifties, mustard salwar kameez), the flatmate (rust kurta, long plait) and a grey and white cat. Rajat's wider list, to bring in as a story needs them: "colleage, pet, friend, fiannce, husband, male friends or eligble husbands, married friend and her husband". Names other than Tara are not set. Reference pictures in Flow, project "Tarot cast - style stills": "Women drinking chai on sofa" (the look) and "Four characters and cat standing" (the cast sheet).
+- **Stories start from real questions.** Rajat: "search google for questions". Use what people in India type into Google (meri shaadi kab hogi, when will i get married, does he love me, will my ex come back, meri naukri kab lagegi, should i quit my job). Most of these ask for a prediction. The question is the hook; the card never answers it with a date or an outcome.
+- **Five slides.** Rajat: "ok 5". Order: the moment (cast picture), the turn (cast picture), the real card, look closer, the message with Charu and the DM word. This replaces the four-slide shape for series posts. In the spec the first two slides are both type `hook`; give the second one `"name": "turn"`.
+- **Speech.** Spoken lines go on the picture slides as quoted text for now. Speech bubbles are not built in `render.py`; adding them is a kit change that needs a test first.
+- **Getting a Flow picture into the kit.** Use Flow's Download button, "1K Original size", then read the file from the Downloads folder by its name. Do not rely on screenshots: they time out whenever the browser window is not on screen. Rajat approved downloads and the Downloads folder on 29 Nov 2026 for that session; ask again in a new session.
+- **Show one post first.** The first post in a new format goes to Rajat alone, before the rest of the week is built in it.
