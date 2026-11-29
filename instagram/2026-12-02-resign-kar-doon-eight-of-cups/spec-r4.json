@@ -1,0 +1,78 @@
+{
+ "slug": "2026-12-02-resign-kar-doon-eight-of-cups",
+ "format": "carousel",
+ "series": "tara",
+ "revision": 4,
+ "display_font": "inter",
+ "slides": [
+  {
+   "type": "hook",
+   "name": "slump-r4",
+   "photo": "tara-slump-laptop",
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "Should I just resign?",
+     "box": [
+      360,
+      600
+     ],
+     "tip": [
+      445,
+      920
+     ],
+     "px": 58
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "name": "turn-r4",
+   "photo": "tara-flatmate-chai",
+   "head": "",
+   "shift": 0.0,
+   "say": [
+    {
+     "text": "Send it,\nor delete it.",
+     "box": [
+      320,
+      400
+     ],
+     "tip": [
+      400,
+      575
+     ],
+     "px": 56
+    },
+    {
+     "text": "If only it were\nthat easy.",
+     "box": [
+      800,
+      540
+     ],
+     "tip": [
+      695,
+      680
+     ],
+     "px": 52
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "name": "ask-r4",
+   "photo": "tara-window-morning",
+   "layout": "bottom",
+   "quote": "Ask Charu.",
+   "quote_px": 100,
+   "quote_style": "head",
+   "quote_marks": false,
+   "trans": "",
+   "line": "So that you know.\nJust for yourself.",
+   "cta": "Call or WhatsApp 99108 40042",
+   "msg_label": "STILL IN DRAFTS?",
+   "shift": 1.0
+  }
+ ]
+}

@@ -2,12 +2,12 @@
  "slug": "2026-12-02-resign-kar-doon-eight-of-cups",
  "format": "carousel",
  "series": "tara",
- "revision": 4,
+ "revision": 5,
  "display_font": "inter",
  "slides": [
   {
    "type": "hook",
-   "name": "slump-r4",
+   "name": "slump-r5",
    "photo": "tara-slump-laptop",
    "head": "",
    "shift": 1.0,
@@ -28,7 +28,28 @@
   },
   {
    "type": "hook",
-   "name": "turn-r4",
+   "name": "drafts-r5",
+   "photo": "tara-laptop-night",
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "My resignation mail\nhas been in drafts\nfor three weeks.",
+     "box": [
+      640,
+      330
+     ],
+     "tip": [
+      672,
+      600
+     ],
+     "px": 46
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "name": "turn-r5",
    "photo": "tara-flatmate-chai",
    "head": "",
    "shift": 0.0,
@@ -61,7 +82,7 @@
   },
   {
    "type": "message",
-   "name": "ask-r4",
+   "name": "ask-r5",
    "photo": "tara-window-morning",
    "layout": "bottom",
    "quote": "Ask Charu.",
