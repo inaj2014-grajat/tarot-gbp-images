@@ -15,7 +15,8 @@ Spec (all text fields: plain text, "\n" = line break; Devanagari is detected and
     {"type": "detail",  "box": [x0, y0, x1, y1], "fade": 88,   # box in card pixels (cards are ~1147x1919);
                         "label": "LOOK CLOSER", "head": "...", "sub": "...", "head_px": 58},
     {"type": "message", "photo": "balcony", "layout": "bottom",      # or "top" when the subject sits low
-                        "quote": "...", "trans": "...", "line": "...", "cta": "DM “CLARITY”"}
+                        "quote": "...", "trans": "...", "line": "...", "cta": "DM “CLARITY”",
+                        "quote_px": 52}                              # optional, layout "bottom" only: size of the quote
   ]
 }
 Writes OUTDIR/01-hook.jpg ... and OUTDIR/contact.jpg (all slides side by side, for review).
@@ -149,7 +150,9 @@ body{{width:1080px;height:1350px;overflow:hidden;background:#0b0d0b;position:rel
 
 
 TOPDARK = '<div class="ov" style="background:linear-gradient(180deg,rgba(4,6,5,.88) 0%,rgba(4,6,5,.62) 26%,rgba(4,6,5,0) 50%,rgba(4,6,5,0) 78%,rgba(4,6,5,.55) 100%)"></div>'
-BRAND = '<div class="brand">TAROT BY CHARU</div>'
+LOGO = KIT / "assets" / "logo.png"   # Rajat's lotus mark (29 Nov 2026). Without the file the brand line is text only.
+BRAND = (f'<div class="brand" style="top:38px;display:flex;align-items:center;gap:16px"><img src="file://{LOGO}" style="height:60px;width:auto"><span>TAROT BY CHARU</span></div>'
+         if LOGO.exists() else '<div class="brand">TAROT BY CHARU</div>')
 
 
 def scrim_js(block, s):
@@ -216,7 +219,7 @@ def message_html(img, s, i, n):
 <div id="scrim" class="ov"></div>{BRAND}{num(i, n)}
 <div id="msgtop" style="position:absolute;top:140px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:20px;padding:0 90px;text-align:center">
   <div class="label">{s.get('msg_label', "THE CARD'S MESSAGE")}</div>
-  <div class="it" style="font-size:52px;line-height:1.28;color:#F3EAD8">&ldquo;{q}&rdquo;</div>
+  <div class="it" style="font-size:{s.get('quote_px', 52)}px;line-height:1.28;color:#F3EAD8">&ldquo;{q}&rdquo;</div>
   <div style="font-size:31px;line-height:1.4;color:#F5EEDF;text-shadow:0 2px 14px rgba(0,0,0,.8)">{tr}</div>
 </div>
 <div style="position:absolute;bottom:72px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center;padding:0 80px">

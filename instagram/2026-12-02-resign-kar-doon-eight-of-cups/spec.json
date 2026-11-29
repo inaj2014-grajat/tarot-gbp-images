@@ -6,31 +6,31 @@
  "slides": [
   {
    "type": "hook",
-   "name": "hook",
+   "name": "hook-r2",
    "photo": "tara-laptop-night",
-   "head": "“Resign कर दूँ क्या?”",
-   "sub": "Mail तीन हफ़्ते से draft में पड़ा है।",
-   "head_px": 78,
+   "head": "“Should I just resign?”",
+   "sub": "The mail has been in drafts for three weeks.",
+   "head_px": 70,
    "shift": 1.0
   },
   {
    "type": "hook",
-   "name": "turn",
+   "name": "turn-r2",
    "photo": "tara-flatmate-chai",
-   "head": "“भेज दे,\nया delete कर दे।”",
-   "sub": "“इतना आसान होता तो…”",
-   "head_px": 64,
+   "head": "“Send it,\nor delete it.”",
+   "sub": "“If only it were that easy.”",
+   "head_px": 70,
    "shift": 0.0
   },
   {
    "type": "card",
-   "name": "card",
+   "name": "card-r2",
    "title": "Eight of Cups",
    "sub": "The card of walking away from what no longer fills you."
   },
   {
    "type": "detail",
-   "name": "walking",
+   "name": "walking-r2",
    "box": [
     40,
     760,
@@ -45,15 +45,17 @@
   },
   {
    "type": "message",
-   "name": "message",
+   "name": "message-r2",
    "photo": "tara-window-morning",
    "layout": "bottom",
-   "quote": "रुकना भी फ़ैसला है।\nजाना भी।",
+   "quote": "Ask Charu.",
    "trans": "",
-   "line": "Charu से पूछो, ताकि तुम्हें पता हो।\nबस अपने लिये।",
+   "line": "So that you know.\nJust for yourself.",
    "cta": "DM “CLARITY”",
-   "msg_label": "THE CARD'S MESSAGE",
-   "shift": 1.0
+   "msg_label": "STILL IN DRAFTS?",
+   "shift": 1.0,
+   "quote_px": 100
   }
- ]
+ ],
+ "revision": 2
 }

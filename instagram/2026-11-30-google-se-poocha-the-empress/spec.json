@@ -6,31 +6,31 @@
  "slides": [
   {
    "type": "hook",
-   "name": "hook",
+   "name": "hook-r2",
    "photo": "tara-google-night",
-   "head": "“Hey Google,\nमेरी शादी कब होगी?”",
-   "sub": "Mummy से बात करके अभी phone रखा है।",
-   "head_px": 70,
+   "head": "“Hey Google,\nwhen will I get married?”",
+   "sub": "Asked right after Mummy's call.",
+   "head_px": 64,
    "shift": 1.0
   },
   {
    "type": "hook",
-   "name": "turn",
+   "name": "turn-r2",
    "photo": "tara-flatmate-night",
-   "head": "“Google को भी\nनहीं पता, यार।”",
-   "sub": "दोनों हँस पड़ीं। सवाल वहीं का वहीं।",
+   "head": "“Even Google\ndoesn't know.”",
+   "sub": "They both laughed. The question stayed.",
    "head_px": 70,
    "shift": 1.0
   },
   {
    "type": "card",
-   "name": "card",
+   "name": "card-r2",
    "title": "The Empress",
    "sub": "The card of a life that is already full."
   },
   {
    "type": "detail",
-   "name": "wheat",
+   "name": "wheat-r2",
    "box": [
     40,
     760,
@@ -45,15 +45,17 @@
   },
   {
    "type": "message",
-   "name": "message",
+   "name": "message-r2",
    "photo": "tara-morning-chai",
    "layout": "bottom",
-   "quote": "शादी कब होगी, पता नहीं।\nज़िंदगी तो अभी चल रही है।",
+   "quote": "Ask Charu.",
    "trans": "",
-   "line": "Charu से पूछो, ताकि तुम्हें पता हो।\nबस अपने लिये।",
+   "line": "So that you know.\nJust for yourself.",
    "cta": "DM “TRUTH”",
-   "msg_label": "THE CARD'S MESSAGE",
-   "shift": 1.0
+   "msg_label": "GOOGLE DOESN'T KNOW.",
+   "shift": 1.0,
+   "quote_px": 100
   }
- ]
+ ],
+ "revision": 2
 }

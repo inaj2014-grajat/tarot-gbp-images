@@ -6,31 +6,31 @@
  "slides": [
   {
    "type": "hook",
-   "name": "hook",
+   "name": "hook-r2",
    "photo": "tara-phone-sofa",
-   "head": "“‘Hmm’ का क्या\nमतलब होता है?”",
-   "sub": "छह घंटे बाद उसका reply आया।",
+   "head": "“What does ‘hmm’\neven mean?”",
+   "sub": "He replied after six hours.",
    "head_px": 70,
    "shift": 1.0
   },
   {
    "type": "hook",
-   "name": "turn",
+   "name": "turn-r2",
    "photo": "tara-flatmate-phone",
-   "head": "“‘Hmm’ का मतलब\n‘hmm’ होता है।”",
-   "sub": "“पर शायद वो busy था?”",
-   "head_px": 70,
+   "head": "“It means ‘hmm’.”",
+   "sub": "“But maybe he was busy?”",
+   "head_px": 74,
    "shift": 1.0
   },
   {
    "type": "card",
-   "name": "card",
+   "name": "card-r2",
    "title": "Seven of Cups",
    "sub": "The card of too many maybes."
   },
   {
    "type": "detail",
-   "name": "clouds",
+   "name": "clouds-r2",
    "box": [
     40,
     480,
@@ -45,15 +45,17 @@
   },
   {
    "type": "message",
-   "name": "message",
+   "name": "message-r2",
    "photo": "tara-plants-morning",
    "layout": "bottom",
-   "quote": "साफ़ जवाब माँगना\nग़लत नहीं है।",
+   "quote": "Ask Charu.",
    "trans": "",
-   "line": "Charu से पूछो, ताकि तुम्हें पता हो।\nबस अपने लिये।",
+   "line": "So that you know.\nJust for yourself.",
    "cta": "DM “TRUTH”",
-   "msg_label": "THE CARD'S MESSAGE",
-   "shift": 1.0
+   "msg_label": "‘HMM’ WON'T TELL YOU.",
+   "shift": 1.0,
+   "quote_px": 100
   }
- ]
+ ],
+ "revision": 2
 }
