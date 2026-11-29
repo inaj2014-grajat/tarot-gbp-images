@@ -55,6 +55,8 @@ def slide_texts(spec):
         for k in ("head", "sub", "title", "label", "quote", "trans", "line", "cta"):
             if s.get(k):
                 out.append((f"slide {i} {k}", s[k]))
+        for j, b in enumerate(s.get("say", []), 1):
+            out.append((f"slide {i} bubble {j}", b.get("text", "")))
     return out
 
 

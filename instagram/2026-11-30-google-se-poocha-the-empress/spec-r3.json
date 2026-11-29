@@ -1,0 +1,59 @@
+{
+ "slug": "2026-11-30-google-se-poocha-the-empress",
+ "format": "carousel",
+ "series": "tara",
+ "revision": 3,
+ "display_font": "inter",
+ "slides": [
+  {
+   "type": "hook",
+   "name": "hook-r3",
+   "photo": "tara-blanket",
+   "head": "“शादी कब होगी?”",
+   "sub": "",
+   "head_px": 84,
+   "shift": 1.0
+  },
+  {
+   "type": "hook",
+   "name": "friend-r3",
+   "photo": "tara-friend-blanket",
+   "head": "“Google से पूछ।”",
+   "sub": "",
+   "head_px": 84,
+   "shift": 1.0
+  },
+  {
+   "type": "hook",
+   "name": "google-r3",
+   "photo": "tara-google-night",
+   "head": "“Hey Google,\nशादी कब होगी?”",
+   "sub": "",
+   "head_px": 72,
+   "shift": 1.0
+  },
+  {
+   "type": "hook",
+   "name": "turn-r3",
+   "photo": "tara-flatmate-night",
+   "head": "“Even Google\ndoesn't know.”",
+   "sub": "They both laughed. The question stayed.",
+   "head_px": 70,
+   "shift": 1.0
+  },
+  {
+   "type": "message",
+   "name": "ask-r3",
+   "photo": "tara-morning-chai",
+   "layout": "bottom",
+   "quote": "Ask Charu.",
+   "quote_px": 100,
+   "quote_style": "head",
+   "trans": "",
+   "line": "So that you know.\nJust for yourself.",
+   "cta": "Call or WhatsApp 99108 40042",
+   "msg_label": "GOOGLE DOESN'T KNOW.",
+   "shift": 1.0
+  }
+ ]
+}

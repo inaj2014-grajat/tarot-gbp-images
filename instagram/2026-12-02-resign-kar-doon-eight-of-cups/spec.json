@@ -2,35 +2,72 @@
  "slug": "2026-12-02-resign-kar-doon-eight-of-cups",
  "format": "carousel",
  "series": "tara",
- "revision": 3,
+ "revision": 4,
  "display_font": "inter",
  "slides": [
   {
    "type": "hook",
-   "name": "hook-r3",
-   "photo": "tara-laptop-night",
-   "head": "“Should I just resign?”",
-   "sub": "The mail has been in drafts for three weeks.",
-   "head_px": 70,
-   "shift": 1.0
+   "name": "slump-r4",
+   "photo": "tara-slump-laptop",
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "Should I just resign?",
+     "box": [
+      360,
+      600
+     ],
+     "tip": [
+      445,
+      920
+     ],
+     "px": 58
+    }
+   ]
   },
   {
    "type": "hook",
-   "name": "turn-r3",
+   "name": "turn-r4",
    "photo": "tara-flatmate-chai",
-   "head": "“Send it,\nor delete it.”",
-   "sub": "“If only it were that easy.”",
-   "head_px": 70,
-   "shift": 0.0
+   "head": "",
+   "shift": 0.0,
+   "say": [
+    {
+     "text": "Send it,\nor delete it.",
+     "box": [
+      320,
+      400
+     ],
+     "tip": [
+      400,
+      575
+     ],
+     "px": 56
+    },
+    {
+     "text": "If only it were\nthat easy.",
+     "box": [
+      800,
+      540
+     ],
+     "tip": [
+      695,
+      680
+     ],
+     "px": 52
+    }
+   ]
   },
   {
    "type": "message",
-   "name": "ask-r3",
+   "name": "ask-r4",
    "photo": "tara-window-morning",
    "layout": "bottom",
    "quote": "Ask Charu.",
    "quote_px": 100,
    "quote_style": "head",
+   "quote_marks": false,
    "trans": "",
    "line": "So that you know.\nJust for yourself.",
    "cta": "Call or WhatsApp 99108 40042",

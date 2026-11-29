@@ -1,0 +1,41 @@
+{
+ "slug": "2026-12-02-resign-kar-doon-eight-of-cups",
+ "format": "carousel",
+ "series": "tara",
+ "revision": 3,
+ "display_font": "inter",
+ "slides": [
+  {
+   "type": "hook",
+   "name": "hook-r3",
+   "photo": "tara-laptop-night",
+   "head": "“Should I just resign?”",
+   "sub": "The mail has been in drafts for three weeks.",
+   "head_px": 70,
+   "shift": 1.0
+  },
+  {
+   "type": "hook",
+   "name": "turn-r3",
+   "photo": "tara-flatmate-chai",
+   "head": "“Send it,\nor delete it.”",
+   "sub": "“If only it were that easy.”",
+   "head_px": 70,
+   "shift": 0.0
+  },
+  {
+   "type": "message",
+   "name": "ask-r3",
+   "photo": "tara-window-morning",
+   "layout": "bottom",
+   "quote": "Ask Charu.",
+   "quote_px": 100,
+   "quote_style": "head",
+   "trans": "",
+   "line": "So that you know.\nJust for yourself.",
+   "cta": "Call or WhatsApp 99108 40042",
+   "msg_label": "STILL IN DRAFTS?",
+   "shift": 1.0
+  }
+ ]
+}

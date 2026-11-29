@@ -295,5 +295,31 @@
     ],
     "desc": "Illustration, look B: Flatmate leans over the back of the sofa looking down at Tara, who peeks out from the blanket, cat on top. Flow original 864x1152.",
     "use": "hook"
+  },
+  "tara-slump-laptop": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "night",
+      "work",
+      "laptop",
+      "funny",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Tara slumped forward with her forehead on a closed laptop at the coffee table, cat on her back. Flow original 864x1152.",
+    "use": "hook"
+  },
+  "tara-upside-phone": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "evening",
+      "phone",
+      "relationship",
+      "funny",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Tara upside down on the sofa, head hanging off the seat, holding her phone up, cat beside her head. Flow original 864x1152.",
+    "use": "hook"
   }
 }

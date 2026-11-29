@@ -138,6 +138,7 @@ def head_css(display="cinzel"):
 @font-face{{font-family:Lora;src:url('file://{F}/Lora-Italic.ttf');font-style:italic;font-weight:400 700}}
 @font-face{{font-family:TiroHi;src:url('file://{F}/Tiro.ttf');font-style:normal}}
 @font-face{{font-family:TiroHi;src:url('file://{F}/Tiro-Italic.ttf');font-style:italic}}
+@font-face{{font-family:SayHi;src:url('file://{F}/Tiro.ttf');font-weight:400 900;unicode-range:U+0900-097F,U+200C-200D}}
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{width:1080px;height:1350px;overflow:hidden;background:#0b0d0b;position:relative;color:#F3EAD8;font-family:Lora,TiroHi,serif}}
 .bg{{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}}
@@ -151,6 +152,8 @@ body{{width:1080px;height:1350px;overflow:hidden;background:#0b0d0b;position:rel
 .rule{{width:84px;height:1px;background:#D4AF5A}}
 .pill{{font-family:Cinzel;font-weight:600;font-size:30px;letter-spacing:.16em;color:#0b0d0b;background:#D4AF5A;padding:20px 48px;border-radius:999px}}
 .grain{{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}}
+.say{{position:absolute;transform:translate(-50%,-50%);background:#FBF5E8;color:#14110d;font-family:SayHi,Cinzel,TiroHi;font-weight:600;line-height:1.22;padding:22px 36px;border-radius:36px;max-width:600px;width:max-content;text-align:center;box-shadow:0 8px 26px rgba(0,0,0,.30)}}
+.say .hi{{font-family:SayHi,Cinzel,TiroHi;font-weight:600;line-height:1.3}}
 .band{{position:absolute;top:0;left:0;right:0;height:190px;background:linear-gradient(180deg,rgba(11,13,11,.95) 0%,rgba(11,13,11,.75) 45%,rgba(11,13,11,0) 100%)}}
 </style></head><body>"""
 
@@ -174,7 +177,28 @@ def num(i, n):
     return f'<div class="num">{i} / {n}</div>'
 
 
+def bubbles_html(s):
+    """Speech bubbles for a picture slide: "say": [{"text": "...", "box": [x, y], "tip": [x, y], "px": 56}].
+    box = centre of the bubble, tip = the speaker's mouth, both in slide pixels (1080x1350). The tail points at the tip."""
+    polys, divs = [], []
+    for b in s.get("say", []):
+        (bx, by), (tx, ty) = b["box"], b["tip"]
+        dx, dy = tx - bx, ty - by
+        ln = max((dx * dx + dy * dy) ** 0.5, 1.0)
+        nx, ny, w = -dy / ln, dx / ln, 26
+        polys.append(f'<polygon points="{bx + nx * w:.0f},{by + ny * w:.0f} {bx - nx * w:.0f},{by - ny * w:.0f} {tx:.0f},{ty:.0f}"/>')
+        divs.append(f'<div class="say" style="left:{bx}px;top:{by}px;font-size:{b.get("px", 56)}px">{t(b["text"])}</div>')
+    if not divs:
+        return ""
+    return ('<svg width="1080" height="1350" style="position:absolute;top:0;left:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))" fill="#FBF5E8">'
+            + "".join(polys) + "</svg>" + "".join(divs))
+
+
 def hook_html(img, s, i, n):
+    if not s.get("head"):  # picture slide that speaks only through bubbles: no text block, a light band for the brand line
+        return f"""<img class="bg" src="{img}"><div class="band"></div>{BRAND}{bubbles_html(s)}
+<div style="position:absolute;bottom:52px;left:0;right:0;text-align:center" class="swipe"><span class="label" style="background:rgba(4,6,5,.72);padding:14px 30px;border-radius:999px">SWIPE &nbsp;&rarr;</span></div>
+<div class="grain"></div>"""
     return f"""<img class="bg" src="{img}">{TOPDARK}<div id="scrim" class="ov"></div>{BRAND}
 <div id="hooktext" style="position:absolute;top:130px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:24px;padding:0 72px;text-align:center">
   <div class="h" style="font-size:{s.get('head_px', 86)}px;line-height:1.08">{t(s['head'])}</div>
@@ -182,7 +206,7 @@ def hook_html(img, s, i, n):
   <div class="it" style="font-size:42px;line-height:1.3;font-style:normal;font-weight:500;color:#FBF5E8">{t(s.get('sub', ''))}</div>
 </div>
 <div style="position:absolute;bottom:52px;left:0;right:0;text-align:center" class="swipe"><span class="label" style="background:rgba(4,6,5,.72);padding:14px 30px;border-radius:999px">SWIPE &nbsp;&rarr;</span></div>
-{scrim_js("hooktext", s)}
+{scrim_js("hooktext", s)}{bubbles_html(s)}
 <div class="grain"></div>"""
 
 
@@ -225,7 +249,7 @@ def message_html(img, s, i, n):
 <div id="scrim" class="ov"></div>{BRAND}{num(i, n)}
 <div id="msgtop" style="position:absolute;top:140px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:20px;padding:0 90px;text-align:center">
   <div class="label">{s.get('msg_label', "THE CARD'S MESSAGE")}</div>
-  <div class="{'h' if s.get('quote_style') == 'head' else 'it'}" style="font-size:{s.get('quote_px', 52)}px;line-height:1.28;color:#F3EAD8">&ldquo;{q}&rdquo;</div>
+  <div class="{'h' if s.get('quote_style') == 'head' else 'it'}" style="font-size:{s.get('quote_px', 52)}px;line-height:1.28;color:#F3EAD8">{'&ldquo;' + q + '&rdquo;' if s.get('quote_marks', True) else q}</div>
   <div style="font-size:31px;line-height:1.4;color:#F5EEDF;text-shadow:0 2px 14px rgba(0,0,0,.8)">{tr}</div>
 </div>
 <div style="position:absolute;bottom:72px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center;padding:0 80px">
@@ -306,9 +330,13 @@ def check_readable(pg, name):
         if box[2] <= box[0] or box[3] <= box[1]:
             continue
         lums = sorted(_lum(px) for px in bg.crop(box).resize((60, 20)).getdata())
-        back = lums[int(len(lums) * 0.95)]
         col = [float(v) for v in re.findall(r"[\d.]+", it["color"])][:3]
-        ratio = (_lum(col) + 0.05) / (back + 0.05)
+        if _lum(col) < 0.18:  # dark text (speech bubbles): judge it against the darkest 5% behind it
+            back = lums[int(len(lums) * 0.05)]
+            ratio = (back + 0.05) / (_lum(col) + 0.05)
+        else:                 # light text: against the brightest 5% behind it, as before
+            back = lums[int(len(lums) * 0.95)]
+            ratio = (_lum(col) + 0.05) / (back + 0.05)
         need = 3.0 if it["size"] >= 40 else 4.5
         if ratio < need:
             probs.append(f"{name}: '{it['text']}' contrast {ratio:.1f}:1, needs {need}:1")

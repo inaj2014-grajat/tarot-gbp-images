@@ -2,53 +2,102 @@
  "slug": "2026-11-30-google-se-poocha-the-empress",
  "format": "carousel",
  "series": "tara",
- "revision": 3,
+ "revision": 4,
  "display_font": "inter",
  "slides": [
   {
    "type": "hook",
-   "name": "hook-r3",
+   "name": "blanket-r4",
    "photo": "tara-blanket",
-   "head": "“शादी कब होगी?”",
-   "sub": "",
-   "head_px": 84,
-   "shift": 1.0
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "शादी कब होगी?",
+     "box": [
+      560,
+      590
+     ],
+     "tip": [
+      315,
+      790
+     ],
+     "px": 64
+    }
+   ]
   },
   {
    "type": "hook",
-   "name": "friend-r3",
+   "name": "friend-r4",
    "photo": "tara-friend-blanket",
-   "head": "“Google से पूछ।”",
-   "sub": "",
-   "head_px": 84,
-   "shift": 1.0
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "Google से पूछ।",
+     "box": [
+      700,
+      290
+     ],
+     "tip": [
+      675,
+      455
+     ],
+     "px": 64
+    }
+   ]
   },
   {
    "type": "hook",
-   "name": "google-r3",
+   "name": "google-r4",
    "photo": "tara-google-night",
-   "head": "“Hey Google,\nशादी कब होगी?”",
-   "sub": "",
-   "head_px": 72,
-   "shift": 1.0
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "Hey Google,\nशादी कब होगी?",
+     "box": [
+      690,
+      470
+     ],
+     "tip": [
+      655,
+      690
+     ],
+     "px": 58
+    }
+   ]
   },
   {
    "type": "hook",
-   "name": "turn-r3",
+   "name": "turn-r4",
    "photo": "tara-flatmate-night",
-   "head": "“Even Google\ndoesn't know.”",
-   "sub": "They both laughed. The question stayed.",
-   "head_px": 70,
-   "shift": 1.0
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "Even Google\ndoesn't know.",
+     "box": [
+      480,
+      380
+     ],
+     "tip": [
+      385,
+      565
+     ],
+     "px": 58
+    }
+   ]
   },
   {
    "type": "message",
-   "name": "ask-r3",
+   "name": "ask-r4",
    "photo": "tara-morning-chai",
    "layout": "bottom",
    "quote": "Ask Charu.",
    "quote_px": 100,
    "quote_style": "head",
+   "quote_marks": false,
    "trans": "",
    "line": "So that you know.\nJust for yourself.",
    "cta": "Call or WhatsApp 99108 40042",
