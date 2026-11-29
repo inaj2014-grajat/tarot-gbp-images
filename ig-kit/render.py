@@ -124,10 +124,16 @@ def detail(card_path, box, out_h):
 
 
 # ---------- HTML ----------
-def head_css():
+DISPLAY_FONTS = {"cinzel": None, "inter": KIT / "fonts" / "Inter-SemiBold.otf"}   # spec "display_font"; default cinzel
+
+
+def head_css(display="cinzel"):
     F = FONT_DIR
+    if display not in DISPLAY_FONTS:
+        sys.exit(f"unknown display_font {display}; use one of {sorted(DISPLAY_FONTS)}")
+    D = DISPLAY_FONTS[display] or (F / "Cinzel.ttf")
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face{{font-family:Cinzel;src:url('file://{F}/Cinzel.ttf');font-weight:400 900}}
+@font-face{{font-family:Cinzel;src:url('file://{D}');font-weight:400 900}}
 @font-face{{font-family:Lora;src:url('file://{F}/Lora.ttf');font-style:normal;font-weight:400 700}}
 @font-face{{font-family:Lora;src:url('file://{F}/Lora-Italic.ttf');font-style:italic;font-weight:400 700}}
 @font-face{{font-family:TiroHi;src:url('file://{F}/Tiro.ttf');font-style:normal}}
@@ -219,7 +225,7 @@ def message_html(img, s, i, n):
 <div id="scrim" class="ov"></div>{BRAND}{num(i, n)}
 <div id="msgtop" style="position:absolute;top:140px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:20px;padding:0 90px;text-align:center">
   <div class="label">{s.get('msg_label', "THE CARD'S MESSAGE")}</div>
-  <div class="it" style="font-size:{s.get('quote_px', 52)}px;line-height:1.28;color:#F3EAD8">&ldquo;{q}&rdquo;</div>
+  <div class="{'h' if s.get('quote_style') == 'head' else 'it'}" style="font-size:{s.get('quote_px', 52)}px;line-height:1.28;color:#F3EAD8">&ldquo;{q}&rdquo;</div>
   <div style="font-size:31px;line-height:1.4;color:#F5EEDF;text-shadow:0 2px 14px rgba(0,0,0,.8)">{tr}</div>
 </div>
 <div style="position:absolute;bottom:72px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center;padding:0 80px">
@@ -315,8 +321,9 @@ def main():
     outdir.mkdir(parents=True, exist_ok=True)
     work = outdir / "_work"; work.mkdir(exist_ok=True)
     ensure_fonts()
-    card_path = KIT / "cards" / f"{spec['card']}.jpg"
-    if not card_path.exists():
+    needs_card = any(s["type"] in ("card", "detail") for s in spec["slides"])
+    card_path = KIT / "cards" / f"{spec.get('card', 'none')}.jpg"
+    if needs_card and not card_path.exists():
         sys.exit(f"card image missing: {card_path} (fetch it with hf_fs attach, see cards.json)")
     slides = spec["slides"]
     n = len(slides)
@@ -338,7 +345,7 @@ def main():
             detail(card_path, box, h).save(layer, quality=94)
         else:
             sys.exit(f"unknown slide type {typ}")
-        css = head_css() + ("<style>.num,.swipe{display:none}</style>" if spec.get("format") == "reel" else "")
+        css = head_css(spec.get("display_font", "cinzel")) + ("<style>.num,.swipe{display:none}</style>" if spec.get("format") == "reel" else "")
         (work / f"{i:02d}.html").write_text(css + BUILDERS[typ](f"file://{layer}", s, i, n) + "</body></html>", encoding="utf-8")
         names.append(f"{i:02d}-{s.get('name', typ)}")
     from playwright.sync_api import sync_playwright

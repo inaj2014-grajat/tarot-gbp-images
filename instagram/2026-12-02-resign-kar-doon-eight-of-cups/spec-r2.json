@@ -1,0 +1,61 @@
+{
+ "slug": "2026-12-02-resign-kar-doon-eight-of-cups",
+ "format": "carousel",
+ "card": "eight-of-cups",
+ "series": "tara",
+ "slides": [
+  {
+   "type": "hook",
+   "name": "hook-r2",
+   "photo": "tara-laptop-night",
+   "head": "“Should I just resign?”",
+   "sub": "The mail has been in drafts for three weeks.",
+   "head_px": 70,
+   "shift": 1.0
+  },
+  {
+   "type": "hook",
+   "name": "turn-r2",
+   "photo": "tara-flatmate-chai",
+   "head": "“Send it,\nor delete it.”",
+   "sub": "“If only it were that easy.”",
+   "head_px": 70,
+   "shift": 0.0
+  },
+  {
+   "type": "card",
+   "name": "card-r2",
+   "title": "Eight of Cups",
+   "sub": "The card of walking away from what no longer fills you."
+  },
+  {
+   "type": "detail",
+   "name": "walking-r2",
+   "box": [
+    40,
+    760,
+    1100,
+    1669
+   ],
+   "fade": 100,
+   "label": "LOOK CLOSER",
+   "head": "A walking stick in hand.",
+   "sub": "No running, nothing knocked over.\nYou can take your time to decide.",
+   "head_px": 56
+  },
+  {
+   "type": "message",
+   "name": "message-r2",
+   "photo": "tara-window-morning",
+   "layout": "bottom",
+   "quote": "Ask Charu.",
+   "trans": "",
+   "line": "So that you know.\nJust for yourself.",
+   "cta": "DM “CLARITY”",
+   "msg_label": "STILL IN DRAFTS?",
+   "shift": 1.0,
+   "quote_px": 100
+  }
+ ],
+ "revision": 2
+}

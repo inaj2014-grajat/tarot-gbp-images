@@ -270,5 +270,30 @@
     ],
     "desc": "Illustration, look B: Tara watering the monstera in morning light, phone face down on the sofa, cat watching. Flow original 864x1152.",
     "use": "message"
+  },
+  "tara-blanket": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "evening",
+      "blanket",
+      "marriage",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Tara flat on the sofa with a mustard blanket over her face, arm hanging down, cat on top. Flow original 864x1152.",
+    "use": "hook"
+  },
+  "tara-friend-blanket": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "evening",
+      "blanket",
+      "friend",
+      "flatmate",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Flatmate leans over the back of the sofa looking down at Tara, who peeks out from the blanket, cat on top. Flow original 864x1152.",
+    "use": "hook"
   }
 }

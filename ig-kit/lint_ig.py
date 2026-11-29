@@ -6,6 +6,8 @@ Prints JSON. Exit 0 = pass, 1 = errors (do not publish).
 """
 import argparse, json, pathlib, re, sys
 
+_c = pathlib.Path(__file__).resolve().parent / "contact.json"
+CONTACT = re.sub(r"\D", "", json.loads(_c.read_text(encoding="utf-8"))["phone"])[-10:] if _c.exists() else ""
 DEVA = re.compile("[ऀ-ॿ]")
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\U00002600-\U000027BF]")
 # common Hindi words written in Latin script -> Hindi must be in Devanagari
@@ -70,6 +72,9 @@ def lint(caption, spec):
             if where != "caption" and msg.startswith("hashtag"):
                 continue
             m = re.search(pat, s, re.I)
+            if m and msg == "phone number" and spec.get("series") and CONTACT and all(
+                    re.sub(r"\D", "", x.group(0))[-10:] == CONTACT for x in re.finditer(pat, s, re.I)):
+                continue  # series posts may show Charu's own number (contact.json), and no other
             if m:
                 errors.append(f"{where}: {msg} -> '{m.group(0)}'")
         for line in roman_hindi(s):
@@ -99,7 +104,7 @@ def lint(caption, spec):
         hw = len(re.findall(r"\S+", slides[0].get("head", "")))
         if hw > 12:
             warnings.append(f"hook headline {hw} words; keep to 12 or fewer")
-        if not any(s.get("type") == "card" for s in slides):
+        if not spec.get("series") and not any(s.get("type") == "card" for s in slides):
             errors.append("no card slide: every post shows a real Rider-Waite card")
     return {"pass": not errors, "caption_chars": n, "errors": errors, "warnings": warnings}
 

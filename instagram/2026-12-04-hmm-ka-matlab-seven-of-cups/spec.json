@@ -1,12 +1,13 @@
 {
  "slug": "2026-12-04-hmm-ka-matlab-seven-of-cups",
  "format": "carousel",
- "card": "seven-of-cups",
  "series": "tara",
+ "revision": 3,
+ "display_font": "inter",
  "slides": [
   {
    "type": "hook",
-   "name": "hook-r2",
+   "name": "hook-r3",
    "photo": "tara-phone-sofa",
    "head": "“What does ‘hmm’\neven mean?”",
    "sub": "He replied after six hours.",
@@ -15,7 +16,7 @@
   },
   {
    "type": "hook",
-   "name": "turn-r2",
+   "name": "turn-r3",
    "photo": "tara-flatmate-phone",
    "head": "“It means ‘hmm’.”",
    "sub": "“But maybe he was busy?”",
@@ -23,39 +24,18 @@
    "shift": 1.0
   },
   {
-   "type": "card",
-   "name": "card-r2",
-   "title": "Seven of Cups",
-   "sub": "The card of too many maybes."
-  },
-  {
-   "type": "detail",
-   "name": "clouds-r2",
-   "box": [
-    40,
-    480,
-    1100,
-    1360
-   ],
-   "fade": 100,
-   "label": "LOOK CLOSER",
-   "head": "Every cup sits on a cloud.",
-   "sub": "Seven guesses, none on the ground.\nA guess is not an answer.",
-   "head_px": 56
-  },
-  {
    "type": "message",
-   "name": "message-r2",
+   "name": "ask-r3",
    "photo": "tara-plants-morning",
    "layout": "bottom",
    "quote": "Ask Charu.",
+   "quote_px": 100,
+   "quote_style": "head",
    "trans": "",
    "line": "So that you know.\nJust for yourself.",
-   "cta": "DM “TRUTH”",
+   "cta": "Call or WhatsApp 99108 40042",
    "msg_label": "‘HMM’ WON'T TELL YOU.",
-   "shift": 1.0,
-   "quote_px": 100
+   "shift": 1.0
   }
- ],
- "revision": 2
+ ]
 }
