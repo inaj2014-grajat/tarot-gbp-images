@@ -17,3 +17,10 @@ Used by the `tarot-ig-publisher` skill. Everything renders in a cloud workspace 
 | `assets/velvet.jpg` | Backdrop for the card slide |
 
 Fonts (Cinzel, Lora, Tiro Devanagari Hindi) download from github.com/google/fonts on first run.
+
+## Notes from the Tara series build (29 Nov 2026)
+
+- A post can have two `hook` slides. Give the second one `"name": "turn"`. Five slides render and lint with no kit change.
+- `render.py` clamps a detail box at y 1670 to keep it off the name banner. The minor cards in this scan set have no banner, so a detail below y 1670 (for example the lower row of cups on the Eight of Cups) is cut. Pick a detail above that line, or change the clamp with a test first.
+- Cast pictures have their subjects in the lower half. Use `"shift": 1.0` so the bottom of the picture and Flow's mark stay in frame; use `0.0` when a standing figure's head would sit under the text scrim, and check the mark is still in frame.
+- A message slide over a cast picture needs `"layout": "bottom"`. `"layout": "top"` failed the readability check on the pale wall.

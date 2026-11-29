@@ -190,5 +190,85 @@
     ],
     "desc": "Illustration, look B: Tara leaning back on cushions with chai in morning light, cat asleep on her lap. Flow original 864x1152.",
     "use": "message"
+  },
+  "tara-laptop-night": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "night",
+      "work",
+      "laptop",
+      "decision",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Tara on the sofa at night with a closed laptop on her knees, cat on the sofa back. Flow original 864x1152.",
+    "use": "hook"
+  },
+  "tara-flatmate-chai": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "night",
+      "work",
+      "friend",
+      "flatmate",
+      "chai",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Flatmate hands Tara a cup of chai at night, closed laptop, cat between them. Flow original 864x1152.",
+    "use": "hook"
+  },
+  "tara-window-morning": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "morning",
+      "calm",
+      "window",
+      "work",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Tara stands at the window in morning light, arms folded, cat on the sill, closed laptop on the table. Flow original 864x1152.",
+    "use": "message"
+  },
+  "tara-phone-sofa": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "evening",
+      "phone",
+      "relationship",
+      "texting",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Tara lying on the sofa in the evening holding her phone up, cat on her stomach. Flow original 864x1152.",
+    "use": "hook"
+  },
+  "tara-flatmate-phone": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "evening",
+      "phone",
+      "friend",
+      "flatmate",
+      "relationship",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Tara shows her phone to the flatmate on the sofa, cat between them, two cups on the table. Flow original 864x1152.",
+    "use": "hook"
+  },
+  "tara-plants-morning": {
+    "tags": [
+      "series-tara",
+      "illustration",
+      "morning",
+      "calm",
+      "plants",
+      "relationship",
+      "cat"
+    ],
+    "desc": "Illustration, look B: Tara watering the monstera in morning light, phone face down on the sofa, cat watching. Flow original 864x1152.",
+    "use": "message"
   }
 }
