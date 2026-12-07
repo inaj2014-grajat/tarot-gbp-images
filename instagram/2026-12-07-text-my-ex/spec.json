@@ -1,0 +1,78 @@
+{
+ "slug": "2026-12-07-text-my-ex",
+ "format": "carousel",
+ "series": "tara",
+ "revision": 1,
+ "display_font": "inter",
+ "slides": [
+  {
+   "type": "hook",
+   "name": "bed-phone",
+   "photo": "tara-bed-phone-cat",
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "Should I\ntext my ex?",
+     "box": [
+      640,
+      540
+     ],
+     "tip": [
+      400,
+      940
+     ],
+     "px": 60
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "name": "door",
+   "photo": "tara-flatmate-door-night",
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "It’s 2 AM.\nSleep on it.",
+     "box": [
+      330,
+      330
+     ],
+     "tip": [
+      315,
+      585
+     ],
+     "px": 56
+    },
+    {
+     "text": "I already\ntyped ‘hey’.",
+     "box": [
+      770,
+      500
+     ],
+     "tip": [
+      735,
+      700
+     ],
+     "px": 54
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "name": "ask",
+   "photo": "tara-bed-chai-morning",
+   "layout": "bottom",
+   "quote": "Ask Charu.",
+   "quote_px": 100,
+   "quote_style": "head",
+   "quote_marks": false,
+   "trans": "",
+   "line": "So that you know.\nJust for yourself.",
+   "cta": "Call or WhatsApp 99108 40042",
+   "msg_label": "SHOULD YOU TEXT HIM?",
+   "shift": 1.0
+  }
+ ]
+}
