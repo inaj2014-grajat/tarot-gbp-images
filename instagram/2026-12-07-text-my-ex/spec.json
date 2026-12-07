@@ -2,7 +2,7 @@
  "slug": "2026-12-07-text-my-ex",
  "format": "carousel",
  "series": "tara",
- "revision": 2,
+ "revision": 4,
  "display_font": "inter",
  "slides": [
   {
@@ -61,7 +61,7 @@
   },
   {
    "type": "message",
-   "name": "ask-r3",
+   "name": "ask-r4",
    "photo": "tara-bed-chai-morning",
    "layout": "bottom",
    "quote": "Ask Charu.",
@@ -71,7 +71,7 @@
    "trans": "",
    "line": "So that you know.\nJust for yourself.",
    "cta": "Call or WhatsApp 99108 40042",
-   "msg_label": "Should you text him?",
+   "msg_label": "Should you go back?",
    "shift": 1.0,
    "msg_label_style": "question"
   }
