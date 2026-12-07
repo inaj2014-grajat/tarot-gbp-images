@@ -426,5 +426,18 @@
   ],
   "desc": "Illustration, look B: Tara on a cane chair on the balcony at dusk with chai, string lights, phone face down, cat beside her. Flow original 896x1200.",
   "use": "message"
+ },
+ "tara-office-window-dusk": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "dusk",
+   "calm",
+   "office",
+   "work",
+   "window"
+  ],
+  "desc": "Illustration, look B: Tara at the office window at dusk with her bag and closed laptop, calm half-smile, ready to go home. Flow original 896x1200.",
+  "use": "message"
  }
 }

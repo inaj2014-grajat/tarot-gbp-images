@@ -1,0 +1,78 @@
+{
+ "slug": "2026-12-11-promotion",
+ "format": "carousel",
+ "series": "tara",
+ "revision": 1,
+ "display_font": "inter",
+ "slides": [
+  {
+   "type": "hook",
+   "name": "under-desk",
+   "photo": "tara-under-desk",
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "Will I get promoted\nthis year?",
+     "box": [
+      560,
+      430
+     ],
+     "tip": [
+      470,
+      975
+     ],
+     "px": 56
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "name": "colleague",
+   "photo": "tara-colleague-cubicle",
+   "head": "",
+   "shift": 1.0,
+   "say": [
+    {
+     "text": "You did three people’s\nwork this year.",
+     "box": [
+      560,
+      260
+     ],
+     "tip": [
+      612,
+      515
+     ],
+     "px": 46
+    },
+    {
+     "text": "So why does it feel\nlike nobody noticed?",
+     "box": [
+      300,
+      790
+     ],
+     "tip": [
+      462,
+      985
+     ],
+     "px": 44
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "name": "ask",
+   "photo": "tara-office-window-dusk",
+   "layout": "bottom",
+   "quote": "Ask Charu.",
+   "quote_px": 100,
+   "quote_style": "head",
+   "quote_marks": false,
+   "trans": "",
+   "line": "So that you know.\nJust for yourself.",
+   "cta": "Call or WhatsApp 99108 40042",
+   "msg_label": "WILL THIS YEAR COUNT?",
+   "shift": 0.0
+  }
+ ]
+}
