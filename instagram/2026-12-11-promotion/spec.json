@@ -61,7 +61,7 @@
   },
   {
    "type": "message",
-   "name": "ask-r2",
+   "name": "ask-r3",
    "photo": "tara-office-window-dusk",
    "layout": "bottom",
    "quote": "Ask Charu.",
@@ -71,8 +71,9 @@
    "trans": "",
    "line": "So that you know.\nJust for yourself.",
    "cta": "Call or WhatsApp 99108 40042",
-   "msg_label": "WILL THIS YEAR COUNT?",
-   "shift": 0.0
+   "msg_label": "Will this year count?",
+   "shift": 0.0,
+   "msg_label_style": "question"
   }
  ]
 }

@@ -243,6 +243,16 @@ def detail_html(img, s, i, n):
 </div><div class="grain"></div>"""
 
 
+def msg_label_html(s):
+    """Label above the message quote. Default: small tracked caps (card posts).
+    "msg_label_style": "question" (Rajat, 7 Dec 2026: the small caps label "is not coming out properly"):
+    the label is a plain sentence-case question in the headline font, msg_label_px (default 46), gold."""
+    if s.get("msg_label_style") == "question":
+        return (f'<div class="h" style="font-size:{s.get("msg_label_px", 46)}px;line-height:1.2;'
+                f'letter-spacing:0;color:#D4AF5A">{t(s.get("msg_label", ""))}</div>')
+    return f'<div class="label">{s.get("msg_label", "THE CARD\'S MESSAGE")}</div>'
+
+
 def message_html(img, s, i, n):
     q, tr, line, cta = t(s["quote"]), t(s.get("trans", "")), t(s.get("line", ""), 40), t(s.get("cta", ""))
     if s.get("layout") == "top":
@@ -259,7 +269,7 @@ def message_html(img, s, i, n):
 <div class="ov" style="background:linear-gradient(180deg,rgba(0,0,0,0) 62%,rgba(4,8,6,.82) 80%,rgba(4,8,6,.94) 100%)"></div>
 <div id="scrim" class="ov"></div>{BRAND}{num(i, n)}
 <div id="msgtop" style="position:absolute;top:140px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:20px;padding:0 90px;text-align:center">
-  <div class="label">{s.get('msg_label', "THE CARD'S MESSAGE")}</div>
+  {msg_label_html(s)}
   <div class="{'h' if s.get('quote_style') == 'head' else 'it'}" style="font-size:{s.get('quote_px', 52)}px;line-height:1.28;color:#F3EAD8">{'&ldquo;' + q + '&rdquo;' if s.get('quote_marks', True) else q}</div>
   <div style="font-size:31px;line-height:1.4;color:#F5EEDF;text-shadow:0 2px 14px rgba(0,0,0,.8)">{tr}</div>
 </div>

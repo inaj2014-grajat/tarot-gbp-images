@@ -2,12 +2,12 @@
  "slug": "2026-12-09-biodata",
  "format": "carousel",
  "series": "tara",
- "revision": 2,
+ "revision": 3,
  "display_font": "inter",
  "slides": [
   {
    "type": "hook",
-   "name": "cushions-r2",
+   "name": "cushions-r3",
    "photo": "tara-cushion-pile",
    "head": "",
    "shift": 1.0,
@@ -28,40 +28,40 @@
   },
   {
    "type": "hook",
-   "name": "mummy-r2",
-   "photo": "tara-mummy-biodata",
+   "name": "choice-r3",
+   "photo": "tara-sofa-thinking",
    "head": "",
    "shift": 1.0,
    "say": [
     {
-     "text": "This one is an engineer.\nJust meet him once?",
+     "text": "The engineer\nMummy sent?",
      "box": [
-      340,
-      470
+      330,
+      330
      ],
      "tip": [
-      440,
-      690
+      745,
+      745
      ],
-     "px": 46
+     "px": 50
     },
     {
-     "text": "How do I know\nif he’s the one?",
+     "text": "Or the guy\nI already know?",
      "box": [
-      800,
-      590
+      700,
+      545
      ],
      "tip": [
-      750,
-      735
+      760,
+      745
      ],
-     "px": 48
+     "px": 50
     }
    ]
   },
   {
    "type": "message",
-   "name": "ask-r2",
+   "name": "ask-r3",
    "photo": "tara-balcony-evening",
    "layout": "bottom",
    "quote": "Ask Charu.",
@@ -71,8 +71,9 @@
    "trans": "",
    "line": "So that you know.\nJust for yourself.",
    "cta": "Call or WhatsApp 99108 40042",
-   "msg_label": "IS HE THE ONE?",
-   "shift": 1.0
+   "msg_label": "Who is right for you?",
+   "shift": 1.0,
+   "msg_label_style": "question"
   }
  ]
 }

@@ -439,5 +439,20 @@
   ],
   "desc": "Illustration, look B: Tara at the office window at dusk with her bag and closed laptop, calm half-smile, ready to go home. Flow original 896x1200.",
   "use": "message"
+ },
+ "tara-sofa-thinking": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "evening",
+   "alone",
+   "thinking",
+   "choice",
+   "phone",
+   "marriage",
+   "cat"
+  ],
+  "desc": "Illustration, look B: Tara alone on the sofa, knees up, phone in hand, looking up and away, weighing a choice; cat on the sofa back. Flow original 896x1200.",
+  "use": "hook"
  }
 }

@@ -61,7 +61,7 @@
   },
   {
    "type": "message",
-   "name": "ask-r2",
+   "name": "ask-r3",
    "photo": "tara-bed-chai-morning",
    "layout": "bottom",
    "quote": "Ask Charu.",
@@ -71,8 +71,9 @@
    "trans": "",
    "line": "So that you know.\nJust for yourself.",
    "cta": "Call or WhatsApp 99108 40042",
-   "msg_label": "SHOULD YOU TEXT HIM?",
-   "shift": 1.0
+   "msg_label": "Should you text him?",
+   "shift": 1.0,
+   "msg_label_style": "question"
   }
  ]
 }
