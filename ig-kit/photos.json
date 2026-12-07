@@ -388,5 +388,43 @@
   ],
   "desc": "Illustration, look B: Mummy on the sofa holding her phone out to Tara with a hopeful smile; Tara hugs a cushion, patient half-smile, cat on the armrest. Flow original 896x1200.",
   "use": "hook"
+ },
+ "tara-under-desk": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "evening",
+   "office",
+   "work",
+   "laptop",
+   "funny"
+  ],
+  "desc": "Illustration, look B: Tara hiding cross-legged under her office desk with her laptop (logo removed in Flow), empty office. Flow original 896x1200.",
+  "use": "hook"
+ },
+ "tara-colleague-cubicle": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "evening",
+   "office",
+   "work",
+   "colleague"
+  ],
+  "desc": "Illustration, look B: colleague (glasses, light blue shirt) leans over the cubicle wall smiling down at Tara under the desk. Flow original 896x1200.",
+  "use": "hook"
+ },
+ "tara-balcony-evening": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "dusk",
+   "calm",
+   "balcony",
+   "chai",
+   "cat"
+  ],
+  "desc": "Illustration, look B: Tara on a cane chair on the balcony at dusk with chai, string lights, phone face down, cat beside her. Flow original 896x1200.",
+  "use": "message"
  }
 }
