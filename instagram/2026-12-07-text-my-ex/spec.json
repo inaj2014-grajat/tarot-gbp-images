@@ -2,12 +2,12 @@
  "slug": "2026-12-07-text-my-ex",
  "format": "carousel",
  "series": "tara",
- "revision": 1,
+ "revision": 2,
  "display_font": "inter",
  "slides": [
   {
    "type": "hook",
-   "name": "bed-phone",
+   "name": "bed-phone-r2",
    "photo": "tara-bed-phone-cat",
    "head": "",
    "shift": 1.0,
@@ -15,8 +15,8 @@
     {
      "text": "Should I\ntext my ex?",
      "box": [
-      640,
-      540
+      720,
+      600
      ],
      "tip": [
       400,
@@ -28,7 +28,7 @@
   },
   {
    "type": "hook",
-   "name": "door",
+   "name": "door-r2",
    "photo": "tara-flatmate-door-night",
    "head": "",
    "shift": 1.0,
@@ -37,7 +37,7 @@
      "text": "It’s 2 AM.\nSleep on it.",
      "box": [
       330,
-      330
+      390
      ],
      "tip": [
       315,
@@ -48,8 +48,8 @@
     {
      "text": "I already\ntyped ‘hey’.",
      "box": [
-      770,
-      500
+      790,
+      540
      ],
      "tip": [
       735,
@@ -61,7 +61,7 @@
   },
   {
    "type": "message",
-   "name": "ask",
+   "name": "ask-r2",
    "photo": "tara-bed-chai-morning",
    "layout": "bottom",
    "quote": "Ask Charu.",

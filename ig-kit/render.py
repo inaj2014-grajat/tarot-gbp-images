@@ -173,25 +173,36 @@ def scrim_js(block, s):
             "`linear-gradient(180deg,rgba(4,6,5,.86) 0,rgba(4,6,5,.82) ${b+24}px,rgba(4,6,5,0) ${b+170}px)`;</script>")
 
 
+TAIL_LEN, TAIL_W = 80, 36   # speech-bubble tail, px (7 Dec 2026)
+
+
 def num(i, n):
     return f'<div class="num">{i} / {n}</div>'
 
 
 def bubbles_html(s):
     """Speech bubbles for a picture slide: "say": [{"text": "...", "box": [x, y], "tip": [x, y], "px": 56}].
-    box = centre of the bubble, tip = the speaker's mouth, both in slide pixels (1080x1350). The tail points at the tip."""
-    polys, divs = [], []
-    for b in s.get("say", []):
+    box = centre of the bubble, tip = the speaker's mouth, both in slide pixels (1080x1350).
+    Short comic tail (Rajat, 7 Dec 2026: long pointers "look absurd"): it starts at the bubble's edge, is at most
+    TAIL_LEN px long and TAIL_W px wide at the base, and points at the tip without having to reach it.
+    Place the bubble near the speaker so the short tail lands close to them."""
+    divs = []
+    for k, b in enumerate(s.get("say", [])):
         (bx, by), (tx, ty) = b["box"], b["tip"]
-        dx, dy = tx - bx, ty - by
-        ln = max((dx * dx + dy * dy) ** 0.5, 1.0)
-        nx, ny, w = -dy / ln, dx / ln, 26
-        polys.append(f'<polygon points="{bx + nx * w:.0f},{by + ny * w:.0f} {bx - nx * w:.0f},{by - ny * w:.0f} {tx:.0f},{ty:.0f}"/>')
-        divs.append(f'<div class="say" style="left:{bx}px;top:{by}px;font-size:{b.get("px", 56)}px">{t(b["text"])}</div>')
+        divs.append(f'<div class="say" id="say{k}" data-tx="{tx}" data-ty="{ty}" '
+                    f'style="left:{bx}px;top:{by}px;font-size:{b.get("px", 56)}px">{t(b["text"])}</div>')
     if not divs:
         return ""
-    return ('<svg width="1080" height="1350" style="position:absolute;top:0;left:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))" fill="#FBF5E8">'
-            + "".join(polys) + "</svg>" + "".join(divs))
+    js = """<script>(function(){const L=%d,HW=%d,svg=document.getElementById('tails');let h='';
+document.querySelectorAll('.say').forEach(e=>{const r=e.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,
+tx=+e.dataset.tx,ty=+e.dataset.ty,dx=tx-cx,dy=ty-cy,d=Math.hypot(dx,dy)||1,ux=dx/d,uy=dy/d,
+hw=r.width/2-24,hh=r.height/2-6,s=Math.min(Math.abs(ux)>1e-6?hw/Math.abs(ux):1e9,Math.abs(uy)>1e-6?hh/Math.abs(uy):1e9),
+ex=cx+ux*s,ey=cy+uy*s,len=Math.max(0,Math.min(L,d-s-12)),nx=-uy,ny=ux,
+bx=ex-ux*14,by=ey-uy*14;if(len<8)return;
+h+=`<polygon points="${bx+nx*HW},${by+ny*HW} ${bx-nx*HW},${by-ny*HW} ${ex+ux*len},${ey+uy*len}"/>`;});
+svg.innerHTML=h;})();</script>""" % (TAIL_LEN, TAIL_W // 2)
+    return ('<svg id="tails" width="1080" height="1350" style="position:absolute;top:0;left:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))" fill="#FBF5E8"></svg>'
+            + "".join(divs) + js)
 
 
 def hook_html(img, s, i, n):

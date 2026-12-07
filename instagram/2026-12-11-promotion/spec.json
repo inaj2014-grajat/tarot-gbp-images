@@ -2,33 +2,33 @@
  "slug": "2026-12-11-promotion",
  "format": "carousel",
  "series": "tara",
- "revision": 1,
+ "revision": 2,
  "display_font": "inter",
  "slides": [
   {
    "type": "hook",
-   "name": "under-desk",
+   "name": "under-desk-r2",
    "photo": "tara-under-desk",
    "head": "",
    "shift": 1.0,
    "say": [
     {
-     "text": "Will I get promoted\nthis year?",
+     "text": "Will I get\npromoted\nthis year?",
      "box": [
-      560,
-      430
+      215,
+      860
      ],
      "tip": [
       470,
       975
      ],
-     "px": 56
+     "px": 48
     }
    ]
   },
   {
    "type": "hook",
-   "name": "colleague",
+   "name": "colleague-r2",
    "photo": "tara-colleague-cubicle",
    "head": "",
    "shift": 1.0,
@@ -37,7 +37,7 @@
      "text": "You did three people’s\nwork this year.",
      "box": [
       560,
-      260
+      335
      ],
      "tip": [
       612,
@@ -49,7 +49,7 @@
      "text": "So why does it feel\nlike nobody noticed?",
      "box": [
       300,
-      790
+      830
      ],
      "tip": [
       462,
@@ -61,7 +61,7 @@
   },
   {
    "type": "message",
-   "name": "ask",
+   "name": "ask-r2",
    "photo": "tara-office-window-dusk",
    "layout": "bottom",
    "quote": "Ask Charu.",
