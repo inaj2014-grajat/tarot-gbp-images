@@ -1,0 +1,39 @@
+{
+ "format": "reel",
+ "series": "tara",
+ "engine": "talkreel",
+ "ai_generated": true,
+ "display_font": "inter",
+ "slides": [
+  {
+   "type": "hook",
+   "head": "Mummy sent four more biodatas."
+  },
+  {
+   "type": "hook",
+   "name": "turn",
+   "head": "",
+   "say": [
+    {
+     "text": "Did you see the one I sent?"
+    },
+    {
+     "text": "The engineer? Height and salary?"
+    },
+    {
+     "text": "Meow."
+    },
+    {
+     "text": "Or the guy I already know?"
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "quote": "Ask Charu.",
+   "label": "Who is right for you?",
+   "line": "So that you know. Just for yourself.",
+   "cta": "Call or WhatsApp 99108 40042"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{"kit": "/home/claude/inaj2014-grajat/tarot-gbp-images/ig-kit", "end": "/home/claude/work/biodata/end.png", "end_dur": 4.5, "music_seed": "9", "music_db": -24,
+ "shots": [
+  {"clip": "clips/s1_wide.mp4", "in": 0.0, "dur": 3.0, "head": ["Mummy sent", "**four more biodatas.**"]},
+  {"clip": "clips/s2_mummy.mp4", "in": 0.9, "dur": 2.0, "head": ["Mummy sent", "**four more biodatas.**"], "name": "MUMMY", "say": "Did you see the one I sent?", "sub_at": 0.3},
+  {"clip": "clips/s3_tara.mp4", "in": 2.2, "dur": 3.3, "head": ["Mummy sent", "**four more biodatas.**"], "name": "TARA", "say": "The engineer? Height and salary?", "sub_at": 0.25},
+  {"clip": "clips/s4_cat.mp4", "in": 1.6, "dur": 1.8, "head": ["Mummy sent", "**four more biodatas.**"], "name": "CAT", "say": "Meow.", "sub_at": 0.25},
+  {"clip": "clips/s5_tara.mp4", "in": 2.4, "dur": 2.8, "head": ["The biodata,", "**or someone you know?**"], "name": "TARA", "say": "Or the guy I already know?", "sub_at": 0.3}
+ ]}
