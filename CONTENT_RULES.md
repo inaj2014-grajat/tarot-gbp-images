@@ -193,3 +193,4 @@ On the 14/16/18 Dec drafts, after approving Mon and Wed, Rajat said: "Didn't lik
 - Don't recycle the same 8 base photos week after week. Each week, at least one Google post gets a photo never used on Google, taken from `ig-kit/photos/` (real-people photos only, not the flat Tara illustrations) or made new.
 - A photo whose Gemini mark falls outside the 3:2 crop is noted in Run Log (same practice as the earlier base crops). Never cover or paint over a mark.
 - Open on an emotional truth she rarely hears said ("you are the one everyone leans on"), not a deadline or a festival.
+- **The hook must be a question a client would bring to a reading (Rajat, 13 Dec 2026).** On the rev 2 "Who do you lean on?" he asked: "How will who do you lean on is a question for tarot reading". A mood or reflection is not a reading question. Image hooks and titles must be a real decision or situation she could ask Charu ("Should I tell Mummy what I want?"), so the post leads to a session.
