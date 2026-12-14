@@ -455,29 +455,6 @@
   "desc": "Illustration, look B: Tara alone on the sofa, knees up, phone in hand, looking up and away, weighing a choice; cat on the sofa back. Flow original 896x1200.",
   "use": "hook"
  },
- "tara-pantry-fridge": {
-  "tags": [
-   "series-tara",
-   "illustration",
-   "evening",
-   "office",
-   "work",
-   "phone",
-   "funny"
-  ],
-  "desc": "Illustration, look B, 9:16: Tara crouched beside the open office pantry fridge, phone to her ear, hand over her mouth, whispering. Flow 14 Dec 2026, Nano Banana 2.1, 0 credits."
- },
- "tara-pantry-colleague": {
-  "tags": [
-   "series-tara",
-   "illustration",
-   "evening",
-   "office",
-   "work",
-   "colleague"
-  ],
-  "desc": "Illustration, look B, 9:16: colleague (glasses, light blue shirt) with a mug in the pantry doorway, Tara caught by the fridge, phone lowered. Flow 14 Dec 2026."
- },
  "tara-office-desk-dusk": {
   "tags": [
    "series-tara",
@@ -523,5 +500,28 @@
    "choice"
   ],
   "desc": "Illustration, look B, 9:16: Tara alone on the venue steps at night, heels off, looking up with a small hopeful smile. Flow 14 Dec 2026."
+ },
+ "tara-stairwell-call": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "evening",
+   "office",
+   "work",
+   "phone",
+   "funny"
+  ],
+  "desc": "Illustration, look B, 9:16: Tara crouched on the office fire-exit stair landing, phone to her ear, hand over her mouth, whispering. Flow 14 Dec 2026, 0 credits."
+ },
+ "tara-stairwell-colleague": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "evening",
+   "office",
+   "work",
+   "colleague"
+  ],
+  "desc": "Illustration, look B, 9:16: colleague (glasses, blue shirt, ID lanyard) coming down the fire-exit stairs with chai; Tara on the landing, phone lowered, caught. Flow 14 Dec 2026."
  }
 }

@@ -4,11 +4,11 @@
  "music_seed": "18",
  "shots": [
   {
-   "img": "tara-pantry-fridge.jpg",
+   "img": "tara-stairwell-call.jpg",
    "dur": 3.4,
    "head": [
     "HR call at 6 PM.",
-    "**Office fridge for cover.**"
+    "**Fire-exit stairs for cover.**"
    ],
    "say": [
     {
@@ -16,42 +16,43 @@
      "at": 0.6,
      "box": [
       560,
-      930
+      1010
      ],
      "tip": [
       530,
-      1130
+      1185
      ]
     }
    ]
   },
   {
-   "img": "tara-pantry-colleague.jpg",
+   "img": "tara-stairwell-colleague.jpg",
    "dur": 4.0,
    "say": [
     {
-     "text": "Who were you whispering to?",
+     "text": "Who were you\nwhispering to?",
      "at": 0.4,
      "box": [
       400,
-      620
+      600
      ],
      "tip": [
-      250,
-      760
+      380,
+      720
      ]
     },
     {
-     "text": "Nobody. The fridge.",
+     "text": "Nobody. The stairs\nhave good network.",
      "at": 1.9,
      "box": [
-      690,
-      1080
+      760,
+      850
      ],
      "tip": [
-      757,
-      990
-     ]
+      820,
+      960
+     ],
+     "px": 44
     }
    ]
   },
