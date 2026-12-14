@@ -1,0 +1,93 @@
+{
+ "end": "end.png",
+ "end_dur": 4.5,
+ "music_seed": "20",
+ "shots": [
+  {
+   "img": "tara-wedding-dessert.jpg",
+   "dur": 3.4,
+   "head": [
+    "Cousin's wedding.",
+    "**Aunties everywhere.**"
+   ],
+   "say": [
+    {
+     "text": "If they can't see me,\nthey can't ask.",
+     "at": 0.6,
+     "box": [
+      560,
+      800
+     ],
+     "tip": [
+      570,
+      960
+     ],
+     "px": 46
+    }
+   ]
+  },
+  {
+   "img": "tara-wedding-aunty.jpg",
+   "dur": 4.0,
+   "say": [
+    {
+     "text": "Beta, you're next!",
+     "at": 0.4,
+     "box": [
+      400,
+      480
+     ],
+     "tip": [
+      369,
+      600
+     ]
+    },
+    {
+     "text": "I'm only here for dessert.",
+     "at": 1.9,
+     "box": [
+      640,
+      1060
+     ],
+     "tip": [
+      742,
+      985
+     ],
+     "px": 46
+    }
+   ]
+  },
+  {
+   "img": "tara-wedding-steps.jpg",
+   "dur": 4.0,
+   "say": [
+    {
+     "text": "Everyone has a plan\nfor my wedding.",
+     "at": 0.4,
+     "box": [
+      470,
+      450
+     ],
+     "tip": [
+      690,
+      680
+     ],
+     "px": 46
+    },
+    {
+     "text": "Do I even want one now?",
+     "at": 1.9,
+     "box": [
+      600,
+      610
+     ],
+     "tip": [
+      690,
+      690
+     ],
+     "px": 46
+    }
+   ]
+  }
+ ]
+}

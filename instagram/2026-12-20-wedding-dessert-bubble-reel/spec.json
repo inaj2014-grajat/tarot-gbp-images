@@ -1,0 +1,42 @@
+{
+ "format": "reel",
+ "series": "tara",
+ "engine": "stillreel",
+ "ai_generated": true,
+ "display_font": "inter",
+ "slides": [
+  {
+   "type": "hook",
+   "head": "Cousin's wedding. Aunties everywhere."
+  },
+  {
+   "type": "hook",
+   "name": "turn",
+   "head": "",
+   "say": [
+    {
+     "text": "If they can't see me, they can't ask."
+    },
+    {
+     "text": "Beta, you're next!"
+    },
+    {
+     "text": "I'm only here for dessert."
+    },
+    {
+     "text": "Everyone has a plan for my wedding."
+    },
+    {
+     "text": "Do I even want one now?"
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "quote": "Ask Charu.",
+   "label": "Is marriage right for you now?",
+   "line": "So that you know. Just for yourself.",
+   "cta": "Call or WhatsApp 99108 40042"
+  }
+ ]
+}

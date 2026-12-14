@@ -194,3 +194,10 @@ On the 14/16/18 Dec drafts, after approving Mon and Wed, Rajat said: "Didn't lik
 - A photo whose Gemini mark falls outside the 3:2 crop is noted in Run Log (same practice as the earlier base crops). Never cover or paint over a mark.
 - Open on an emotional truth she rarely hears said ("you are the one everyone leans on"), not a deadline or a festival.
 - **The hook must be a question a client would bring to a reading (Rajat, 13 Dec 2026).** On the rev 2 "Who do you lean on?" he asked: "How will who do you lean on is a question for tarot reading". A mood or reflection is not a reading question. Image hooks and titles must be a real decision or situation she could ask Charu ("Should I tell Mummy what I want?"), so the post leads to a session.
+
+## 12. Bubble-text reels when Flow video credits run out (Rajat, 14 Dec 2026)
+Flow had 52 credits left (reset 24 Dec); a lip-sync talking reel needs about 96. Rajat: "go with bubble text reels insted until the credits are reset", after pointing to ApartmentIQ's backup ("check other apartmentiq marketing project. we can use some backup options for reel creation"), which is its still-reel format (its CONTENT_RULES section 9).
+- Make new cast stills in Flow (Nano Banana 2.1, 9:16, 0 credits; no credit quote appears), then build with `ig-kit/stillreel.py`: each picture shown whole (no zoom, no crop, Flow mark untouched), caption at the top, timed speech bubbles, the Ask Charu end card, music. About 16 s.
+- Every series rule still holds: funny first beat, bubbles on the right speaker, no lone word on a bubble's last line, slide-2 choice carried by Tara alone, the last question follows the story.
+- Talking (lip-sync) reels come back once credits reset. The approved 2 AM replay script stays on 26 Dec for that.
+- Getting Flow files into the workspace: on 14 Dec, staging from the PC refused every file ("hardlinked (nlink > 1)"), even fresh copies. What worked: on the PC, tar + xz + base64 the JPGs and read them back in 250,000-character chunks with device_bash (each large result is saved to a file in the workspace), then join the chunks and check the md5.

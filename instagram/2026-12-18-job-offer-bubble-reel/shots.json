@@ -1,0 +1,93 @@
+{
+ "end": "end.png",
+ "end_dur": 4.5,
+ "music_seed": "18",
+ "shots": [
+  {
+   "img": "tara-pantry-fridge.jpg",
+   "dur": 3.4,
+   "head": [
+    "HR call at 6 PM.",
+    "**Office fridge for cover.**"
+   ],
+   "say": [
+    {
+     "text": "Yes, I can join\nin 30 days.",
+     "at": 0.6,
+     "box": [
+      560,
+      930
+     ],
+     "tip": [
+      530,
+      1130
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-pantry-colleague.jpg",
+   "dur": 4.0,
+   "say": [
+    {
+     "text": "Who were you whispering to?",
+     "at": 0.4,
+     "box": [
+      400,
+      620
+     ],
+     "tip": [
+      250,
+      760
+     ]
+    },
+    {
+     "text": "Nobody. The fridge.",
+     "at": 1.9,
+     "box": [
+      690,
+      1080
+     ],
+     "tip": [
+      757,
+      990
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-office-desk-dusk.jpg",
+   "dur": 4.0,
+   "head": [
+    "Take the offer,",
+    "**or stay?**"
+   ],
+   "say": [
+    {
+     "text": "More money there?",
+     "at": 0.4,
+     "box": [
+      390,
+      700
+     ],
+     "tip": [
+      520,
+      1040
+     ]
+    },
+    {
+     "text": "Or the team I love here?",
+     "at": 1.9,
+     "box": [
+      600,
+      870
+     ],
+     "tip": [
+      560,
+      1040
+     ]
+    }
+   ]
+  }
+ ]
+}
