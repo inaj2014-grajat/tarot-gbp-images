@@ -19,3 +19,11 @@ Common text: "One single illustration, one continuous frame, flat 2D gouache sty
 1. Save the stills here and in ig-kit/photos/ with tags in photos.json. Write shots.json like instagram/2026-12-18-job-offer-bubble-reel/shots.json, with box/tip set from the real pictures.
 2. endcard.py, then stillreel.py, then lint_ig.py. Look at contact.jpg and safezone.jpg: each tail on the right speaker, no lone last word, logo showing.
 3. Push, check the URLs, update row IG-22: title "2 AM replay bubble reel (Tara series 9)", new media, caption, spec and slides, Status Pending Approval (Rajat approved the talking version, not this one). Nothing goes to Buffer until he approves.
+
+## Rev 3 (Rajat, 17 Dec 2026: "Needs more drama")
+Claude's reading, not his words: show the awkward moment instead of only talking about it. Files: shots-r3.json, spec-r3.json, reel-r3.mp4.
+1. 3.0 s Tara bolt upright, big shadow, startled cat. "What did I say to the waiter?"
+2. 3.2 s Restaurant flashback. Top: "9 PM." / "The incident." Waiter: "Enjoy your meal." Tara: "You too."
+3. 0.7 + 0.7 + 2.4 s Hard cuts with a drum hit each, like a TV serial: waiter, aunty, Tara frozen ("I can never come back here.").
+4. 4.0 s Window beat, unchanged. 5. 4.4 s End card, unchanged.
+stillreel.py gained "cut_in", "cut_out", "hit" and "dark_band" for this. Reels that do not use them build exactly as before (checked on rev 1).

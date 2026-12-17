@@ -9,6 +9,9 @@ shots.json: {"end": "end.png" (1080x1920), "end_dur": 4.5, "music_seed": "21",
   "shots": [{"img": "a.jpg", "dur": 3.2, "head": ["Line one", "**gold line**"],
              "say": [{"text": "Hi.", "at": 0.4, "box": [x, y], "tip": [x, y], "px": 50}]}]}
   A "\n" in a bubble text forces a line break (use it to avoid a lone word on the last line).
+Optional per shot, for drama (Rajat, 17 Dec 2026, "Needs more drama"): "cut_in"/"cut_out": true = hard cut instead of a
+fade; "hit": true = a drum hit on the shot's first frame, with the music ducked under it and no bell on that cut.
+"dark_band": true = a darker band behind the top text, for a picture that is bright there.
 box/tip are pixels of the 1080x1920 frame. A bubble shows from `at` seconds after the cut to the end of the shot.
 Writes reel.mp4, cover.jpg (shot 1 with all its bubbles), contact.jpg, safezone.jpg; prints JSON with problems.
 Exit 1 if any text leaves the Reels safe area (y 270-1250, x 65-1015, nothing right of x 850 below y 1150) or the reel
@@ -46,6 +49,7 @@ CSS = f"""
 @font-face{{font-family:Cinzel;font-weight:600;src:url({(kit/'fonts/cinzel-latin-600-normal.woff2').as_uri()})}}
 *{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:{W}px;height:{H}px;background:transparent;overflow:hidden}}
 .band{{position:absolute;left:0;right:0;top:0;height:720px;background:linear-gradient(to bottom,rgba(13,10,8,.76) 0%,rgba(13,10,8,.52) 50%,rgba(13,10,8,0) 100%)}}
+.dark{{background:linear-gradient(to bottom,rgba(13,10,8,.76) 0%,rgba(13,10,8,.74) 72%,rgba(13,10,8,0) 100%)}}
 .chip{{position:absolute;top:296px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;
   background:rgba(13,10,8,.72);border:1px solid rgba(212,175,90,.6);border-radius:40px;padding:8px 22px 8px 10px;
   font-family:Cinzel;font-weight:600;font-size:22px;letter-spacing:.28em;color:#D4AF5A;white-space:nowrap}}
@@ -66,7 +70,7 @@ svg.innerHTML=h;})();</script>""" % (TAIL_LEN, TAIL_W // 2)
 
 
 def overlay(page, shot, nsay, path):
-    h = '<div class="band"></div>'
+    h = '<div class="band%s"></div>' % (" dark" if shot.get("dark_band") else "")
     h += f'<div class="chip"><img src="{LOGO}">TAROT BY CHARU</div>'
     if shot.get("head"):
         h += '<div class="head">' + "<br>".join(md(l) for l in shot["head"]) + "</div>"
@@ -106,6 +110,31 @@ def base_frame(img):
     return bg
 
 
+def fades(s):
+    f = "" if s.get("cut_in") else f"fade=t=in:d={FADE},"
+    return f + ("" if s.get("cut_out") else f"fade=t=out:st={s['dur'] - FADE}:d={FADE},")
+
+
+def add_hits(wav, hits):
+    """Mix synthesized drum hits (no samples) into the music bed, ducking the bed around them."""
+    from scipy.io import wavfile
+    sr, m = wavfile.read(wav); m = m.astype(np.float64) / 32767; n = len(m)
+    rng = np.random.default_rng(3); L = int(sr * 1.6); tt = np.arange(L) / sr
+    boom = np.sin(2 * np.pi * (48 * tt + 70 * 0.05 * (1 - np.exp(-tt / 0.05)))) * np.exp(-tt / 0.38)
+    skin = np.sin(2 * np.pi * 150 * tt) * np.exp(-tt / 0.10)
+    slap = np.convolve(rng.normal(0, 1, L), np.ones(12) / 12, "same") * np.exp(-tt / 0.045)
+    stab = sum(np.sin(2 * np.pi * f * k * tt) / k for f in (146.83, 174.61, 220.0) for k in range(1, 7)) * np.exp(-tt / 0.30) / 6
+    h = (boom + 0.5 * skin + 0.9 * slap + 0.45 * stab) * np.minimum(1, tt / 0.002); h *= 0.8 / np.abs(h).max()
+    g = np.ones(n); t = np.arange(n) / sr
+    for x in hits:
+        g = np.minimum(g, np.clip(np.where(t < x, (x - t) / 0.15, 0.3 + (t - x - 0.7) / 1.2), 0.3, 1))
+    m *= g[:, None]
+    for x in hits:
+        i = int(x * sr); e = min(L, n - i); m[i:i + e] += h[:e, None]
+    m *= 0.89 / max(0.89, np.abs(m).max())
+    wavfile.write(wav, sr, (m * 32767).astype(np.int16))
+
+
 problems, segs, stills = [], [], []
 with sync_playwright() as pw:
     b = pw.chromium.launch(); pg = b.new_page(viewport={"width": W, "height": H})
@@ -125,7 +154,7 @@ with sync_playwright() as pw:
             inputs += ["-loop", "1", "-framerate", str(FPS), "-t", str(s["dur"]), "-i", str(o)]
             fc += f"[{last}][{k + 1}:v]overlay=0:0:enable='between(t,{times[k]},{times[k + 1] - 0.001})'[v{k}];"
             last = f"v{k}"
-        fc += f"[{last}]fade=t=in:d={FADE},fade=t=out:st={s['dur'] - FADE}:d={FADE},format=yuv420p[vo]"
+        fc += f"[{last}]{fades(s)}format=yuv420p[vo]"
         seg = out / f"seg{i}.mp4"
         sh(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", fc, "-map", "[vo]", "-t", str(s["dur"]), "-r", str(FPS),
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(seg)])
@@ -141,12 +170,17 @@ segs.append(seg); stills.append(Image.open(P(spec["end"])).convert("RGB").resize
 lst = out / "list.txt"; lst.write_text("".join(f"file '{p}'\n" for p in segs))
 sh(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out / "video.mp4")])
 total = sum(s["dur"] for s in spec["shots"]) + ed
-cuts, t = [], 0.0
+cuts, hits, t = [], [], 0.0
 for s in spec["shots"]:
+    if s.get("hit"):
+        hits.append(round(t, 2))
     for x in s.get("say", []):
         cuts.append(round(t + float(x["at"]), 2))
     t += s["dur"]; cuts.append(round(t, 2))
+cuts = [c for c in cuts if c not in hits]
 sh([sys.executable, "-I", str(kit / "music.py"), f"{total:.2f}", ",".join(map(str, cuts)), str(out / "m.wav"), str(spec.get("music_seed", "9"))])
+if hits:
+    add_hits(out / "m.wav", hits)
 sh(["ffmpeg", "-y", "-v", "error", "-i", str(out / "video.mp4"), "-i", str(out / "m.wav"), "-filter_complex",
     f"[1:a]afade=t=out:st={total - 1.2}:d=1.2,alimiter=limit=0.89[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy",
     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(out / "reel.mp4")])
@@ -173,5 +207,5 @@ sheet.save(out / "safezone.jpg", quality=88)
 for p in out.glob("ov*_*.png"): p.unlink()
 for p in list(out.glob("base*.png")) + list(out.glob("seg*.mp4")) + [out / "video.mp4", out / "m.wav", lst]:
     p.unlink(missing_ok=True)
-print(json.dumps({"total": round(total, 2), "cuts": cuts, "problems": problems}))
+print(json.dumps({"total": round(total, 2), "cuts": cuts, "hits": hits, "problems": problems}))
 sys.exit(1 if problems else 0)
