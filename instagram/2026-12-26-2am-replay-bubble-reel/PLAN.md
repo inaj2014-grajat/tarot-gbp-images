@@ -30,3 +30,6 @@ stillreel.py gained "cut_in", "cut_out", "hit" and "dark_band" for this. Reels t
 
 ## Rev 4 (Rajat, 17 Dec 2026: "Still replaying reads like replying")
 Top line is now "2 AM." / "My brain is still at dinner." and the caption no longer says replaying or replay. Files: shots-r4.json, spec-r4.json, reel-r4.mp4. Everything else is rev 3.
+
+## Rev 5 (Rajat, 17 Dec 2026: "But why she is sitting on a small table alone at dinner when the next shot has dadi")
+New restaurant picture: Tara and Dadi at one table laid for both, same Dadi as the close-up. Files: shots-r5.json, spec-r5.json, reel-r5.mp4. Everything else is rev 4.

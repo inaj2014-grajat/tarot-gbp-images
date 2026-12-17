@@ -601,9 +601,10 @@
    "restaurant",
    "aunty",
    "funny",
-   "drama"
+   "drama",
+   "dadi"
   ],
-  "desc": "Illustration, look B, 9:16: close-up of an aunty in a magenta saree, spoon frozen halfway. Flow 17 Dec 2026, 0 credits."
+  "desc": "Illustration, look B, 9:16: close-up of Dadi (Rajat reads her as Dadi) in a magenta saree, spoon frozen halfway. Flow 17 Dec 2026, 0 credits."
  },
  "tara-restaurant-frozen": {
   "tags": [
@@ -616,5 +617,18 @@
    "drama"
   ],
   "desc": "Illustration, look B, 9:16: close-up of Tara frozen with a piece of naan in her hand. Flow 17 Dec 2026, 0 credits."
+ },
+ "tara-dadi-restaurant": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "night",
+   "restaurant",
+   "waiter",
+   "dadi",
+   "family",
+   "drama"
+  ],
+  "desc": "Illustration, look B, 9:16: Tara and Dadi (magenta saree) at one restaurant table, waiter serving Tara, spotlight. Flow 17 Dec 2026, 0 credits."
  }
 }
