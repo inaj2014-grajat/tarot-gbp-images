@@ -1,0 +1,125 @@
+{
+ "end": "end.png",
+ "end_dur": 4.4,
+ "music_seed": "26",
+ "shots": [
+  {
+   "img": "tara-2am-upright.jpg",
+   "dur": 3.0,
+   "cut_in": true,
+   "hit": true,
+   "head": [
+    "2 AM.",
+    "**My brain is still at dinner.**"
+   ],
+   "say": [
+    {
+     "text": "What did I say\nto the waiter?",
+     "at": 0.6,
+     "box": [
+      600,
+      690
+     ],
+     "tip": [
+      543,
+      1016
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-dadi-restaurant.jpg",
+   "dur": 3.2,
+   "cut_out": true,
+   "head": [
+    "9 PM.",
+    "**The incident.**"
+   ],
+   "say": [
+    {
+     "text": "Enjoy your meal.",
+     "at": 0.4,
+     "box": [
+      450,
+      770
+     ],
+     "tip": [
+      250,
+      1000
+     ]
+    },
+    {
+     "text": "You too.",
+     "at": 1.7,
+     "box": [
+      575,
+      925
+     ],
+     "tip": [
+      465,
+      1150
+     ]
+    }
+   ],
+   "dark_band": true
+  },
+  {
+   "img": "waiter-closeup.jpg",
+   "dur": 0.7,
+   "cut_in": true,
+   "cut_out": true,
+   "hit": true
+  },
+  {
+   "img": "aunty-restaurant-closeup.jpg",
+   "dur": 0.7,
+   "cut_in": true,
+   "cut_out": true,
+   "hit": true
+  },
+  {
+   "img": "tara-restaurant-frozen.jpg",
+   "dur": 2.4,
+   "cut_in": true,
+   "hit": true,
+   "say": [
+    {
+     "text": "I can never\ncome back here.",
+     "at": 0.45,
+     "box": [
+      540,
+      650
+     ],
+     "tip": [
+      547,
+      1270
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-2am-window.jpg",
+   "dur": 4.8,
+   "head": [
+    "Just overthinking,",
+    "**or something real?**"
+   ],
+   "say": [
+    {
+     "text": "It’s never really\nabout the waiter.",
+     "at": 2.1,
+     "box": [
+      400,
+      770
+     ],
+     "tip": [
+      640,
+      1050
+     ]
+    }
+   ],
+   "head_px": 84,
+   "dark_band": true
+  }
+ ]
+}

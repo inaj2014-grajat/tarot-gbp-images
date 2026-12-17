@@ -1,0 +1,43 @@
+{
+ "format": "reel",
+ "series": "tara",
+ "engine": "stillreel",
+ "ai_generated": true,
+ "display_font": "inter",
+ "slides": [
+  {
+   "type": "hook",
+   "head": "2 AM. My brain is still at dinner."
+  },
+  {
+   "type": "hook",
+   "name": "turn",
+   "head": "",
+   "say": [
+    {
+     "text": "What did I say to the waiter?"
+    },
+    {
+     "text": "Enjoy your meal."
+    },
+    {
+     "text": "You too."
+    },
+    {
+     "text": "I can never come back here."
+    },
+    {
+     "text": "It’s never really about the waiter."
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "quote": "Ask Charu.",
+   "label": "What is really keeping you up?",
+   "line": "So that you know. Just for yourself.",
+   "cta": "Call or WhatsApp 99108 40042"
+  }
+ ],
+ "revision": 6
+}

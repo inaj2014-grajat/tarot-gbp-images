@@ -33,3 +33,6 @@ Top line is now "2 AM." / "My brain is still at dinner." and the caption no long
 
 ## Rev 5 (Rajat, 17 Dec 2026: "But why she is sitting on a small table alone at dinner when the next shot has dadi")
 New restaurant picture: Tara and Dadi at one table laid for both, same Dadi as the close-up. Files: shots-r5.json, spec-r5.json, reel-r5.mp4. Everything else is rev 4.
+
+## Rev 6 (Rajat, 17 Dec 2026: "Just overthinking or something real ia not being read")
+Window shot: the top line is 84 px (was 60) and alone for 2.1 s, then one bubble. "So what is keeping me up?" is dropped; the end card asks it. Shot is 4.8 s (was 4.0), reel 19.2 s. Files: shots-r6.json, spec-r6.json, reel-r6.mp4.

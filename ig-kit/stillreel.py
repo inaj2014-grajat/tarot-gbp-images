@@ -11,7 +11,7 @@ shots.json: {"end": "end.png" (1080x1920), "end_dur": 4.5, "music_seed": "21",
   A "\n" in a bubble text forces a line break (use it to avoid a lone word on the last line).
 Optional per shot, for drama (Rajat, 17 Dec 2026, "Needs more drama"): "cut_in"/"cut_out": true = hard cut instead of a
 fade; "hit": true = a drum hit on the shot's first frame, with the music ducked under it and no bell on that cut.
-"dark_band": true = a darker band behind the top text, for a picture that is bright there.
+"head_px": size of the top text (default 60). "dark_band": true = a darker band behind the top text, for a picture that is bright there.
 box/tip are pixels of the 1080x1920 frame. A bubble shows from `at` seconds after the cut to the end of the shot.
 Writes reel.mp4, cover.jpg (shot 1 with all its bubbles), contact.jpg, safezone.jpg; prints JSON with problems.
 Exit 1 if any text leaves the Reels safe area (y 270-1250, x 65-1015, nothing right of x 850 below y 1150) or the reel
@@ -73,7 +73,8 @@ def overlay(page, shot, nsay, path):
     h = '<div class="band%s"></div>' % (" dark" if shot.get("dark_band") else "")
     h += f'<div class="chip"><img src="{LOGO}">TAROT BY CHARU</div>'
     if shot.get("head"):
-        h += '<div class="head">' + "<br>".join(md(l) for l in shot["head"]) + "</div>"
+        px = f' style="font-size:{shot["head_px"]}px"' if shot.get("head_px") else ""
+        h += f'<div class="head"{px}>' + "<br>".join(md(l) for l in shot["head"]) + "</div>"
     h += f'<svg id="tails" width="{W}" height="{H}" style="position:absolute;top:0;left:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))" fill="#FBF5E8"></svg>'
     for b in shot.get("say", [])[:nsay]:
         (bx, by), (tx, ty) = b["box"], b["tip"]
