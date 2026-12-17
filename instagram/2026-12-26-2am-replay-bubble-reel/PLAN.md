@@ -27,3 +27,6 @@ Claude's reading, not his words: show the awkward moment instead of only talking
 3. 0.7 + 0.7 + 2.4 s Hard cuts with a drum hit each, like a TV serial: waiter, aunty, Tara frozen ("I can never come back here.").
 4. 4.0 s Window beat, unchanged. 5. 4.4 s End card, unchanged.
 stillreel.py gained "cut_in", "cut_out", "hit" and "dark_band" for this. Reels that do not use them build exactly as before (checked on rev 1).
+
+## Rev 4 (Rajat, 17 Dec 2026: "Still replaying reads like replying")
+Top line is now "2 AM." / "My brain is still at dinner." and the caption no longer says replaying or replay. Files: shots-r4.json, spec-r4.json, reel-r4.mp4. Everything else is rev 3.
