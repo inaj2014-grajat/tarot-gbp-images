@@ -10,6 +10,7 @@ Used by the `tarot-ig-publisher` skill. Everything renders in a cloud workspace 
 | `music.py DUR CUTS out.wav [seed]` | Tanpura drone + pad + bells on each cut. No samples, no licensed audio |
 | `flowreel.py spec.json OUT/` | Series Reel from scenes (AI clip with timed text, chat bubbles, card end slides), fade-through-black, 2 s hold, brand music; checks the Instagram safe area, length and frame-1 text; writes `reel.mp4`, `contact.jpg`, `safezone.jpg`, `build.json` (exit 1 = do not publish) |
 | `stillreel.py shots.json OUT/` | Still (bubble-text) Reel, 0 Flow credits: 9:16 Flow stills shown whole, top caption, timed speech bubbles ("\n" forces a line break), Ask Charu end card from `endcard.py KIT PHOTO OUT.png "question" [top] [height]`, music bed; checks the safe area; writes `reel.mp4`, `cover.jpg`, `contact.jpg`, `safezone.jpg` (exit 1 = do not publish). First used 14 Dec 2026 (`instagram/2026-12-18-job-offer-bubble-reel/`) |
+| `talkreel.py shots.json OUT/` | Talking (lip-sync) Reel from Flow clips: logo and headline at the top, name and subtitle box, quiet music under the voices, Ask Charu end card from `endcard.py`; reports text outside the safe area. Use this copy, not the older ones inside the 12 and 16 Dec post folders (those draw a broken logo) |
 | `fonts/` | Cinzel, Lora, Tiro Devanagari Hindi (OFL) used by `flowreel.py` |
 | `lint_ig.py --caption c.txt --spec s.json` | Instagram limits + brand rules. Exit 1 = do not publish |
 | `cards.json` | All 78 Rider-Waite (1909, public domain) cards → Hugging Face file |
