@@ -1,0 +1,21 @@
+# 2 AM replay — bubble-text reel (still pictures), for Sat 26 Dec 2026
+Status: NOT BUILT. Needs 3 new Flow stills. Rajat asked on 17 Dec 2026 (chat): "Create a static image reel with bubbles", "Come up with new pics", and chose Flow in Chrome for the pictures. Copy below is Claude's draft; Rajat has not approved it.
+Replaces the talking-reel version of Notion row IG-22 (https://app.notion.com/p/43158192621181e19215f4b4814780c8). Update that row, do not add a new one.
+
+## Pictures (Flow, project "Tarot cast - style stills", Nano Banana 2.1, 9:16, x1)
+Use the cast sheet "Four characters and cat standing" as the reference. Check that 0 credits are charged. Download each at 1K Original size.
+Common text: "One single illustration, one continuous frame, flat 2D gouache style matching the reference. Tara, about 30, Indian, shoulder-length dark hair, emerald kurta; grey and white cat. Bedroom at 2 AM, warm bedside lamp, dark window with city buildings. Upper half of the frame is plain dark wall. Calm, understated expressions. No text, letters, logos or screens."
+1. tara-2am-blanket.jpg: Tara lying in bed, blanket pulled up to just under her wide-open eyes, staring at the ceiling, cat asleep on her stomach.
+2. tara-2am-pillow.jpg: Tara sitting up in bed hugging a pillow over the top of her head, her face visible, mildly embarrassed; the cat beside her looks at her, unimpressed.
+3. tara-2am-window.jpg: Tara sitting on the edge of the bed next to the window, quiet and thoughtful, a hint of a smile, cat beside her.
+
+## Beats (about 16 s)
+1. 3.4 s. Top: "2 AM." / "**Still replaying dinner.**" Bubble: The waiter said, ‘Enjoy your meal.’
+2. 4.0 s. No top text. Bubbles: And I said, ‘You too.’ / Why am I like this?
+3. 4.0 s. Top: "Just overthinking," / "**or something real?**" Bubbles: It's never really about the waiter. / So what is keeping me up?
+4. End card 4.5 s on picture 3: "What is really keeping you up?" (ig-kit/endcard.py)
+
+## Build
+1. Save the stills here and in ig-kit/photos/ with tags in photos.json. Write shots.json like instagram/2026-12-18-job-offer-bubble-reel/shots.json, with box/tip set from the real pictures.
+2. endcard.py, then stillreel.py, then lint_ig.py. Look at contact.jpg and safezone.jpg: each tail on the right speaker, no lone last word, logo showing.
+3. Push, check the URLs, update row IG-22: title "2 AM replay bubble reel (Tara series 9)", new media, caption, spec and slides, Status Pending Approval (Rajat approved the talking version, not this one). Nothing goes to Buffer until he approves.
