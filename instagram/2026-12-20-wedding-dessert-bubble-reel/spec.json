@@ -1,6 +1,7 @@
 {
  "format": "reel",
  "series": "tara",
+ "revision": 2,
  "engine": "stillreel",
  "ai_generated": true,
  "display_font": "inter",

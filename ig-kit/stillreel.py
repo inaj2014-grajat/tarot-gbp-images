@@ -14,7 +14,7 @@ Writes reel.mp4, cover.jpg (shot 1 with all its bubbles), contact.jpg, safezone.
 Exit 1 if any text leaves the Reels safe area (y 270-1250, x 65-1015, nothing right of x 850 below y 1150) or the reel
 runs past 20 s.
 """
-import json, sys, pathlib, subprocess, html
+import base64, json, sys, pathlib, subprocess, html
 import numpy as np
 from PIL import Image, ImageDraw
 from playwright.sync_api import sync_playwright
@@ -25,6 +25,10 @@ kit = pathlib.Path(__file__).resolve().parent
 W, H, FPS, FADE = 1080, 1920, 24, 0.25
 SAFE = dict(x0=65, x1=1015, y0=270, y1=1250, rail_y=1150, rail_x=850)
 TAIL_LEN, TAIL_W = 80, 36
+
+
+# set_content() pages cannot load file:// images, so the logo is embedded.
+LOGO = "data:image/png;base64," + base64.b64encode((kit / "assets/logo.png").read_bytes()).decode()
 
 
 def P(p):
@@ -63,7 +67,7 @@ svg.innerHTML=h;})();</script>""" % (TAIL_LEN, TAIL_W // 2)
 
 def overlay(page, shot, nsay, path):
     h = '<div class="band"></div>'
-    h += f'<div class="chip"><img src="{(kit/"assets/logo.png").as_uri()}">TAROT BY CHARU</div>'
+    h += f'<div class="chip"><img src="{LOGO}">TAROT BY CHARU</div>'
     if shot.get("head"):
         h += '<div class="head">' + "<br>".join(md(l) for l in shot["head"]) + "</div>"
     h += f'<svg id="tails" width="{W}" height="{H}" style="position:absolute;top:0;left:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))" fill="#FBF5E8"></svg>'
