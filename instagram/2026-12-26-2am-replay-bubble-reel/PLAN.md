@@ -1,5 +1,5 @@
 # 2 AM replay — bubble-text reel (still pictures), for Sat 26 Dec 2026
-Status: NOT BUILT. Needs 3 new Flow stills. Rajat asked on 17 Dec 2026 (chat): "Create a static image reel with bubbles", "Come up with new pics", and chose Flow in Chrome for the pictures. Copy below is Claude's draft; Rajat has not approved it.
+Status: BUILT 17 Dec 2026, waiting for Rajat's approval (Notion IG-22). Nothing is in Buffer. The end card was made with `endcard.py ... "What is really keeping you up?" 60 1936`, so Flow's mark shows whole. Rajat asked on 17 Dec 2026 (chat): "Create a static image reel with bubbles", "Come up with new pics", and chose Flow in Chrome for the pictures. Copy below is Claude's draft; Rajat has not approved it.
 Replaces the talking-reel version of Notion row IG-22 (https://app.notion.com/p/43158192621181e19215f4b4814780c8). Update that row, do not add a new one.
 
 ## Pictures (Flow, project "Tarot cast - style stills", Nano Banana 2.1, 9:16, x1)

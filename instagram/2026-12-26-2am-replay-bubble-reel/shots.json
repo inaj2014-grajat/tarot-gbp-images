@@ -1,0 +1,94 @@
+{
+ "end": "end.png",
+ "end_dur": 4.5,
+ "music_seed": "26",
+ "shots": [
+  {
+   "img": "tara-2am-blanket.jpg",
+   "dur": 3.4,
+   "head": [
+    "2 AM.",
+    "**Still replaying dinner.**"
+   ],
+   "say": [
+    {
+     "text": "The waiter said,\n‘Enjoy your meal.’",
+     "at": 0.6,
+     "box": [
+      470,
+      965
+     ],
+     "tip": [
+      375,
+      1240
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-2am-pillow.jpg",
+   "dur": 4.0,
+   "say": [
+    {
+     "text": "And I said, ‘You too.’",
+     "at": 0.4,
+     "box": [
+      560,
+      640
+     ],
+     "tip": [
+      540,
+      1000
+     ]
+    },
+    {
+     "text": "Why am I\nlike this?",
+     "at": 1.9,
+     "box": [
+      860,
+      850
+     ],
+     "tip": [
+      560,
+      1010
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-2am-window.jpg",
+   "dur": 4.0,
+   "head": [
+    "Just overthinking,",
+    "**or something real?**"
+   ],
+   "say": [
+    {
+     "text": "It’s never really\nabout the waiter.",
+     "at": 0.4,
+     "box": [
+      345,
+      645
+     ],
+     "tip": [
+      630,
+      1040
+     ]
+    },
+    {
+     "text": "So what is\nkeeping me up?",
+     "at": 1.9,
+     "box": [
+      765,
+      830
+     ],
+     "tip": [
+      670,
+      1057
+     ],
+     "px": 48
+    }
+   ]
+  }
+ ]
+}
