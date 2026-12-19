@@ -36,3 +36,6 @@ New restaurant picture: Tara and Dadi at one table laid for both, same Dadi as t
 
 ## Rev 6 (Rajat, 17 Dec 2026: "Just overthinking or something real ia not being read")
 Window shot: the top line is 84 px (was 60) and alone for 2.1 s, then one bubble. "So what is keeping me up?" is dropped; the end card asks it. Shot is 4.8 s (was 4.0), reel 19.2 s. Files: shots-r6.json, spec-r6.json, reel-r6.mp4.
+
+## Rev 7 (Rajat, 19 Dec 2026: "Ok change the 26th"; approved in chat)
+New end card: Dadi leans in from the corner and says "Send this to your 2 AM overthinker." 1.9 s after "Ask Charu." shows. End card 5.1 s (was 4.4), reel 19.9 s. Files: shots-r7.json, spec-r7.json, reel-r7.mp4, dadi-corner.jpg. Everything else is rev 6.
