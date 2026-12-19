@@ -1,0 +1,95 @@
+{
+ "end": "end.png",
+ "end_dur": 6.0,
+ "music_seed": "23",
+ "shots": [
+  {
+   "img": "tara-wardrobe-phone.jpg",
+   "dur": 3.0,
+   "head": [
+    "I’m over him.",
+    "**Totally over him.**"
+   ],
+   "head_px": 72,
+   "say": [
+    {
+     "text": "Let me just check\nhis story once.",
+     "at": 0.5,
+     "box": [
+      540,
+      860
+     ],
+     "tip": [
+      538,
+      1090
+     ]
+    }
+   ],
+   "cut_in": true
+  },
+  {
+   "img": "tara-wardrobe-flatmate.jpg",
+   "dur": 3.6,
+   "say": [
+    {
+     "text": "Is that my phone?",
+     "at": 0.2,
+     "box": [
+      430,
+      740
+     ],
+     "tip": [
+      402,
+      900
+     ]
+    },
+    {
+     "text": "On mine, he’d\nsee my name.",
+     "at": 1.5,
+     "box": [
+      800,
+      1040
+     ],
+     "tip": [
+      590,
+      1210
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-wardrobe-floor.jpg",
+   "dur": 3.8,
+   "say": [
+    {
+     "text": "I said I’m over him.",
+     "at": 0.3,
+     "box": [
+      390,
+      720
+     ],
+     "tip": [
+      560,
+      1080
+     ]
+    },
+    {
+     "text": "So why am I\nstill checking?",
+     "at": 1.6,
+     "box": [
+      690,
+      925
+     ],
+     "tip": [
+      590,
+      1090
+     ]
+    }
+   ]
+  }
+ ],
+ "end_pop": {
+  "img": "end2.png",
+  "at": 2.2
+ }
+}

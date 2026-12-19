@@ -630,5 +630,74 @@
    "drama"
   ],
   "desc": "Illustration, look B, 9:16: Tara and Dadi (magenta saree) at one restaurant table, waiter serving Tara, spotlight. Flow 17 Dec 2026, 0 credits."
+ },
+ "tara-wardrobe-phone": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "night",
+   "relationship",
+   "wardrobe",
+   "cat",
+   "funny",
+   "phone"
+  ],
+  "desc": "Illustration, look B, 9:16: Tara cross-legged inside an open wardrobe at night, phone glow on her face, cat outside. Flow original 768x1376.",
+  "use": "hook"
+ },
+ "tara-wardrobe-flatmate": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "night",
+   "relationship",
+   "wardrobe",
+   "cat",
+   "flatmate",
+   "phone"
+  ],
+  "desc": "Illustration, look B, 9:16: Flatmate finds Tara sitting in the wardrobe hugging a phone, cat on the floor. Flow original 768x1376.",
+  "use": "hook"
+ },
+ "tara-wardrobe-floor": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "night",
+   "relationship",
+   "wardrobe",
+   "cat",
+   "calm"
+  ],
+  "desc": "Illustration, look B, 9:16: Tara alone on the floor against the closed wardrobe, city lights in the window, cat asleep. Flow original 768x1376.",
+  "use": "message"
+ },
+ "flatmate-corner": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "night",
+   "relationship",
+   "wardrobe",
+   "cat",
+   "flatmate",
+   "share"
+  ],
+  "desc": "Illustration, look B, 9:16: Flatmate leans in from the bottom left corner, hand beside her mouth, looking at the viewer; Tara behind her on the floor. Flow original 768x1376.",
+  "use": "message"
+ },
+ "flatmate-to-viewer": {
+  "tags": [
+   "series-tara",
+   "illustration",
+   "night",
+   "relationship",
+   "wardrobe",
+   "cat",
+   "flatmate",
+   "phone"
+  ],
+  "desc": "Illustration, look B, 9:16: Flatmate waist-up looking at the viewer with a phone, Tara hiding in the wardrobe behind. Not used in a post yet. Flow original 768x1376.",
+  "use": "hook"
  }
 }

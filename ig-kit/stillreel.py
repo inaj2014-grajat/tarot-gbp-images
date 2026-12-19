@@ -8,6 +8,7 @@ Usage: python3 -I stillreel.py shots.json OUTDIR
 shots.json: {"end": "end.png" (1080x1920), "end_dur": 4.5, "music_seed": "21",
   "shots": [{"img": "a.jpg", "dur": 3.2, "head": ["Line one", "**gold line**"],
              "say": [{"text": "Hi.", "at": 0.4, "box": [x, y], "tip": [x, y], "px": 50}]}]}
+  Optional "end_pop": {"img": "end2.png", "at": 1.8} swaps the end card for a second picture at that second (a bubble popping in).
   A "\n" in a bubble text forces a line break (use it to avoid a lone word on the last line).
 Optional per shot, for drama (Rajat, 17 Dec 2026, "Needs more drama"): "cut_in"/"cut_out": true = hard cut instead of a
 fade; "hit": true = a drum hit on the shot's first frame, with the music ducked under it and no bell on that cut.
@@ -164,9 +165,16 @@ with sync_playwright() as pw:
 
 ed = spec["end_dur"]; seg = out / "seg_end.mp4"
 check_safe_end = []  # the end card is a full picture; its text block is checked by eye on safezone.jpg
-sh(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS), "-t", str(ed), "-i", str(P(spec["end"])),
-    "-vf", f"scale={W}:{H},fade=t=in:d={FADE},format=yuv420p", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(seg)])
-segs.append(seg); stills.append(Image.open(P(spec["end"])).convert("RGB").resize((W, H)))
+pop = spec.get("end_pop")
+last_end = P(pop["img"]) if pop else P(spec["end"])
+inputs = ["-loop", "1", "-framerate", str(FPS), "-t", str(ed), "-i", str(P(spec["end"]))]
+fc = f"[0:v]scale={W}:{H}[e]"
+if pop:
+    inputs += ["-loop", "1", "-framerate", str(FPS), "-t", str(ed), "-i", str(last_end)]
+    fc = f"[0:v]scale={W}:{H}[a];[1:v]scale={W}:{H}[b];[a][b]overlay=0:0:enable='gte(t,{pop['at']})'[e]"
+sh(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", fc + f";[e]fade=t=in:d={FADE},format=yuv420p[vo]", "-map", "[vo]",
+    "-t", str(ed), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(seg)])
+segs.append(seg); stills.append(Image.open(last_end).convert("RGB").resize((W, H)))
 
 lst = out / "list.txt"; lst.write_text("".join(f"file '{p}'\n" for p in segs))
 sh(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out / "video.mp4")])
@@ -178,6 +186,8 @@ for s in spec["shots"]:
     for x in s.get("say", []):
         cuts.append(round(t + float(x["at"]), 2))
     t += s["dur"]; cuts.append(round(t, 2))
+if pop:
+    cuts.append(round(t + float(pop["at"]), 2))
 cuts = [c for c in cuts if c not in hits]
 sh([sys.executable, "-I", str(kit / "music.py"), f"{total:.2f}", ",".join(map(str, cuts)), str(out / "m.wav"), str(spec.get("music_seed", "9"))])
 if hits:
