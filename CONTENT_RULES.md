@@ -2,7 +2,7 @@
 
 Read this file at the start of every draft and revise run, for Instagram and Google. These rules come from Rajat's own feedback, and they sit on top of each skill's brand canon. When a skill default conflicts with this file, this file wins. Add new rules here whenever Rajat rejects or reworks something, quoting his words, so the same rework never happens twice.
 
-Last updated: 7 Dec 2026.
+Last updated: 20 Dec 2026.
 
 ## 1. Every post ends on hope
 Every post and video, whatever the theme, must leave her feeling good, or hopeful that talking to Charu will help.
@@ -206,3 +206,9 @@ Flow had 52 credits left (reset 24 Dec); a lip-sync talking reel needs about 96.
 - **Everyone in a close-up must be in the wide shot first (Rajat, 17 Dec 2026).** On the 2 AM reel he asked: "But why she is sitting on a small table alone at dinner when the next shot has dadi". The older woman was meant as a stranger, but an older woman in a saree reads as Dadi. Before building, check the pictures in order: the same people, seats and table from one shot to the next, and nobody appears who was not already there.
 - **One thing to read at a time (Rajat, 17 Dec 2026).** On the 2 AM reel he said: "Just overthinking or something real ia not being read". That line shared a 4-second shot with two bubbles, 18 words in all. Allow about one second for every 3 words on a shot. When a top line matters, show it alone for about 2 seconds before the first bubble, and cut a bubble that only repeats the end card.
 - **No share request in the middle of the story (Rajat, 19 Dec 2026).** On the first cut of the "over him" reel the flatmate turned to the viewer mid-story with “Send this to the friend who is ‘over him’ too.” He said: "The send message in between doesn't work. Maybe instead, on the last slide, add a corner where flatmate says to share". An on-screen share request goes on the last slide only: a cast member leans in from a corner and says it in a bubble, after “Ask Charu.” and the number have shown for about 2 seconds. Built with `"end_pop"` in `stillreel.py`. On 19 Dec he also approved it for the 26 Dec reel, with Dadi asking (“Send this to your 2 AM overthinker.”), because the flatmate is not in that story: the person in the corner must already be in the reel. Make the card with `ig-kit/endcard_corner.py`. This is a test on two reels (23 and 26 Dec; 18 and 20 Dec are without it), not yet a rule for every reel.
+
+## 13. Images must be new every week; Wednesday hooks (Rajat, 20 Dec 2026)
+On the 21/23/25 Dec drafts Rajat said: "Change the images. You keep on using the same ones." and "I didn't like the should I wait before I decide post. Change it."
+- Reusing base photos (`window-chai`, `three-cards-hermit`) or a library crop (`family-evening`) still counts as "the same ones". Make new photos in Flow for every Google post. If Chrome and Flow can't be reached, say so in the row and ask; don't fall back to library photos. He chose to redo the images in a Chrome session.
+- Rejected: Card Insight "The Hermit" with hook "Should I wait before I decide?" (a general pause, not a concrete question). Of three options he picked Eight of Pentacles with "Should I ask for a raise?". Card Insight hooks name one concrete decision.
+- Don't zoom a photo to dodge a clash with its props (the 23 Dec Hermit crop). Pick a photo where the hook already sits on a plain area.
