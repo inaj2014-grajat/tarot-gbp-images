@@ -1,0 +1,58 @@
+{
+ "fps": 24,
+ "shots": {
+  "s1": {
+   "img": "tara-office-chaos-santa.jpg",
+   "dur": 3.4,
+   "figures": [
+    {
+     "point": [
+      700,
+      1250
+     ],
+     "top": 1130,
+     "waist": 1440,
+     "amp": 2.6,
+     "period": 3.2,
+     "phase": 0.0,
+     "sigh_at": 0.25
+    }
+   ]
+  },
+  "s2": {
+   "img": "tara-office-colleague-empty.jpg",
+   "dur": 4.6,
+   "figures": [
+    {
+     "point": [
+      700,
+      1250
+     ],
+     "top": 1150,
+     "waist": 1440,
+     "amp": 2.4,
+     "period": 3.2,
+     "phase": 0.4
+    }
+   ]
+  },
+  "s3": {
+   "img": "tara-office-window-chai-hat.jpg",
+   "dur": 4.4,
+   "figures": [
+    {
+     "point": [
+      860,
+      1150
+     ],
+     "top": 980,
+     "waist": 1320,
+     "amp": 2.4,
+     "period": 3.4,
+     "phase": 0.1,
+     "sigh_at": 2.0
+    }
+   ]
+  }
+ }
+}

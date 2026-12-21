@@ -1,0 +1,58 @@
+{
+ "fps": 24,
+ "shots": {
+  "s1": {
+   "img": "tara-boxes-tape-empty.jpg",
+   "dur": 3.6,
+   "figures": [
+    {
+     "point": [
+      600,
+      1180
+     ],
+     "top": 1060,
+     "waist": 1340,
+     "amp": 2.4,
+     "period": 3.0,
+     "phase": 0.3,
+     "sigh_at": 1.9
+    }
+   ]
+  },
+  "s2": {
+   "img": "tara-boxes-videocall.jpg",
+   "dur": 4.4,
+   "figures": [
+    {
+     "point": [
+      620,
+      1150
+     ],
+     "top": 960,
+     "waist": 1250,
+     "amp": 2.4,
+     "period": 3.2,
+     "phase": 0.0
+    }
+   ]
+  },
+  "s3": {
+   "img": "tara-balcony-boxes-chai.jpg",
+   "dur": 4.4,
+   "figures": [
+    {
+     "point": [
+      600,
+      1130
+     ],
+     "top": 1080,
+     "waist": 1310,
+     "amp": 2.2,
+     "period": 3.4,
+     "phase": 0.2,
+     "sigh_at": 2.0
+    }
+   ]
+  }
+ }
+}

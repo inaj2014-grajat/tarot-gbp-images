@@ -62,12 +62,16 @@ body, js, T = [], [], 0.0
 cuts = []
 for i, s in enumerate(spec["shots"]):
     full = fit(P(s["img"])); en = s.get("enter"); sid = f"s{i + 1}"
-    layers = []
+    layers = []; lv = s.get("life")  # picture with breathing (lifelayer.py), replaces the still
+    if lv: shutil.copy(P(lv), A / f"{sid}-life.mp4")
+    # HyperFrames needs a timed <video> to be a direct child of the stage, with an id, so it goes before the shot's div.
+    if lv: body.append(f'<video id="{sid}life" class="pic" src="assets/{sid}-life.mp4" muted playsinline data-start="{round(T, 3)}" data-duration="{s["dur"]}" data-track-index="0"></video>')
+    pic = lambda still: "" if lv else f'<img class="pic" src="assets/{still}">'
     if en:
         empty = fit(P(en["empty"])); m, (bx, by, bw, bh) = mask(full, empty)
         save((empty * VIG).astype(np.uint8), f"{sid}-bg.jpg")
         Image.fromarray(np.dstack([(full * VIG).astype(np.uint8), (m * 255).astype(np.uint8)])).save(A / f"{sid}-who.png")
-        layers.append(f'<img class="pic" src="assets/{sid}-bg.jpg"><img class="pic" id="{sid}who" src="assets/{sid}-who.png">')
+        layers.append(pic(f"{sid}-bg.jpg") + f'<img class="pic" id="{sid}who" src="assets/{sid}-who.png">')
         a0 = round(T + en["at"], 3)
         if en["from"] == "rise":
             # Box front stays in front of the rising pet: the empty picture below the pet's lowest row, per column.
@@ -82,8 +86,9 @@ for i, s in enumerate(spec["shots"]):
         else:
             dist = (W - bx + 30) if en["from"] == "right" else -(bx + bw + 30)
             js.append(f"tl.fromTo('#{sid}who',{{x:{dist}}},{{x:0,duration:{en['dur']},ease:'power3.out'}},{a0});")
+            js.append(f"tl.to('#{sid}who',{{y:-4,duration:0.22,ease:'sine.out',yoyo:true,repeat:1}},{round(a0 + en['dur'], 3)});")
     else:
-        save((full * VIG).astype(np.uint8), f"{sid}.jpg"); layers.append(f'<img class="pic" src="assets/{sid}.jpg">')
+        save((full * VIG).astype(np.uint8), f"{sid}.jpg"); layers.append(pic(f"{sid}.jpg"))
     h = ""
     if s.get("head"):
         l1, *rest = s["head"]

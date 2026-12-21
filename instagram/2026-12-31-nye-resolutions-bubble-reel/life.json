@@ -1,0 +1,90 @@
+{
+ "fps": 24,
+ "shots": {
+  "s1": {
+   "img": "tara-nye-asleep-empty.jpg",
+   "dur": 3.8,
+   "figures": [
+    {
+     "ellipse": [
+      560,
+      1250,
+      150,
+      170
+     ],
+     "amp": 3.2,
+     "period": 3.6,
+     "phase": 0.0
+    },
+    {
+     "ellipse": [
+      300,
+      1200,
+      95,
+      60
+     ],
+     "amp": 1.6,
+     "period": 2.4,
+     "phase": 0.5
+    }
+   ]
+  },
+  "s2": {
+   "img": "tara-nye-notebook-flatmate.jpg",
+   "dur": 4.4,
+   "figures": [
+    {
+     "point": [
+      600,
+      1200
+     ],
+     "top": 1110,
+     "waist": 1380,
+     "amp": 2.2,
+     "period": 3.2,
+     "phase": 0.1
+    },
+    {
+     "point": [
+      220,
+      1300
+     ],
+     "top": 1230,
+     "waist": 1370,
+     "amp": 1.5,
+     "period": 2.4,
+     "phase": 0.6
+    }
+   ]
+  },
+  "s3": {
+   "img": "tara-nye-fireworks-window.jpg",
+   "dur": 4.4,
+   "figures": [
+    {
+     "point": [
+      790,
+      1200
+     ],
+     "top": 930,
+     "waist": 1300,
+     "amp": 2.2,
+     "period": 3.4,
+     "phase": 0.2,
+     "sigh_at": 2.0
+    },
+    {
+     "point": [
+      530,
+      1150
+     ],
+     "top": 1040,
+     "waist": 1230,
+     "amp": 1.5,
+     "period": 2.4,
+     "phase": 0.4
+    }
+   ]
+  }
+ }
+}
