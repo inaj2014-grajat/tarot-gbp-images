@@ -1,0 +1,46 @@
+{
+ "format": "reel",
+ "series": "tara",
+ "engine": "directreel",
+ "ai_generated": true,
+ "display_font": "inter",
+ "slides": [
+  {
+   "type": "hook",
+   "head": "My 2026 at work: 3 bosses. 2 re-orgs."
+  },
+  {
+   "type": "hook",
+   "name": "turn",
+   "head": "",
+   "say": [
+    {
+     "text": "And one laptop crash."
+    },
+    {
+     "text": "2027 will be calmer, na?"
+    },
+    {
+     "text": "Who’s going to tell my calendar?"
+    },
+    {
+     "text": "I just want to know what’s coming."
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "quote": "Ask Charu.",
+   "label": "What does 2027 hold for your work?",
+   "line": "So that you know. Just for yourself.",
+   "cta": "Call or WhatsApp 99108 40042",
+   "say": [
+    {
+     "text": "Send this to your re-org survivor."
+    }
+   ]
+  }
+ ],
+ "revision": 2,
+ "output": "reel-r2.mp4"
+}
