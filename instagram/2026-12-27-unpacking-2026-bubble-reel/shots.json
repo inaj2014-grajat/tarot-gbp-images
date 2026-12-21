@@ -1,0 +1,84 @@
+{
+ "end": "end.png",
+ "end_dur": 4.6,
+ "music_seed": "27",
+ "shots": [
+  {
+   "img": "tara-boxes-tape-cat.jpg",
+   "dur": 3.6,
+   "head": [
+    "My 2026 recap:",
+    "**Moved flats twice.**"
+   ],
+   "head_px": 64,
+   "say": [
+    {
+     "text": "The cat unpacked first.",
+     "at": 1.5,
+     "box": [
+      390,
+      780
+     ],
+     "tip": [
+      560,
+      990
+     ]
+    }
+   ],
+   "cut_in": true
+  },
+  {
+   "img": "tara-boxes-videocall.jpg",
+   "dur": 4.2,
+   "say": [
+    {
+     "text": "And 2027\nplans, beta?",
+     "at": 0.3,
+     "box": [
+      340,
+      650
+     ],
+     "tip": [
+      370,
+      860
+     ]
+    },
+    {
+     "text": "Plans? I’m still\nunpacking 2026.",
+     "at": 1.9,
+     "box": [
+      760,
+      740
+     ],
+     "tip": [
+      610,
+      880
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-balcony-boxes-chai.jpg",
+   "dur": 4.6,
+   "head": [
+    "Boxes still packed.",
+    "**2027 is almost here.**"
+   ],
+   "head_px": 66,
+   "say": [
+    {
+     "text": "Will it be\nkinder to me?",
+     "at": 2.1,
+     "box": [
+      800,
+      780
+     ],
+     "tip": [
+      650,
+      1000
+     ]
+    }
+   ]
+  }
+ ]
+}

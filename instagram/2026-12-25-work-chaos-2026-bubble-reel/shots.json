@@ -1,0 +1,84 @@
+{
+ "end": "end.png",
+ "end_dur": 4.6,
+ "music_seed": "25",
+ "shots": [
+  {
+   "img": "tara-office-chaos-santa.jpg",
+   "dur": 3.6,
+   "head": [
+    "My 2026 at work:",
+    "**3 bosses. 2 re-orgs.**"
+   ],
+   "head_px": 64,
+   "say": [
+    {
+     "text": "And one laptop crash.",
+     "at": 1.6,
+     "box": [
+      520,
+      850
+     ],
+     "tip": [
+      790,
+      1060
+     ]
+    }
+   ],
+   "cut_in": true
+  },
+  {
+   "img": "tara-office-colleague-santa.jpg",
+   "dur": 4.2,
+   "say": [
+    {
+     "text": "2027 will be\ncalmer, na?",
+     "at": 0.3,
+     "box": [
+      640,
+      690
+     ],
+     "tip": [
+      905,
+      800
+     ]
+    },
+    {
+     "text": "Who’s going to tell\nmy calendar?",
+     "at": 1.9,
+     "box": [
+      430,
+      930
+     ],
+     "tip": [
+      780,
+      1100
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-office-window-chai-hat.jpg",
+   "dur": 4.6,
+   "head": [
+    "2026 was a lot.",
+    "**What’s next?**"
+   ],
+   "head_px": 72,
+   "say": [
+    {
+     "text": "I just want to know\nwhat’s coming.",
+     "at": 2.1,
+     "box": [
+      530,
+      760
+     ],
+     "tip": [
+      820,
+      880
+     ]
+    }
+   ]
+  }
+ ]
+}
