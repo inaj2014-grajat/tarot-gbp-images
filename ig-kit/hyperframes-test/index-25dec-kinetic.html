@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:Inter;src:url(assets/Inter-SemiBold.otf)}
+@font-face{font-family:Cinzel;font-weight:600;src:url(assets/cinzel-latin-600-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0a08}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+.clip{position:absolute;inset:0;width:1080px;height:1920px}
+.pic{position:absolute;inset:0;width:1080px;height:1920px}
+.band{position:absolute;left:0;right:0;top:0;height:720px;background:linear-gradient(to bottom,rgba(13,10,8,.76) 0%,rgba(13,10,8,.52) 50%,rgba(13,10,8,0) 100%)}
+.chip{position:absolute;top:296px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:rgba(13,10,8,.72);border:1px solid rgba(212,175,90,.6);border-radius:40px;padding:8px 22px 8px 10px;font-family:Cinzel;font-weight:600;font-size:22px;letter-spacing:.28em;color:#D4AF5A;white-space:nowrap}
+.chip img{width:40px;height:40px;border-radius:50%}
+.head{position:absolute;top:372px;left:80px;right:80px;text-align:center;font-family:Inter;line-height:1.18;color:#F6F0E6;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.g{color:#E9C46A}
+.w{display:inline-block;white-space:pre}
+.bw{position:absolute;inset:0;width:1080px;height:1920px}
+.bw svg{position:absolute;left:0;top:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
+.say{position:absolute;transform:translate(-50%,-50%);background:#FBF5E8;color:#14110d;font-family:Inter;font-size:50px;line-height:1.22;padding:20px 34px;border-radius:36px;max-width:640px;width:max-content;text-align:center;box-shadow:0 8px 26px rgba(0,0,0,.30)}
+/* end card, same layout as endcard_corner.py (photo top 50, height 1920) */
+.ph{position:absolute;left:50%;top:50px;height:1920px;transform:translateX(-50%)}
+.eg{position:absolute;inset:0;background:linear-gradient(to bottom,#0d0a08 0%,#0d0a08 12%,rgba(13,10,8,.88) 30%,rgba(13,10,8,.55) 44%,rgba(13,10,8,0) 56%)}
+.brand{position:absolute;top:282px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:18px;font-family:Cinzel;font-weight:600;font-size:28px;letter-spacing:.3em;color:#D4AF5A}
+.brand img{width:64px;height:64px;border-radius:50%}
+.q{position:absolute;top:382px;left:0;right:0;text-align:center;font-family:Inter;font-size:50px;color:#E9C46A}
+.h{position:absolute;top:446px;left:0;right:0;text-align:center;font-family:Inter;font-size:132px;color:#F6F0E6;letter-spacing:-.01em}
+.h .c{display:inline-block}
+.s{position:absolute;top:618px;left:0;right:0;text-align:center;font-family:Inter;font-size:42px;line-height:1.35;color:#F3EBDD}
+.cta{position:absolute;top:700px;left:50%;white-space:nowrap;background:#D4AF5A;color:#0d0a08;font-family:Inter;font-size:42px;padding:22px 52px;border-radius:60px;letter-spacing:.02em}
+.esay{position:absolute;left:70px;top:830px;background:#FBF5E8;color:#14110d;font-family:Inter;font-size:46px;line-height:1.22;padding:18px 32px;border-radius:36px;text-align:center;white-space:nowrap;box-shadow:0 8px 26px rgba(0,0,0,.3)}
+#black{position:absolute;inset:0;background:#000;opacity:0}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="19" data-width="1080" data-height="1920">
+
+  <div id="s1" class="clip" data-start="0" data-duration="3.4" data-track-index="0">
+    <img class="pic" src="assets/s1.jpg">
+    <div class="band"></div><div class="chip"><img src="assets/logo.png">TAROT BY CHARU</div>
+    <div class="head" style="font-size:64px"><span class="ws" id="h1a">My 2026 at work:</span><br><span class="g ws" id="h1b">3 bosses. 2 re-orgs.</span></div>
+    <div class="bw" id="b1" data-tx="790" data-ty="1060"><svg width="1080" height="1920" fill="#FBF5E8"></svg><div class="say ws" style="left:520px;top:850px">And one laptop crash.</div></div>
+  </div>
+
+  <div id="s2" class="clip" data-start="3.4" data-duration="4.6" data-track-index="0">
+    <img class="pic" src="assets/s2-empty.jpg">
+    <img class="pic" id="col" src="assets/s2-colleague.png">
+    <div class="band"></div><div class="chip"><img src="assets/logo.png">TAROT BY CHARU</div>
+    <div class="bw" id="b2" data-tx="905" data-ty="800"><svg width="1080" height="1920" fill="#FBF5E8"></svg><div class="say ws" style="left:640px;top:690px">2027 will be<br>calmer, na?</div></div>
+    <div class="bw" id="b3" data-tx="780" data-ty="1100"><svg width="1080" height="1920" fill="#FBF5E8"></svg><div class="say ws" style="left:430px;top:930px">Who’s going to tell<br>my calendar?</div></div>
+  </div>
+
+  <div id="s3" class="clip" data-start="8.0" data-duration="4.4" data-track-index="0">
+    <img class="pic" src="assets/s3.jpg">
+    <div class="band"></div><div class="chip"><img src="assets/logo.png">TAROT BY CHARU</div>
+    <div class="head" style="font-size:72px"><span class="ws" id="h3a">2026 was a lot.</span><br><span class="g ws" id="h3b">What’s next?</span></div>
+    <div class="bw" id="b4" data-tx="820" data-ty="880"><svg width="1080" height="1920" fill="#FBF5E8"></svg><div class="say ws" style="left:530px;top:760px">I just want to know<br>what’s coming.</div></div>
+  </div>
+
+  <div id="end" class="clip" data-start="12.4" data-duration="6.6" data-track-index="0">
+    <img class="ph" src="assets/end-photo.jpg">
+    <div class="eg"></div>
+    <img class="pic" id="lean" src="assets/end-colleague.png">
+    <div class="brand" id="ebrand"><img src="assets/logo.png">TAROT BY CHARU</div>
+    <div class="q ws" id="eq">What does 2027 hold for your work?</div>
+    <div class="h" id="eh"></div>
+    <div class="s" id="es">So that you know. Just for yourself.</div>
+    <div class="cta" id="ecta">Call or WhatsApp 99108 40042</div>
+    <div id="eshare"><svg width="1080" height="1920" style="position:absolute;left:0;top:0"><polygon fill="#FBF5E8" points="204,963 248,963 210,1025"/></svg><div class="esay ws">Send this to your<br>re-org survivor.</div></div>
+  </div>
+
+  <div id="black" class="clip" data-start="0" data-duration="19" data-track-index="1"></div>
+  <audio id="snd" src="assets/audio.wav" data-start="0" data-duration="19" data-track-index="2"></audio>
+</div>
+<script>
+// Split text into word spans (keeps <br>), and "Ask Charu." into letter spans. Deterministic, runs once.
+document.querySelectorAll('.ws').forEach(el => {
+  el.innerHTML = el.innerHTML.split(/(<br>)/).map(p => p === '<br>' ? p : p.split(/(\s+)/).map(t => t.trim() ? `<span class="w">${t}</span>` : t).join('')).join('');
+});
+document.getElementById('eh').innerHTML = [...'Ask Charu.'].map(c => c === ' ' ? ' ' : `<span class="c">${c}</span>`).join('');
+
+document.querySelectorAll('.bw').forEach(w => {
+  const e = w.querySelector('.say'), svg = w.querySelector('svg'), r = e.getBoundingClientRect();
+  const cx = r.left + r.width / 2, cy = r.top + r.height / 2, tx = +w.dataset.tx, ty = +w.dataset.ty;
+  const dx = tx - cx, dy = ty - cy, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d;
+  const hw = r.width / 2 - 24, hh = r.height / 2 - 6;
+  const s = Math.min(Math.abs(ux) > 1e-6 ? hw / Math.abs(ux) : 1e9, Math.abs(uy) > 1e-6 ? hh / Math.abs(uy) : 1e9);
+  const ex = cx + ux * s, ey = cy + uy * s, len = Math.max(0, Math.min(80, d - s - 12)), nx = -uy, ny = ux, bx = ex - ux * 14, by = ey - uy * 14, HW = 18;
+  if (len >= 8) svg.innerHTML = `<polygon points="${bx + nx * HW},${by + ny * HW} ${bx - nx * HW},${by - ny * HW} ${ex + ux * len},${ey + uy * len}"/>`;
+  w.style.transformOrigin = `${tx}px ${ty}px`;
+});
+document.getElementById('eshare').style.transformOrigin = '210px 1025px';
+gsap.set('#ecta', { xPercent: -50 });
+
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+// Words rise into place one by one.
+const words = (sel, at, gap = 0.09) => tl.fromTo(`${sel} .w`, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.32, ease: 'power3.out', stagger: gap }, at);
+// Bubble pops from its tail, then its words appear in reading rhythm.
+const pop = (sel, at) => {
+  tl.fromTo(sel, { scale: 0.55, opacity: 0 }, { scale: 1.08, opacity: 1, duration: 0.18, ease: 'power3.out' }, at);
+  tl.to(sel, { scale: 1, duration: 0.12, ease: 'power3.out' }, at + 0.18);
+  tl.fromTo(`${sel} .w`, { opacity: 0 }, { opacity: 1, duration: 0.12, ease: 'none', stagger: 0.07 }, at + 0.08);
+};
+// Shot 1: the first line is on frame 1 (rule); the gold line lands word by word.
+words('#h1b', 0.15, 0.12);
+pop('#b1', 1.5);
+// Shot 2: colleague slides in, then the two lines.
+tl.fromTo('#col', { x: 420 }, { x: 0, duration: 0.6, ease: 'power3.out' }, 3.7);
+pop('#b2', 4.6); pop('#b3', 6.1);
+// Shot 3: heading word by word from the cut, then the gold line, then Tara.
+words('#h3a', 8.0, 0.1); words('#h3b', 8.6, 0.12);
+pop('#b4', 10.1);
+// End card: brand, question word by word, "Ask Charu." letter by letter, line, button rises and breathes once.
+tl.fromTo('#ebrand', { opacity: 0 }, { opacity: 1, duration: 0.3 }, 12.4);
+words('#eq', 12.5, 0.07);
+tl.fromTo('#eh .c', { opacity: 0, y: 40, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.38, ease: 'back.out(1.6)', stagger: 0.045 }, 13.0);
+tl.fromTo('#es', { opacity: 0 }, { opacity: 1, duration: 0.35 }, 13.6);
+tl.fromTo('#ecta', { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power3.out' }, 13.8);
+tl.to('#ecta', { scale: 1.05, duration: 0.25, ease: 'sine.inOut', yoyo: true, repeat: 1 }, 14.25);
+tl.fromTo('#lean', { x: -480 }, { x: 0, duration: 0.6, ease: 'power3.out' }, 14.4);
+pop('#eshare', 15.2);
+[3.4, 8.0, 12.4].forEach(c => {
+  tl.to('#black', { opacity: 1, duration: 0.25, ease: 'none' }, c - 0.25);
+  tl.to('#black', { opacity: 0, duration: 0.25, ease: 'none' }, c);
+});
+window.__timelines['main'] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>
