@@ -1,0 +1,107 @@
+{
+ "music_seed": "25",
+ "shots": [
+  {
+   "img": "tara-office-chaos-santa.jpg",
+   "dur": 3.4,
+   "head": [
+    "My 2026 at work:",
+    "**3 bosses. 2 re-orgs.**"
+   ],
+   "head_px": 64,
+   "say": [
+    {
+     "text": "And one laptop crash.",
+     "at": 1.5,
+     "box": [
+      520,
+      850
+     ],
+     "tip": [
+      790,
+      1060
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-office-colleague-santa.jpg",
+   "dur": 4.6,
+   "say": [
+    {
+     "text": "2027 will be\ncalmer, na?",
+     "at": 1.2,
+     "box": [
+      640,
+      690
+     ],
+     "tip": [
+      905,
+      800
+     ]
+    },
+    {
+     "text": "Who’s going to tell\nmy calendar?",
+     "at": 2.7,
+     "box": [
+      430,
+      930
+     ],
+     "tip": [
+      780,
+      1100
+     ]
+    }
+   ],
+   "enter": {
+    "empty": "tara-office-colleague-empty.jpg",
+    "from": "right",
+    "at": 0.3,
+    "dur": 0.6
+   }
+  },
+  {
+   "img": "tara-office-window-chai-hat.jpg",
+   "dur": 4.4,
+   "head": [
+    "2026 was a lot.",
+    "**What’s next?**"
+   ],
+   "head_px": 72,
+   "say": [
+    {
+     "text": "I just want to know\nwhat’s coming.",
+     "at": 2.1,
+     "box": [
+      530,
+      760
+     ],
+     "tip": [
+      820,
+      880
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "pop": "end-pop.png",
+  "dur": 6.6,
+  "lean_at": 2.0,
+  "lean_from": "left",
+  "pop_at": 2.8,
+  "tip": [
+   210,
+   1025
+  ],
+  "question": "What does 2027 hold for your work?",
+  "share": [
+   "Send this to your",
+   "re-org survivor."
+  ],
+  "bubble_top": 830,
+  "photo": "tara-office-window-chai-hat.jpg"
+ }
+}

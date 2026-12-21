@@ -1,0 +1,27 @@
+@font-face{font-family:Inter;src:url(assets/Inter-SemiBold.otf)}
+@font-face{font-family:Cinzel;font-weight:600;src:url(assets/cinzel-latin-600-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0a08}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+.clip{position:absolute;inset:0;width:1080px;height:1920px}
+.pic{position:absolute;inset:0;width:1080px;height:1920px}
+.band{position:absolute;left:0;right:0;top:0;height:720px;background:linear-gradient(to bottom,rgba(13,10,8,.76) 0%,rgba(13,10,8,.52) 50%,rgba(13,10,8,0) 100%)}
+.chip{position:absolute;top:296px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:rgba(13,10,8,.72);border:1px solid rgba(212,175,90,.6);border-radius:40px;padding:8px 22px 8px 10px;font-family:Cinzel;font-weight:600;font-size:22px;letter-spacing:.28em;color:#D4AF5A;white-space:nowrap}
+.chip img{width:40px;height:40px;border-radius:50%}
+.head{position:absolute;top:372px;left:80px;right:80px;text-align:center;font-family:Inter;line-height:1.18;color:#F6F0E6;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.g{color:#E9C46A}
+.w{display:inline-block;white-space:pre}
+.bw{position:absolute;inset:0;width:1080px;height:1920px}
+.bw svg{position:absolute;left:0;top:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
+.say{position:absolute;transform:translate(-50%,-50%);background:#FBF5E8;color:#14110d;font-family:Inter;font-size:50px;line-height:1.22;padding:20px 34px;border-radius:36px;max-width:640px;width:max-content;text-align:center;box-shadow:0 8px 26px rgba(0,0,0,.30)}
+.ph{position:absolute;left:50%;top:50px;height:1920px;transform:translateX(-50%)}
+.eg{position:absolute;inset:0;background:linear-gradient(to bottom,#0d0a08 0%,#0d0a08 12%,rgba(13,10,8,.88) 30%,rgba(13,10,8,.55) 44%,rgba(13,10,8,0) 56%)}
+.brand{position:absolute;top:282px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:18px;font-family:Cinzel;font-weight:600;font-size:28px;letter-spacing:.3em;color:#D4AF5A}
+.brand img{width:64px;height:64px;border-radius:50%}
+.q{position:absolute;top:382px;left:0;right:0;text-align:center;font-family:Inter;font-size:50px;color:#E9C46A}
+.h{position:absolute;top:446px;left:0;right:0;text-align:center;font-family:Inter;font-size:132px;color:#F6F0E6;letter-spacing:-.01em}
+.h .c{display:inline-block}
+.s{position:absolute;top:618px;left:0;right:0;text-align:center;font-family:Inter;font-size:42px;line-height:1.35;color:#F3EBDD}
+.cta{position:absolute;top:700px;left:50%;white-space:nowrap;background:#D4AF5A;color:#0d0a08;font-family:Inter;font-size:42px;padding:22px 52px;border-radius:60px;letter-spacing:.02em}
+.esay{position:absolute;left:70px;background:#FBF5E8;color:#14110d;font-family:Inter;font-size:46px;line-height:1.22;padding:18px 32px;border-radius:36px;text-align:center;white-space:nowrap;box-shadow:0 8px 26px rgba(0,0,0,.3)}
+#black{position:absolute;inset:0;background:#000;opacity:0}

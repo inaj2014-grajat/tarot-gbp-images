@@ -1,0 +1,107 @@
+{
+ "music_seed": "31",
+ "shots": [
+  {
+   "img": "tara-nye-asleep-flatmate.jpg",
+   "dur": 3.8,
+   "head": [
+    "11:58 PM.",
+    "**New Year’s Eve.**"
+   ],
+   "head_px": 72,
+   "say": [
+    {
+     "text": "Wake up! Two minutes\nto 2027!",
+     "at": 1.5,
+     "box": [
+      400,
+      770
+     ],
+     "tip": [
+      720,
+      830
+     ]
+    }
+   ],
+   "enter": {
+    "empty": "tara-nye-asleep-empty.jpg",
+    "from": "right",
+    "at": 0.5,
+    "dur": 0.6
+   }
+  },
+  {
+   "img": "tara-nye-notebook-flatmate.jpg",
+   "dur": 4.4,
+   "say": [
+    {
+     "text": "My 2027\nresolutions.",
+     "at": 0.4,
+     "box": [
+      330,
+      700
+     ],
+     "tip": [
+      470,
+      1040
+     ]
+    },
+    {
+     "text": "Same as your\n2026 list.",
+     "at": 2.0,
+     "box": [
+      820,
+      820
+     ],
+     "tip": [
+      730,
+      1040
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-nye-fireworks-window.jpg",
+   "dur": 4.4,
+   "head": [
+    "Midnight.",
+    "**A whole new year.**"
+   ],
+   "head_px": 72,
+   "say": [
+    {
+     "text": "What if 2027\nis different?",
+     "at": 2.1,
+     "box": [
+      620,
+      640
+     ],
+     "tip": [
+      810,
+      880
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "pop": "end-pop.png",
+  "dur": 6.6,
+  "lean_at": 2.0,
+  "lean_from": "left",
+  "pop_at": 2.8,
+  "tip": [
+   220,
+   1105
+  ],
+  "question": "What could 2027 look like for you?",
+  "share": [
+   "Send this to your",
+   "11:58 sleeper."
+  ],
+  "bubble_top": 900,
+  "photo": "tara-nye-fireworks-window.jpg"
+ }
+}
