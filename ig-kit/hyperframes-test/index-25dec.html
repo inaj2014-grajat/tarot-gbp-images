@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:Inter;src:url(assets/Inter-SemiBold.otf)}
+@font-face{font-family:Cinzel;font-weight:600;src:url(assets/cinzel-latin-600-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0a08}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+.clip{position:absolute;inset:0;width:1080px;height:1920px}
+.pic{position:absolute;inset:0;width:1080px;height:1920px;object-fit:fill}
+.band{position:absolute;left:0;right:0;top:0;height:720px;background:linear-gradient(to bottom,rgba(13,10,8,.76) 0%,rgba(13,10,8,.52) 50%,rgba(13,10,8,0) 100%)}
+.chip{position:absolute;top:296px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:rgba(13,10,8,.72);border:1px solid rgba(212,175,90,.6);border-radius:40px;padding:8px 22px 8px 10px;font-family:Cinzel;font-weight:600;font-size:22px;letter-spacing:.28em;color:#D4AF5A;white-space:nowrap}
+.chip img{width:40px;height:40px;border-radius:50%}
+.head{position:absolute;top:372px;left:80px;right:80px;text-align:center;font-family:Inter;line-height:1.18;color:#F6F0E6;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.g{color:#E9C46A}
+.bw{position:absolute;inset:0;width:1080px;height:1920px}
+.bw svg{position:absolute;left:0;top:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
+.say{position:absolute;transform:translate(-50%,-50%);background:#FBF5E8;color:#14110d;font-family:Inter;font-size:50px;line-height:1.22;padding:20px 34px;border-radius:36px;max-width:640px;width:max-content;text-align:center;box-shadow:0 8px 26px rgba(0,0,0,.30)}
+#black{position:absolute;inset:0;background:#000;opacity:0}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="19" data-width="1080" data-height="1920">
+
+  <!-- Shot 1: 0 - 3.4 -->
+  <div id="s1" class="clip" data-start="0" data-duration="3.4" data-track-index="0">
+    <img class="pic" src="assets/s1.jpg">
+    <div class="band"></div><div class="chip"><img src="assets/logo.png">TAROT BY CHARU</div>
+    <div class="head" style="font-size:64px">My 2026 at work:<br><span class="g">3 bosses. 2 re-orgs.</span></div>
+    <div class="bw" id="b1" data-tx="790" data-ty="1060"><svg width="1080" height="1920" fill="#FBF5E8"></svg><div class="say" style="left:520px;top:850px">And one laptop crash.</div></div>
+  </div>
+
+  <!-- Shot 2: 3.4 - 8.0, colleague enters at 3.7 -->
+  <div id="s2" class="clip" data-start="3.4" data-duration="4.6" data-track-index="0">
+    <img class="pic" src="assets/s2-empty.jpg">
+    <img class="pic" id="col" src="assets/s2-colleague.png">
+    <div class="band"></div><div class="chip"><img src="assets/logo.png">TAROT BY CHARU</div>
+    <div class="bw" id="b2" data-tx="905" data-ty="800"><svg width="1080" height="1920" fill="#FBF5E8"></svg><div class="say" style="left:640px;top:690px">2027 will be<br>calmer, na?</div></div>
+    <div class="bw" id="b3" data-tx="780" data-ty="1100"><svg width="1080" height="1920" fill="#FBF5E8"></svg><div class="say" style="left:430px;top:930px">Who’s going to tell<br>my calendar?</div></div>
+  </div>
+
+  <!-- Shot 3: 8.0 - 12.4 -->
+  <div id="s3" class="clip" data-start="8.0" data-duration="4.4" data-track-index="0">
+    <img class="pic" src="assets/s3.jpg">
+    <div class="band"></div><div class="chip"><img src="assets/logo.png">TAROT BY CHARU</div>
+    <div class="head" style="font-size:72px">2026 was a lot.<br><span class="g">What’s next?</span></div>
+    <div class="bw" id="b4" data-tx="820" data-ty="880"><svg width="1080" height="1920" fill="#FBF5E8"></svg><div class="say" style="left:530px;top:760px">I just want to know<br>what’s coming.</div></div>
+  </div>
+
+  <!-- End card: 12.4 - 19.0; colleague leans in at 14.4, share bubble at 15.2 -->
+  <div id="end" class="clip" data-start="12.4" data-duration="6.6" data-track-index="0">
+    <img class="pic" src="assets/end-base.jpg">
+    <img class="pic" id="lean" src="assets/end-colleague.png">
+    <img class="pic" id="share" src="assets/end-bubble.png">
+  </div>
+
+  <div id="black" class="clip" data-start="0" data-duration="19" data-track-index="1"></div>
+  <audio id="snd" src="assets/audio.wav" data-start="0" data-duration="19" data-track-index="2"></audio>
+</div>
+<script>
+// Speech-bubble tails, computed once from layout (deterministic), before any transform is applied.
+document.querySelectorAll('.bw').forEach(w => {
+  const e = w.querySelector('.say'), svg = w.querySelector('svg'), r = e.getBoundingClientRect();
+  const cx = r.left + r.width / 2, cy = r.top + r.height / 2, tx = +w.dataset.tx, ty = +w.dataset.ty;
+  const dx = tx - cx, dy = ty - cy, d = Math.hypot(dx, dy) || 1, ux = dx / d, uy = dy / d;
+  const hw = r.width / 2 - 24, hh = r.height / 2 - 6;
+  const s = Math.min(Math.abs(ux) > 1e-6 ? hw / Math.abs(ux) : 1e9, Math.abs(uy) > 1e-6 ? hh / Math.abs(uy) : 1e9);
+  const ex = cx + ux * s, ey = cy + uy * s, len = Math.max(0, Math.min(80, d - s - 12)), nx = -uy, ny = ux, bx = ex - ux * 14, by = ey - uy * 14, HW = 18;
+  if (len >= 8) svg.innerHTML = `<polygon points="${bx + nx * HW},${by + ny * HW} ${bx - nx * HW},${by - ny * HW} ${ex + ux * len},${ey + uy * len}"/>`;
+  w.style.transformOrigin = `${tx}px ${ty}px`;
+});
+const share = document.getElementById('share'); share.style.transformOrigin = '210px 1025px';
+
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+// Bubble pop from the tail: 0.55 -> 1.08 in 0.18 s, settle to 1.0 by 0.30 s.
+const pop = (sel, at) => {
+  tl.fromTo(sel, { scale: 0.55, opacity: 0 }, { scale: 1.08, opacity: 1, duration: 0.18, ease: 'power3.out' }, at);
+  tl.to(sel, { scale: 1, duration: 0.12, ease: 'power3.out' }, at + 0.18);
+};
+pop('#b1', 1.5);
+// Colleague slides in from the right, eases to a stop (no overshoot), then speaks.
+tl.fromTo('#col', { x: 420 }, { x: 0, duration: 0.6, ease: 'power3.out' }, 3.7);
+pop('#b2', 4.6); pop('#b3', 6.1);
+pop('#b4', 10.1);
+// End card: colleague leans in from the left edge, then the share bubble pops.
+tl.fromTo('#lean', { x: -480 }, { x: 0, duration: 0.6, ease: 'power3.out' }, 14.4);
+pop('#share', 15.2);
+// Dips through black between shots (0.25 s out, 0.25 s in).
+[3.4, 8.0, 12.4].forEach(c => {
+  tl.to('#black', { opacity: 1, duration: 0.25, ease: 'none' }, c - 0.25);
+  tl.to('#black', { opacity: 0, duration: 0.25, ease: 'none' }, c);
+});
+tl.to('#black', { opacity: 0, duration: 0.01 }, 18.99);
+window.__timelines['main'] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>
