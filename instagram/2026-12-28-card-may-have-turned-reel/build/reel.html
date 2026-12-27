@@ -1,0 +1,53 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:ND;font-weight:700;src:url(fonts/noto-serif-display-latin-700-normal.woff2)}
+@font-face{font-family:NDI;src:url(fonts/noto-serif-display-latin-500-italic.woff2)}
+@font-face{font-family:IN;src:url(fonts/Inter-SemiBold.otf)}
+@font-face{font-family:CZ;src:url(fonts/cinzel-latin-600-normal.woff2)}
+body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script>
+const c=document.getElementById('c'),x=c.getContext('2d',{willReadFrequently:true}),I={};
+const DARK='#22302a',GOLD='#875a14',GREEN='#2b3f35';
+const cl=v=>Math.max(0,Math.min(1,v)),p=(t,a,d)=>cl((t-a)/d),eo=v=>1-Math.pow(1-v,3),io=v=>v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2;
+const back=v=>{const s=1.2;v-=1;return v*v*((s+1)*v+s)+1},mix=(a,b,v)=>a+(b-a)*v;
+let sd=11;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};
+const P=[...Array(70)].map(()=>({x:rnd()*1080,y:rnd()*1920,r:1.2+rnd()*2.8,s:4+rnd()*9,f:rnd()*6.3,a:.18+rnd()*.35}));
+window.boxes=[];
+function txt(s,X,y,font,col,a=1,dy=0,ls=0,align='center'){if(a<=0)return;x.save();x.globalAlpha=a;x.font=font;x.fillStyle=col;x.textAlign=align;x.letterSpacing=ls+'px';x.fillText(s,X+(align=='center'?ls/2:0),y+dy);
+ const m=x.measureText(s);boxes.push([s,X-m.actualBoundingBoxLeft,y+dy-m.actualBoundingBoxAscent,X+m.actualBoundingBoxRight,y+dy+m.actualBoundingBoxDescent]);x.restore()}
+function words(s,y,font,col,t,t0,gap,out,first){x.font=font;const w=s.split(' '),sp=x.measureText(' ').width,W=w.map(k=>x.measureText(k).width);let X=540-(W.reduce((a,b)=>a+b,0)+sp*(w.length-1))/2;
+ w.forEach((k,i)=>{const v=first?1:eo(p(t,t0+i*gap,.3));txt(k,X,y,font,col,v*out,(1-v)*22,0,'left');X+=W[i]+sp})}
+function card(n,X,Y,s,rot=0,sx=1,a=1){if(a<=0)return;x.save();x.globalAlpha=a;x.translate(X,Y);x.rotate(rot);x.scale(s*Math.max(.02,sx),s);x.save();x.shadowColor='rgba(40,18,12,.42)';x.shadowBlur=46;x.shadowOffsetY=20;x.drawImage(I[n],-220,-400);x.restore();x.restore()}
+function bg(t,gx,gy){let g=x.createRadialGradient(540,900,200,540,960,1250);g.addColorStop(0,'#efe5cf');g.addColorStop(1,'#dfcfb0');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+ g=x.createRadialGradient(gx,gy,60,gx,gy,620);g.addColorStop(0,'rgba(255,252,240,.95)');g.addColorStop(1,'rgba(255,252,240,0)');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+ x.strokeStyle='rgba(150,105,40,.16)';x.lineWidth=1.5;for(const r of[395,490]){x.beginPath();x.arc(540,1130,r,0,7);x.stroke();for(let i=0;i<12;i++){const a=i*Math.PI/6+t*.03*(r>400?1:-1);x.beginPath();x.arc(540+r*Math.cos(a),1130+r*Math.sin(a),r>400?5:3,0,7);x.fillStyle='rgba(150,105,40,.28)';x.fill()}}
+ for(const q of P){const Y=((q.y-t*q.s)%1920+1920)%1920;if(Y>250&&Y<760)continue;x.globalAlpha=q.a*(.7+.3*Math.sin(t+q.f));x.fillStyle='#a06f22';x.beginPath();x.arc(q.x+6*Math.sin(t*.5+q.f),Y,q.r,0,7);x.fill()}x.globalAlpha=1}
+function brand(){const h=84,w=h*480/376;x.font='38px CZ';x.letterSpacing='4px';const tw=x.measureText('TAROT BY CHARU').width;x.letterSpacing='0px';const L=540-(w+18+tw)/2;x.drawImage(I.logo,L,272,w,h);txt('TAROT BY CHARU',L+w+18,334,'38px CZ',DARK,1,0,4,'left')}
+function pill(s,X,y,a,fs,h,px,ls){if(a<=0)return;const k=back(a);x.save();x.font=fs+'px IN';x.letterSpacing=ls+'px';const w=x.measureText(s).width+px*2;x.restore();x.save();x.translate(X,y);x.scale(.8+.2*k,.8+.2*k);x.globalAlpha=cl(a*2);x.fillStyle=GREEN;x.beginPath();x.roundRect(-w/2,-h/2,w,h,h/2);x.fill();x.restore();txt(s,X,y+fs*.36,fs+'px IN','#fbf3df',cl(a*2),0,ls);boxes.push(['pill '+s,X-w/2,y-h/2,X+w/2,y+h/2])}
+const H=n=>`700 ${n}px ND`,S=n=>`${n}px NDI`;
+window.draw=t=>{boxes=[];const f=Math.sin(t*1.5)*6,f2=Math.sin(t*1.5+1.4)*6;
+ let gx=540,gy=1130;if(t>4.2&&t<8.4)gx=mix(540,745,io(p(t,4.3,.8)));bg(t,gx,gy);brand();
+ if(t<4.2){const o=1-p(t,3.6,.2);txt('YOUR OLD LIFE',540,470,H(98),DARK,o);txt('STOPPED FITTING?',540,578,H(98),GOLD,o);
+  txt('A card may have turned.',540,662,S(54),DARK,eo(p(t,1.85,.35))*o,(1-eo(p(t,1.85,.35)))*14)}
+ // cards shots 1-2
+ if(t<8.8){const mv=io(p(t,3.8,.7)),out=io(p(t,8.3,.5));
+  if(t<3.8){const wu=Math.sin(Math.PI*p(t,.65,.45))*.05,fl=io(p(t,1.05,.6)),ang=fl*Math.PI,st=t>1.65?Math.exp(-(t-1.65)*3.2)*Math.sin((t-1.65)*9)*.03:0;
+   card(fl<.5?'back':'death',540,1130+f-Math.sin(Math.PI*fl)*26,1+.03*Math.sin(Math.PI*fl),-wu+st,Math.abs(Math.cos(ang)))}
+  else card('death',mix(540,275,mv)-out*420,mix(1130,1210,mv)+f,mix(1,.8,mv),-.07*mv,1,1-out);
+  const e=p(t,4.25,.75);if(e>0){const v=eo(e),st=e>=1?Math.exp(-(t-5)*3)*Math.sin((t-5)*8)*.02:0;
+   if(t<8.4)card('tower',mix(1420,745,v),1200+f2,1,.05+.08*(1-v)+st,1)}}
+ if(t>=3.8&&t<8.6){const o=1-p(t,8.2,.2);words('EVERYTHING',470,H(98),DARK,t,3.8,.1,o);words('FEELS OFF.',578,H(98),GOLD,t,4.0,.16,o);
+  if(o>0){pill('THE JOB',212,652,p(t,4.9,.3)*o,30,62,30,3);pill('THE FRIENDS',535,652,p(t,5.35,.3)*o,30,62,30,3);pill('EVEN HIM',862,652,p(t,5.8,.3)*o,30,62,30,3)}
+  const v=eo(p(t,6.4,.35));txt('It feels like the Tower.',540,752,S(54),DARK,v*o,(1-v)*14)}
+ if(t>=8.4&&t<14.2){const o=1-p(t,13.2,.2),out=io(p(t,13.2,.6)),k=io(p(t,8.4,.9)),e=p(t,9.3,.95),v=eo(e),push=mix(.94,1,p(t,10,3.2));
+  card('tower',mix(745,190,k)-out*400,mix(1200,1290,k)+f2,mix(1,.62,k),mix(.05,-.08,k),1,mix(1,.6,k)*(1-out));
+  if(e>0)card('star',mix(1400,600,v),1200+f-out*30,push*(1-.05*out),mix(.12,.0,v)+(e>=1?Math.exp(-(t-10.25)*3)*Math.sin((t-10.25)*8)*.015:0),1,1-out);
+  words('NOT THE END.',470,H(98),DARK,t,8.4,.12,o);words('THE THRESHOLD.',578,H(98),GOLD,t,8.95,.14,o);
+  const a=eo(p(t,10.0,.35));txt('In the deck, the Star comes',540,660,S(52),DARK,a*o,(1-a)*14);txt('right after the Tower.',540,724,S(52),DARK,a*o,(1-a)*14)}
+ if(t>=13.4){const v=eo(p(t,13.5,1.1));card('world',540,mix(2200,1610,v)+f*.6,1,.02*Math.sin(t*1.2),1);
+  words('THAT CHAPTER ENDED.',450,H(74),DARK,t,13.4,.1,1);words('YOU DIDN’T.',566,H(112),GOLD,t,14.0,.16,1);
+  const a=eo(p(t,14.9,.4));txt('Ask Charu.',540,768,H(128),DARK,a,(1-a)*18);
+  const b=eo(p(t,15.5,.35));txt('So that you know. Just for yourself.',540,858,S(50),DARK,b,(1-b)*14);
+  const q=p(t,16.0,.35),pl=1+.035*Math.sin(Math.PI*p(t,17.1,.5));x.save();x.translate(540,980);x.scale(pl,pl);x.translate(-540,-980);pill('Call or WhatsApp 99108 40042',540,980,q,46,118,46,.5);x.restore()}
+};
+window.ready=(async()=>{await Promise.all(['700 90px ND','50px NDI','40px IN','38px CZ'].map(f=>document.fonts.load(f)));
+ for(const n of['back','death','tower','star','world','logo']){const i=new Image();i.src=n+'.png';await i.decode();I[n]=i}return document.fonts.check('700 90px ND')&&document.fonts.check('38px CZ')})();
+</script>

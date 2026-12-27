@@ -1,0 +1,15 @@
+{
+ "format": "reel",
+ "engine": "canvas (build/reel.html + build/render.py)",
+ "ai_generated": true,
+ "card": "the-star",
+ "deck_note": "Illustrated deck from Rajat's v5 reel, allowed by him for this reel only (24 Dec 2026). Not the Rider-Waite scans.",
+ "slides": [
+  {"type": "hook", "head": "Your old life stopped fitting?", "sub": "A card may have turned."},
+  {"type": "detail", "head": "Everything feels off.", "label": "The job / The friends / Even him", "sub": "It feels like the Tower."},
+  {"type": "card", "head": "Not the end. The threshold.", "sub": "In the deck, the Star comes right after the Tower."},
+  {"type": "message", "head": "That chapter ended. You didn’t.", "quote": "Ask Charu.", "line": "So that you know. Just for yourself.", "cta": "Call or WhatsApp 99108 40042"}
+ ],
+ "revision": 1,
+ "output": "reel-v6.mp4"
+}
