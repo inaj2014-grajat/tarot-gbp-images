@@ -221,3 +221,6 @@ On the 21/23/25 Dec drafts Rajat said: "Change the images. You keep on using the
 
 ## 14. 30 Dec Google post: use his hook wording (Rajat, 27 Dec 2026)
 On the 30 Dec draft "Should You Tell Your Friend What You Really Think?" (image hook "Should I tell her what I think?") Rajat wrote: "It should be should I take the leap". Reworked as "Should I Take the Leap?" with the same hook on the image. When he gives hook wording, use it as written for the title and image, and rewrite the body around it.
+
+## 15. The image must show the situation in the text (Rajat, 27 Dec 2026)
+On the 28 Dec / 30 Dec / 1 Jan drafts Rajat said: "All images don't relate to text". The photo must show the moment the post describes, not just a mood or setting: a sangeet crowd for a text about asking "what are we", a bride being dressed for a text about a job leap, and a diya on a balcony for a text about going back to study all missed. Before rendering, finish: "This photo shows her ___" and check it matches the first line of the post.
