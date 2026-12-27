@@ -24,7 +24,10 @@ W, H, FPS = 1080, 1920, cfg.get("fps", 24)
 MARK = (820, 1640, 1040, 1850)
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 r = np.sqrt(((xx - W / 2) / (W * .62)) ** 2 + ((yy - H * .55) / (H * .62)) ** 2)
-VIG = np.clip(1 - 0.20 * np.clip(r - 0.55, 0, 1) / 0.45, 0.8, 1); VIG[MARK[1]:MARK[3], MARK[0]:MARK[2]] = 1; VIG = VIG[:, :, None]
+VIG = np.clip(1 - 0.20 * np.clip(r - 0.55, 0, 1) / 0.45, 0.8, 1); # Darkening eases off towards the Flow mark, so no lighter box shows around it on pale pictures; the mark itself is untouched.
+_dx = np.maximum(np.maximum(820 - xx, xx - 1040), 0); _dy = np.maximum(np.maximum(1640 - yy, yy - 1850), 0)
+_k = np.clip(np.sqrt(_dx ** 2 + _dy ** 2) / 320, 0, 1); _k = _k * _k * (3 - 2 * _k); VIG = 1 - (1 - VIG) * _k
+VIG = VIG[:, :, None]
 session = None
 
 
@@ -64,7 +67,10 @@ for sid, s in cfg["shots"].items():
             cx, cy, rx, ry = f["ellipse"]
             wgt = np.clip(1 - np.sqrt(((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2), 0, 1) ** 0.8
         else:
-            m = figure_mask(pic, f["point"])
+            if "poly" in f:  # hand-drawn outline, for figures rembg joins together
+                m = np.zeros((H, W), np.uint8); cv2.fillPoly(m, [np.int32(f["poly"])], 1)
+            else:
+                m = figure_mask(pic, f["point"])
             m = cv2.dilate(m, np.ones((13, 13), np.uint8)).astype(np.float32)
             m = cv2.GaussianBlur(m, (31, 31), 0)
             ramp = np.clip((f["waist"] - yy) / max(1, f["waist"] - f["top"]), 0, 1)  # 0 at the waist, 1 from the shoulders up

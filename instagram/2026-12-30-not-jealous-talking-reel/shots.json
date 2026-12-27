@@ -1,0 +1,136 @@
+{
+ "hard_cuts": true,
+ "shots": [
+  {
+   "img": "tara-cafe.jpg",
+   "dur": 1.95,
+   "life": "t-close.mp4",
+   "say": [
+    {
+     "text": "I’m not jealous.",
+     "at": 0,
+     "px": 88,
+     "box": [
+      540,
+      480
+     ],
+     "tip": [
+      560,
+      660
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-cafe.jpg",
+   "dur": 4.05,
+   "life": "t-cafe.mp4",
+   "say": [
+    {
+     "text": "Your menu is…\nupside down.",
+     "at": 0.1,
+     "px": 62,
+     "box": [
+      735,
+      670
+     ],
+     "tip": [
+      850,
+      960
+     ],
+     "words": [
+      0.17,
+      0.43,
+      0.91,
+      2.18,
+      2.6
+     ]
+    }
+   ]
+  },
+  {
+   "img": "mirror.jpg",
+   "dur": 3.2,
+   "life": "t-mirror.mp4",
+   "say": [
+    {
+     "msg": "Him · 11:48 PM",
+     "text": "Don’t overthink.\nShe’s just a colleague.",
+     "at": 0.14,
+     "px": 60,
+     "box": [
+      540,
+      600
+     ],
+     "tip": [
+      540,
+      800
+     ]
+    }
+   ]
+  },
+  {
+   "img": "tara-chai.jpg",
+   "dur": 3.3,
+   "life": "t-kitchen.mp4",
+   "say": [
+    {
+     "text": "Have you told him\nhow you feel?",
+     "at": 0.06,
+     "px": 60,
+     "box": [
+      385,
+      640
+     ],
+     "tip": [
+      350,
+      905
+     ],
+     "words": [
+      0.13,
+      0.33,
+      0.47,
+      0.73,
+      0.89,
+      1.04,
+      1.2
+     ]
+    },
+    {
+     "text": "…No.",
+     "at": 2.45,
+     "px": 62,
+     "box": [
+      830,
+      800
+     ],
+     "tip": [
+      870,
+      950
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "pop": "end-pop.png",
+  "dur": 4.4,
+  "lean_at": 1.6,
+  "lean_from": "left",
+  "pop_at": 2.1,
+  "tip": [
+   370,
+   1222
+  ],
+  "question": "Should you tell him?",
+  "share": [
+   "Send this to your",
+   "‘I’m not jealous’ friend."
+  ],
+  "bubble_top": 1015,
+  "photo": "tara-endcard.jpg",
+  "photo_lean": "tara-endcard-lean.jpg"
+ }
+}

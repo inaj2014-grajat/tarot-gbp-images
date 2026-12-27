@@ -135,7 +135,10 @@ def scaled(layer, s, cx, cy):
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 r = np.sqrt(((xx - W / 2) / (W * .62)) ** 2 + ((yy - H * .55) / (H * .62)) ** 2)
 VIG = np.clip(1 - 0.20 * np.clip(r - 0.55, 0, 1) / 0.45, 0.8, 1)
-x0, y0, x1, y1 = MARK; VIG[y0:y1, x0:x1] = 1.0
+x0, y0, x1, y1 = MARK
+# Darkening eases off towards the Flow mark, so no lighter box shows around it on pale pictures; the mark itself is untouched.
+_dx = np.maximum(np.maximum(820 - xx, xx - 1040), 0); _dy = np.maximum(np.maximum(1640 - yy, yy - 1850), 0)
+_k = np.clip(np.sqrt(_dx ** 2 + _dy ** 2) / 320, 0, 1); _k = _k * _k * (3 - 2 * _k); VIG = 1 - (1 - VIG) * _k
 VIG = VIG[:, :, None]
 
 

@@ -224,3 +224,33 @@ On the 30 Dec draft "Should You Tell Your Friend What You Really Think?" (image 
 
 ## 15. The image must show the situation in the text (Rajat, 27 Dec 2026)
 On the 28 Dec / 30 Dec / 1 Jan drafts Rajat said: "All images don't relate to text". The photo must show the moment the post describes, not just a mood or setting: a sangeet crowd for a text about asking "what are we", a bride being dressed for a text about a job leap, and a diya on a balcony for a text about going back to study all missed. Before rendering, finish: "This photo shows her ___" and check it matches the first line of the post.
+
+## 16. Talking reels: the approved approach (Rajat, 27 Dec 2026)
+Approved on the "Not jealous" reel ("good to publish... and update memory with the latest agreed approch for future reels"). Worked example: `instagram/2026-12-30-not-jealous-talking-reel/`. Talking reels are the first choice while Flow credits last; bubble reels (sections 12 and 13) are the fallback. For talking reels this section wins over sections 12 and 13 where they differ.
+
+**Story and picture**
+- Open on the conflict, not the setting: a close-up with the joke's line readable on frame 1 and spoken within about half a second. Then cut wide to show why. The close-up is also the cover.
+- Hard cuts, no fades to black. Aim for 15 to 17 s.
+- Use one specific, lived detail in the middle instead of a general feeling: his text "Don't overthink. She's just a colleague." replaced "What if I'm not enough?".
+- Shape: funny close-up, wide reveal and punchline, one quiet honest beat, a friend's question, Ask Charu with the share cutout.
+- No tarot card, as in section 10. Keep the share line and the number. A comment question goes in a pinned comment that Rajat posts, not on screen.
+- Bubbles stay for people watching on mute: white with a dark outline, tail to the speaker, words timed to the voice. A phone message is a dark card, not a bubble.
+- Keep Tara's flat 2D look. Rajat asked about a dark, scratchy comic style; only its staging was borrowed (mirror shot, people in front and behind, one dark beat).
+
+**Voices.** He rejected the first voices: "The audio is flat. No expression".
+- Give every line its own acting direction in the Flow prompt: emotion, pace, where the pitch jumps or cracks, the pause, the laugh, breath or sigh. Write "VOICE ACTING IS THE MOST IMPORTANT THING" and "never monotone".
+- Never call a voice calm, dry, quiet, understated or deadpan. "Natural, not over the top" is for faces only.
+- Say that each line is spoken only once and who speaks. Cut around repeats.
+- Measure each line's pitch movement, name the flattest line to Rajat and ask him to listen. Claude cannot hear it. `lift.py` in the example can raise a flat line's pitch movement without breaking lip sync.
+
+**Sound.** On the mirror shot he said: "the mirror frame is empty.. no sound or sigh".
+- No silent shot. Every movement you can see (a sigh, a buzz, a laugh) has its own sound, timed to it. Quiet scenes still get room tone, a few soft notes and a breath.
+- Check loudness above 400 Hz, because phone speakers barely play low sounds. The first phone buzz could not be heard.
+- Livelier music under the comedy, a dead stop on the joke's pause, warm music after the last line. Set the level with one fixed gain and a peak limiter, never automatic levelling (`mix.py` in the example).
+
+**Making it**
+- Clips: Flow's Animate panel on the finished still, Omni 1.2 Flash, 720p, 9:16. It cost 3 credits a second on 27 Dec, so set the length to what the line needs (4 to 6 s). Veo 3.1 Fast was not offered there.
+- Credits: the limit stays 60 a reel. This one used 90, because Rajat approved the extra 45 in chat. Always ask before a paid retry.
+- Build: trim the clips, then `hfreel.py` with `"hard_cuts": true` in shots.json (this loads `hfreel_talk.css`); `say` takes `"words"` (word times) and `"msg"` (phone message card).
+- Watch for the still's own sparkle drifting in a clip's first second, and cut it off.
+- If staging a downloaded file says "hardlinked", wait a few seconds and try again; on 27 Dec that worked every time.

@@ -1,0 +1,7 @@
+/* Talking-reel look (approved 27 Dec 2026): used only when shots.json has "hard_cuts": true */
+.band.hd{height:800px;background:linear-gradient(to bottom,rgba(13,10,8,.88) 0%,rgba(13,10,8,.80) 66%,rgba(13,10,8,0) 100%)}
+
+.say{background:#FFFDF7;border:5px solid #14110d;border-radius:44px;max-width:860px;box-shadow:none}
+.bw svg{filter:none} .bw svg polygon{stroke:#14110d;stroke-width:5;stroke-linejoin:round;fill:#FFFDF7}
+.msg{position:absolute;transform:translate(-50%,-50%);width:800px;background:#20304A;border:3px solid #6E8BB5;border-radius:36px;padding:26px 38px 32px;box-shadow:0 14px 50px rgba(0,0,0,.55)}
+.msg .from{font-family:Inter;font-size:32px;color:#B9CBE6;margin-bottom:10px} .msg .mt{font-family:Inter;line-height:1.24;color:#fff}

@@ -29,7 +29,10 @@ subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(sound), "-vn", "-c:a", 
 
 yy, xx = np.mgrid[0:HH, 0:W].astype(np.float32)
 r = np.sqrt(((xx - W / 2) / (W * .62)) ** 2 + ((yy - HH * .55) / (HH * .62)) ** 2)
-VIG = np.clip(1 - 0.20 * np.clip(r - 0.55, 0, 1) / 0.45, 0.8, 1); VIG[1640:1850, 820:1040] = 1; VIG = VIG[:, :, None]
+VIG = np.clip(1 - 0.20 * np.clip(r - 0.55, 0, 1) / 0.45, 0.8, 1); # Darkening eases off towards the Flow mark, so no lighter box shows around it on pale pictures; the mark itself is untouched.
+_dx = np.maximum(np.maximum(820 - xx, xx - 1040), 0); _dy = np.maximum(np.maximum(1640 - yy, yy - 1850), 0)
+_k = np.clip(np.sqrt(_dx ** 2 + _dy ** 2) / 320, 0, 1); _k = _k * _k * (3 - 2 * _k); VIG = 1 - (1 - VIG) * _k
+VIG = VIG[:, :, None]
 
 
 def fit(p):
@@ -102,11 +105,17 @@ for i, s in enumerate(spec["shots"]):
     bubs = ""
     for j, b in enumerate(s.get("say", [])):
         bid = f"{sid}b{j}"
+        if b.get("msg"):  # a text message on her phone, not speech: dark card, sender label, no tail
+            bubs += (f'<div class="bw" id="{bid}" data-tx="{b["tip"][0]}" data-ty="{b["tip"][1]}"><div class="msg" style="left:{b["box"][0]}px;top:{b["box"][1]}px">'
+                     f'<div class="from">{esc(b["msg"])}</div><div class="mt" style="font-size:{b.get("px", 56)}px">{esc(b["text"])}</div></div></div>')
+            js.append(f"tl.fromTo('#{bid} .msg',{{opacity:0,y:36,scale:0.94}},{{opacity:1,y:0,scale:1,duration:0.22,ease:'power3.out'}},{round(T + b['at'], 3)});")
+            continue
         bubs += (f'<div class="bw" id="{bid}" data-tx="{b["tip"][0]}" data-ty="{b["tip"][1]}"><svg width="1080" height="1920" fill="#FBF5E8"></svg>'
                  f'<div class="say ws" style="left:{b["box"][0]}px;top:{b["box"][1]}px;font-size:{b.get("px", 50)}px">{esc(b["text"])}</div></div>')
-        js.append(f"pop('#{bid}',{round(T + b['at'], 3)});")
+        if b["at"] <= 0: continue  # already there on frame 1
+        js.append(f"pop('#{bid}',{round(T + b['at'], 3)},{json.dumps([round(T + x, 3) for x in b['words']]) if b.get('words') else 'null'});")
     body.append(f'<div id="{sid}" class="clip" data-start="{round(T, 3)}" data-duration="{s["dur"]}" data-track-index="0">'
-                + "".join(layers) + '<div class="band"></div><div class="chip"><img src="assets/logo.png">TAROT BY CHARU</div>' + h + bubs + "</div>")
+                + "".join(layers) + (('<div class="band hd"></div>' if s.get("head") else "") if spec.get("hard_cuts") else '<div class="band"></div>')+'<div class="chip"><img src="assets/logo.png">TAROT BY CHARU</div>' + h + bubs + "</div>")
     T += s["dur"]; cuts.append(round(T, 3))
 
 e = spec["end"]; E0 = round(T, 3)
@@ -137,10 +146,10 @@ js += [f"tl.fromTo('#ebrand',{{opacity:0}},{{opacity:1,duration:0.3}},{E0});", f
        f"tl.to('#ecta',{{scale:1.05,duration:0.25,ease:'sine.inOut',yoyo:true,repeat:1}},{E0 + 1.85});",
        f"pop('#eshare',{E0 + e['pop_at']});"]
 TOT = round(T + e["dur"], 3)
-for c in cuts:
+for c in ([] if spec.get('hard_cuts') else cuts):
     js += [f"tl.to('#black',{{opacity:1,duration:0.25,ease:'none'}},{c - 0.25});", f"tl.to('#black',{{opacity:0,duration:0.25,ease:'none'}},{c});"]
 
-CSS = (kit / "hfreel.css").read_text()
+CSS = (kit / "hfreel.css").read_text() + ((kit / "hfreel_talk.css").read_text() if spec.get("hard_cuts") else "")
 page = f'''<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
 <script src="assets/gsap.min.js"></script><style>{CSS}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{TOT}" data-width="1080" data-height="1920">
@@ -150,7 +159,7 @@ page = f'''<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name
 <script>
 document.querySelectorAll('.ws').forEach(el=>{{el.innerHTML=el.innerHTML.split(/(<br>)/).map(p=>p==='<br>'?p:p.replace(/(<span class="g">|<\\/span>)/g,'\\u0000$1\\u0000').split('\\u0000').map(t=>t.startsWith('<')?t:t.split(/(\\s+)/).map(w=>w.trim()?`<span class="w">${{w}}</span>`:w).join('')).join('')).join('');}});
 document.getElementById('eh').innerHTML=[...'Ask Charu.'].map(c=>c===' '?' ':`<span class="c">${{c}}</span>`).join('');
-document.querySelectorAll('.bw').forEach(w=>{{const e=w.querySelector('.say'),svg=w.querySelector('svg'),r=e.getBoundingClientRect();
+document.querySelectorAll('.bw').forEach(w=>{{const e=w.querySelector('.say');if(!e)return;const svg=w.querySelector('svg'),r=e.getBoundingClientRect();
 const cx=r.left+r.width/2,cy=r.top+r.height/2,tx=+w.dataset.tx,ty=+w.dataset.ty,dx=tx-cx,dy=ty-cy,d=Math.hypot(dx,dy)||1,ux=dx/d,uy=dy/d;
 const hw=r.width/2-24,hh=r.height/2-6,s=Math.min(Math.abs(ux)>1e-6?hw/Math.abs(ux):1e9,Math.abs(uy)>1e-6?hh/Math.abs(uy):1e9);
 const ex=cx+ux*s,ey=cy+uy*s,len=Math.max(0,Math.min(80,d-s-12)),nx=-uy,ny=ux,bx=ex-ux*14,by=ey-uy*14,HW=18;
@@ -159,9 +168,10 @@ w.style.transformOrigin=`${{tx}}px ${{ty}}px`;}});
 document.getElementById('eshare').style.transformOrigin='{tx}px {ty}px'; gsap.set('#ecta',{{xPercent:-50}});
 window.__timelines=window.__timelines||{{}}; const tl=gsap.timeline({{paused:true}});
 const words=(sel,at,gap=0.09)=>tl.fromTo(`${{sel}} .w`,{{opacity:0,y:26}},{{opacity:1,y:0,duration:0.32,ease:'power3.out',stagger:gap}},at);
-const pop=(sel,at)=>{{tl.fromTo(sel,{{scale:0.55,opacity:0}},{{scale:1.08,opacity:1,duration:0.18,ease:'power3.out'}},at);
+const pop=(sel,at,wt=null)=>{{tl.fromTo(sel,{{scale:0.55,opacity:0}},{{scale:1.08,opacity:1,duration:0.18,ease:'power3.out'}},at);
  tl.to(sel,{{scale:1,duration:0.12,ease:'power3.out'}},at+0.18);
- tl.fromTo(`${{sel}} .w`,{{opacity:0}},{{opacity:1,duration:0.12,ease:'none',stagger:0.07}},at+0.08);}};
+ if(wt){{document.querySelectorAll(`${{sel}} .w`).forEach((w,i)=>tl.fromTo(w,{{opacity:0}},{{opacity:1,duration:0.06,ease:'none'}},wt[i]));}}
+ else tl.fromTo(`${{sel}} .w`,{{opacity:0}},{{opacity:1,duration:0.12,ease:'none',stagger:0.07}},at+0.08);}};
 {chr(10).join(js)}
 window.__timelines['main']=tl; tl.seek(0);
 </script></body></html>'''
