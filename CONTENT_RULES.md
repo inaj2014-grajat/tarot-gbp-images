@@ -269,3 +269,14 @@ Reviewing the six Tara reel scripts he said: "Every hook needs to be a question"
 - Prefer a question a client could bring to a reading ("Should I leave Delhi?"). A curiosity question is fine when the next shot answers it ("Who is Tara Plumber?").
 - The end card asks a different question from the hook, and neither is answered with a prediction.
 - Statement hooks in older sections ("I'm not jealous.", "1 AM. Cake number 14.") are no longer the model for new posts.
+
+## 19. No abrupt cuts (Rajat, 29 Dec 2026)
+On the first Tara Plumber reel he said: "Abrupt cuts in reel". The tune and phone buzz stopped dead at one cut, the picture left 0.1 s after a last word at another, and a line began 0.2 s after a third. He approved the version below.
+- Picture: each shot dissolves out of the still-running end of the shot before it: 0.25 s inside one place, 0.4 to 0.5 s for a change of place or time. Bubbles fade in the last 0.18 s of a shot.
+- Sound: every clip's own sound starts a little before its picture and runs on after it. Tunes duck and trail off; they do not stop dead at a cut. The end music starts about 0.9 s before the end card.
+- Leave air: about 0.15 s or more after a last word, and 0.4 to 0.5 s before the next line.
+- Do not speed up a pause by more than about 1.4x. At 1.8x it looks like a jump.
+- Build: `"soft_cuts": true` in shots.json and `"from"` in its `end`; the dissolves are baked in `prep.py` and the sound handles in `mix.py` of `instagram/2027-01-06-tara-plumber-talking-reel/`.
+- After rendering, measure loudness in 0.05 s steps around each cut and look at frames on both sides.
+- Where sections 16 or older ones say hard cuts or a dead stop, this section wins for new reels.
+- Dark hair on a dark wall leaves holes in the end-card cutout: add `"who_mask"`. Flow can scatter stray sparkles over a clip; clear them and leave Flow's own mark untouched.

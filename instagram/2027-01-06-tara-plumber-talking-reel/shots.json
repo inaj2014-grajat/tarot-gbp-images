@@ -1,0 +1,182 @@
+{
+ "hard_cuts": true,
+ "shots": [
+  {
+   "img": "plumber-hook.jpg",
+   "dur": 2.45,
+   "say": [
+    {
+     "msg": "Incoming call",
+     "text": "Tara Plumber",
+     "at": 0,
+     "px": 66,
+     "box": [
+      540,
+      372
+     ],
+     "tip": [
+      540,
+      700
+     ],
+     "who": "his phone",
+     "to": "Tara, who is holding it",
+     "shown_by": "she holds up a ringing phone while he pats his empty pocket behind her",
+     "feeling": "none, text only"
+    },
+    {
+     "text": "Who is\nTara Plumber?",
+     "at": 0,
+     "px": 66,
+     "box": [
+      340,
+      708
+     ],
+     "tip": [
+      300,
+      1010
+     ],
+     "who": "Tara",
+     "to": "her boyfriend",
+     "shown_by": "her eyes slide from the phone towards him, right behind her",
+     "feeling": "playful suspicion: one eyebrow up"
+    }
+   ],
+   "life": "t-hook.mp4"
+  },
+  {
+   "img": "plumber-reveal.jpg",
+   "dur": 3.7,
+   "say": [
+    {
+     "text": "That’s you.\nMummy checks my phone.",
+     "at": 0.35,
+     "px": 56,
+     "box": [
+      600,
+      540
+     ],
+     "tip": [
+      720,
+      850
+     ],
+     "who": "Boyfriend",
+     "to": "Tara",
+     "shown_by": "he faces her; her own phone is at her ear, so she is the caller",
+     "feeling": "sheepish, caught: hand on his neck",
+     "words": [
+      0.4,
+      0.67,
+      2.38,
+      2.76,
+      3.02,
+      3.16
+     ]
+    }
+   ],
+   "life": "t-reveal.mp4"
+  },
+  {
+   "img": "plumber-kitchen-alone.jpg",
+   "dur": 2.75,
+   "say": [
+    {
+     "msg": "Him · 10:52 PM",
+     "text": "Give me time.\nI’ll tell Mummy.",
+     "at": 0.3,
+     "px": 66,
+     "box": [
+      540,
+      500
+     ],
+     "tip": [
+      540,
+      800
+     ],
+     "who": "Boyfriend",
+     "to": "Tara",
+     "shown_by": "she reads her own phone, the mustard case from shot 2",
+     "feeling": "tired, a little sad: eyes down, a sigh"
+    }
+   ],
+   "life": "t-night.mp4"
+  },
+  {
+   "img": "plumber-kitchen-flatmate.jpg",
+   "dur": 4.9,
+   "say": [
+    {
+     "text": "Can you even\nfix a tap?",
+     "at": 0.4,
+     "px": 60,
+     "box": [
+      690,
+      500
+     ],
+     "tip": [
+      770,
+      850
+     ],
+     "who": "Flatmate",
+     "to": "Tara",
+     "shown_by": "spanner in her hand, dripping tap beside her, looking at Tara",
+     "feeling": "teasing, kind",
+     "words": [
+      0.46,
+      0.69,
+      0.86,
+      1.23,
+      1.55,
+      1.75
+     ]
+    },
+    {
+     "text": "…I can’t fix this.",
+     "at": 3.58,
+     "px": 60,
+     "box": [
+      370,
+      745
+     ],
+     "tip": [
+      290,
+      890
+     ],
+     "who": "Tara",
+     "to": "the flatmate",
+     "shown_by": "“this” is the phone in her hands with his message",
+     "feeling": "a laugh that fades",
+     "words": [
+      3.64,
+      3.75,
+      4.08,
+      4.4
+     ]
+    }
+   ],
+   "life": "t-kitchen.mp4"
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "dur": 3.2,
+  "lean_at": 0.95,
+  "lean_from": "left",
+  "pop_at": 1.4,
+  "tip": [
+   425,
+   1135
+  ],
+  "question": "Is he serious about you?",
+  "share": [
+   "Send this to a friend",
+   "he’s hiding."
+  ],
+  "bubble_top": 965,
+  "photo": "end-photo.png",
+  "photo_lean": "end-photo-lean.png",
+  "who_mask": "who-mask.png",
+  "from": "end-from.png"
+ },
+ "soft_cuts": true
+}

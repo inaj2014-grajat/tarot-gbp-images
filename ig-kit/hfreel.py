@@ -118,6 +118,7 @@ for i, s in enumerate(spec["shots"]):
         js.append(f"pop('#{bid}',{round(T + b['at'], 3)},{json.dumps([round(T + x, 3) for x in b['words']]) if b.get('words') else 'null'});")
     body.append(f'<div id="{sid}" class="clip" data-start="{round(T, 3)}" data-duration="{s["dur"]}" data-track-index="0">'
                 + "".join(layers) + (('<div class="band hd"></div>' if s.get("head") else "") if spec.get("hard_cuts") else '<div class="band"></div>')+'<div class="chip"><img src="assets/logo.png">TAROT BY CHARU</div>' + h + bubs + "</div>")
+    if spec.get("soft_cuts"): js.append(f"tl.to('#{sid} .bw, #{sid} .msg',{{opacity:0,duration:0.18,ease:'power1.in'}},{round(T + s['dur'] - 0.18, 3)});")  # words leave before the picture dissolves
     T += s["dur"]; cuts.append(round(T, 3))
 
 e = spec["end"]; E0 = round(T, 3)
@@ -127,6 +128,9 @@ endimg = f'<img class="ph" src="assets/end-photo.jpg">'
 shutil.copy(P(e["photo"]), A / "end-photo.jpg")
 if e.get("lean_from", "left") == "left":
     m, (bx, by, bw, bh) = mask(el, eb)
+    if e.get("who_mask"):  # extra cutout (white = person) for dark hair on a dark wall, where comparing the two pictures leaves holes
+        m = np.maximum(m, np.array(Image.open(P(e["who_mask"])).convert("L").resize((W, HH))) / 255)
+        ys, xs = np.where(m > .5); bx, by, bw, bh = int(xs.min()), int(ys.min()), int(np.ptp(xs)) + 1, int(np.ptp(ys)) + 1
     Image.fromarray(np.dstack([el, (m * 255).astype(np.uint8)])).save(A / "end-who.png")
     lean = '<img class="pic" id="endwho" src="assets/end-who.png">'
     js.append(f"tl.fromTo('#endwho',{{x:{-(bx + bw + 30)}}},{{x:0,duration:0.6,ease:'power3.out'}},{E0 + e['lean_at']});")
@@ -135,12 +139,16 @@ else:  # swap: the same person turns to the viewer, short dissolve
     shutil.copy(P(e["photo_lean"]), A / "end-photo2.jpg")
     endlayers = endimg + '<img class="ph" id="endwho" src="assets/end-photo2.jpg"><div class="eg"></div>'
     js.append(f"tl.fromTo('#endwho',{{opacity:0}},{{opacity:1,duration:0.25,ease:'none'}},{E0 + e['lean_at']});")
+if e.get("from"):  # last picture of the story dissolves into the end card
+    shutil.copy(P(e["from"]), A / "end-from.png"); js.append(f"tl.to('#endfrom',{{opacity:0,duration:0.4,ease:'sine.inOut'}},{E0});")
+    endfrom = '<img class="pic" id="endfrom" src="assets/end-from.png">'
+else: endfrom = ""
 tx, ty = e["tip"]
 body.append(f'''<div id="end" class="clip" data-start="{E0}" data-duration="{e["dur"]}" data-track-index="0">{endlayers}
 <div class="brand" id="ebrand"><img src="assets/logo.png">TAROT BY CHARU</div>
 <div class="q ws" id="eq">{esc(q)}</div><div class="h" id="eh"></div>
 <div class="s" id="es">So that you know. Just for yourself.</div><div class="cta" id="ecta">Call or WhatsApp 99108 40042</div>
-<div id="eshare"><svg width="1080" height="1920" style="position:absolute;left:0;top:0"><polygon fill="#FBF5E8" points="{tx - 6},{ty - 62} {tx + 38},{ty - 62} {tx},{ty}"/></svg><div class="esay ws" style="top:{bt}px">{"<br>".join(esc(x) for x in share_lines)}</div></div></div>''')
+<div id="eshare"><svg width="1080" height="1920" style="position:absolute;left:0;top:0"><polygon fill="#FBF5E8" points="{tx - 6},{ty - 62} {tx + 38},{ty - 62} {tx},{ty}"/></svg><div class="esay ws" style="top:{bt}px">{"<br>".join(esc(x) for x in share_lines)}</div></div>{endfrom}</div>''')
 js += [f"tl.fromTo('#ebrand',{{opacity:0}},{{opacity:1,duration:0.3}},{E0});", f"words('#eq',{E0 + 0.1},0.07);",
        f"tl.fromTo('#eh .c',{{opacity:0,y:40,scale:0.85}},{{opacity:1,y:0,scale:1,duration:0.38,ease:'back.out(1.6)',stagger:0.045}},{E0 + 0.6});",
        f"tl.fromTo('#es',{{opacity:0}},{{opacity:1,duration:0.35}},{E0 + 1.2});",
