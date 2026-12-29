@@ -262,3 +262,10 @@ On the career reel he asked: "Who is he telling. I don't see any phone etc", the
 - Then open the audit sheet and look, with the script covered: is each listener or device really visible, does each face show the feeling of its line, does every "him", "it" or "that" point at something already shown, and do people, props and clothes match from shot to shot?
 - The same question for messages: whose phone is it on, and is it a call or a text?
 - Fix what fails before showing him. Report warnings that remain. The tool cannot judge pictures or hear voices, so say what was checked by eye and ask him to listen once.
+
+## 18. Every hook is a question (Rajat, 29 Dec 2026)
+Reviewing the six Tara reel scripts he said: "Every hook needs to be a question". This applies to every new Instagram hook from that date.
+- The on-screen line on frame 1 ends in a question mark and can be read on mute. The spoken line plays against it (hook “Is he just a friend?”, Tara says “We're just friends.”).
+- Prefer a question a client could bring to a reading ("Should I leave Delhi?"). A curiosity question is fine when the next shot answers it ("Who is Tara Plumber?").
+- The end card asks a different question from the hook, and neither is answered with a prediction.
+- Statement hooks in older sections ("I'm not jealous.", "1 AM. Cake number 14.") are no longer the model for new posts.
