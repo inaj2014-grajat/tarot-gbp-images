@@ -108,6 +108,8 @@ for i, s in enumerate(spec["shots"]):
         if b.get("msg"):  # a text message on her phone, not speech: dark card, sender label, no tail
             bubs += (f'<div class="bw" id="{bid}" data-tx="{b["tip"][0]}" data-ty="{b["tip"][1]}"><div class="msg" style="left:{b["box"][0]}px;top:{b["box"][1]}px">'
                      f'<div class="from">{esc(b["msg"])}</div><div class="mt" style="font-size:{b.get("px", 56)}px">{esc(b["text"])}</div></div></div>')
+            if b["at"] <= 0:  # message already on screen on frame 1 (question hook, 29 Dec 2026); box y stays its top edge
+                js.append(f"gsap.set('#{bid} .msg',{{xPercent:-50,yPercent:0,x:0,y:0}});"); continue
             js.append(f"tl.fromTo('#{bid} .msg',{{opacity:0,y:36,scale:0.94}},{{opacity:1,y:0,scale:1,duration:0.22,ease:'power3.out'}},{round(T + b['at'], 3)});")
             continue
         bubs += (f'<div class="bw" id="{bid}" data-tx="{b["tip"][0]}" data-ty="{b["tip"][1]}"><svg width="1080" height="1920" fill="#FBF5E8"></svg>'

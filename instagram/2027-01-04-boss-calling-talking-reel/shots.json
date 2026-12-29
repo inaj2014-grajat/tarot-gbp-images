@@ -1,19 +1,182 @@
-{"hard_cuts": true, "shots": [
- {"img":"tara-desk-whisper.jpg","dur":3.2,"life":"t-close.mp4","say":[
-  {"msg":"Boss calling · 5:59 PM","text":"Is Tara still there?","at":0.02,"px":66,"box":[540,372],"tip":[540,700],
-   "who":"Boss","to":"the colleague","shown_by":"the card names Tara, so the call is not to her; his phone rings and he answers it in the next shot","feeling":"none, text only"},
-  {"text":"Tell him\nI’ve left.","at":0,"px":88,"box":[330,770],"tip":[520,1235],
-   "who":"Tara","to":"the colleague","shown_by":"she looks up at him, hand cupped towards him; “him” is the boss on the card","feeling":"panicky whisper: eyes darting, mouth open"}]},
- {"img":"desk-phone-confused.jpg","dur":2.8,"life":"t-vanish.mp4","say":[
-  {"text":"She’s… left?","at":0.77,"px":78,"box":[350,790],"tip":[760,1010],"words":[0.81,1.97],
-   "who":"Colleague","to":"the boss","shown_by":"phone at his ear","feeling":"confused: eyebrows up, eyes on the empty chair"}]},
- {"img":"tara-night-laptop.jpg","dur":2.8,"life":"t-night.mp4","say":[
-  {"msg":"Boss · 9:40 PM","text":"One small change.\nTonight?","at":0.08,"px":66,"box":[540,560],"tip":[540,800],
-   "who":"Boss","to":"Tara","shown_by":"she is alone, reading her laptop as it lights her face","feeling":"tired: eyes down, a sigh"}]},
- {"img":"tara-sofa-flatmate.jpg","dur":4.15,"life":"t-sofa.mp4","say":[
-  {"text":"Is it the job,\nor just your boss?","at":0.1,"px":60,"box":[390,480],"tip":[385,760],"words":[0.16,0.33,0.42,0.53,1.33,1.46,1.75,1.88],
-   "who":"Flatmate","to":"Tara","shown_by":"turned to her on the same sofa","feeling":"kind, teasing: small smile"},
-  {"text":"…I don’t know.","at":3.3,"px":60,"box":[735,690],"tip":[800,860],"words":[3.36,3.5,3.67],
-   "who":"Tara","to":"the flatmate","shown_by":"sitting beside her, answering the question","feeling":"unsure: looks down"}]}],
- "end":{"base":"end-base.png","lean":"end-lean.png","dur":4.05,"lean_at":1.6,"lean_from":"left","pop_at":2.1,"tip":[370,1082],
-  "question":"Stay, or start looking?","share":["Send this to","your 5:59 PM friend."],"bubble_top":905,"photo":"end-photo.png","photo_lean":"end-photo-lean.png"}}
+{
+ "hard_cuts": true,
+ "shots": [
+  {
+   "img": "tara-desk-whisper.jpg",
+   "dur": 3.2,
+   "life": "t-close.mp4",
+   "say": [
+    {
+     "msg": "Boss calling · 5:59 PM",
+     "text": "Is Tara still there?",
+     "at": 0,
+     "px": 74,
+     "box": [
+      540,
+      372
+     ],
+     "tip": [
+      540,
+      700
+     ],
+     "who": "Boss",
+     "to": "the colleague",
+     "shown_by": "the card names Tara, so the call is not to her; his phone rings and he answers it in the next shot",
+     "feeling": "none, text only"
+    },
+    {
+     "text": "Tell him\nI’ve left.",
+     "at": 0.27,
+     "px": 88,
+     "box": [
+      330,
+      770
+     ],
+     "tip": [
+      520,
+      1235
+     ],
+     "who": "Tara",
+     "to": "the colleague",
+     "shown_by": "she looks up at him, hand cupped towards him; “him” is the boss on the card",
+     "feeling": "panicky whisper: eyes darting, mouth open",
+     "words": [
+      0.31,
+      0.49,
+      0.63,
+      0.83
+     ]
+    }
+   ]
+  },
+  {
+   "img": "desk-phone-confused.jpg",
+   "dur": 2.8,
+   "life": "t-vanish.mp4",
+   "say": [
+    {
+     "text": "She’s… left?",
+     "at": 0.77,
+     "px": 78,
+     "box": [
+      350,
+      790
+     ],
+     "tip": [
+      760,
+      1010
+     ],
+     "words": [
+      0.81,
+      1.97
+     ],
+     "who": "Colleague",
+     "to": "the boss",
+     "shown_by": "phone at his ear",
+     "feeling": "confused: eyebrows up, eyes on the empty chair"
+    }
+   ]
+  },
+  {
+   "img": "tara-night-laptop.jpg",
+   "dur": 2.8,
+   "life": "t-night.mp4",
+   "say": [
+    {
+     "msg": "Boss · 9:40 PM",
+     "text": "One small change.\nTonight?",
+     "at": 0.08,
+     "px": 66,
+     "box": [
+      540,
+      560
+     ],
+     "tip": [
+      540,
+      800
+     ],
+     "who": "Boss",
+     "to": "Tara",
+     "shown_by": "she is alone, reading her laptop as it lights her face",
+     "feeling": "tired: eyes down, a sigh"
+    }
+   ]
+  },
+  {
+   "img": "tara-sofa-flatmate.jpg",
+   "dur": 4.15,
+   "life": "t-sofa.mp4",
+   "say": [
+    {
+     "text": "Is it the job,\nor just your boss?",
+     "at": 0.1,
+     "px": 60,
+     "box": [
+      390,
+      480
+     ],
+     "tip": [
+      385,
+      760
+     ],
+     "words": [
+      0.16,
+      0.33,
+      0.42,
+      0.53,
+      1.33,
+      1.46,
+      1.75,
+      1.88
+     ],
+     "who": "Flatmate",
+     "to": "Tara",
+     "shown_by": "turned to her on the same sofa",
+     "feeling": "kind, teasing: small smile"
+    },
+    {
+     "text": "…I don’t know.",
+     "at": 3.3,
+     "px": 60,
+     "box": [
+      735,
+      690
+     ],
+     "tip": [
+      800,
+      860
+     ],
+     "words": [
+      3.36,
+      3.5,
+      3.67
+     ],
+     "who": "Tara",
+     "to": "the flatmate",
+     "shown_by": "sitting beside her, answering the question",
+     "feeling": "unsure: looks down"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "dur": 4.05,
+  "lean_at": 1.6,
+  "lean_from": "left",
+  "pop_at": 2.1,
+  "tip": [
+   370,
+   1082
+  ],
+  "question": "Stay, or start looking?",
+  "share": [
+   "Send this to",
+   "your 5:59 PM friend."
+  ],
+  "bubble_top": 905,
+  "photo": "end-photo.png",
+  "photo_lean": "end-photo-lean.png"
+ }
+}
