@@ -1,0 +1,4 @@
+{"format":"reel","series":"tara","engine":"hyperframes","ai_generated":true,"display_font":"inter","slides":[
+{"type":"hook","head":"Tell him I’ve left.","say":[{"text":"Is Tara still there?"},{"text":"She’s… left?"}]},
+{"type":"hook","name":"turn","head":"","say":[{"text":"One small change. Tonight?"},{"text":"Is it the job, or just your boss?"},{"text":"…I don’t know."}]},
+{"type":"message","quote":"Ask Charu.","label":"Stay, or start looking?","line":"So that you know. Just for yourself.","cta":"Call or WhatsApp 99108 40042","say":[{"text":"Send this to your 5:59 PM friend."}]}],"output":"reel.mp4"}
