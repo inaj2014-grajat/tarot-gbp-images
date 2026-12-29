@@ -254,3 +254,11 @@ Approved on the "Not jealous" reel ("good to publish... and update memory with t
 - Build: trim the clips, then `hfreel.py` with `"hard_cuts": true` in shots.json (this loads `hfreel_talk.css`); `say` takes `"words"` (word times) and `"msg"` (phone message card).
 - Watch for the still's own sparkle drifting in a clip's first second, and cut it off.
 - If staging a downloaded file says "hardlinked", wait a few seconds and try again; on 27 Dec that worked every time.
+
+## 17. Audit every reel before Rajat sees it (Rajat, 29 Dec 2026)
+On the career reel he asked: "Who is he telling. I don't see any phone etc", then "And he should look confused etc." and "make sure you audit the reels going forward". The colleague said “She's… left.” to a boss the viewer could not see or infer, and he smiled instead of looking confused.
+- Run `ig-kit/audit_reel.py` twice: on `shots.json` before any Flow credit is spent, and on the finished reel before it is shown or scheduled. A FAIL means the reel is not ready.
+- Every line in `shots.json` carries `who`, `to`, `shown_by` and `feeling`. `shown_by` must name something in the picture (a phone at the ear, a face turned to the listener). "The caption explains it" is not an answer.
+- Then open the audit sheet and look, with the script covered: is each listener or device really visible, does each face show the feeling of its line, does every "him", "it" or "that" point at something already shown, and do people, props and clothes match from shot to shot?
+- The same question for messages: whose phone is it on, and is it a call or a text?
+- Fix what fails before showing him. Report warnings that remain. The tool cannot judge pictures or hear voices, so say what was checked by eye and ask him to listen once.
