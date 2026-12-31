@@ -4,13 +4,14 @@
 House style (from the existing Google update images):
   - warm natural photo base (linen / wooden desk, candle, crystals, tarot cards)
   - 3:2 landscape, output 1248x832 JPEG
-  - top: question hook in cream serif (EB Garamond) with a soft shadow
-  - bottom: cream rounded label with dark italic serif (Lora Italic)
+  - top: question hook in cream serif (Cormorant Garamond Bold) with a soft shadow
+  - bottom: cream rounded label in dark Lato Bold
     or, with --band, a translucent taupe strip across the bottom
 
 Usage:
   python3 render_gbp.py --base photo.jpg --hook "Right effort, wrong timing?" \
       --label "Timing changes everything" --out post.jpg [--band]
+  --fonts garamond keeps the look used before 31 Dec 2026 (EB Garamond + Lora Italic), for revising older posts.
 """
 import argparse, base64, html, io, pathlib, sys, urllib.request
 
@@ -18,6 +19,8 @@ FONT_DIR = pathlib.Path.home() / ".cache" / "tbc-fonts"
 FONTS = {
     "EBGaramond.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/ebgaramond/EBGaramond%5Bwght%5D.ttf",
     "Lora-Italic.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/Lora-Italic%5Bwght%5D.ttf",
+    "CormorantGaramond.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/CormorantGaramond%5Bwght%5D.ttf",
+    "Lato-Bold.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/Lato-Bold.ttf",
 }
 W, H = 1248, 832
 
@@ -53,10 +56,19 @@ def fit(text, sizes):
     return sizes[-1][1]
 
 
-def build_html(base_uri, hook, label, band):
+def build_html(base_uri, hook, label, band, fonts="cormorant"):
     e = html.escape
     hook_px = fit(hook, [(26, 60), (36, 52), (48, 44), (999, 38)])
     label_px = fit(label, [(20, 40), (32, 34), (48, 30), (999, 26)])
+    new = ""
+    if fonts == "cormorant":  # Rajat, 31 Dec 2026. Cormorant is small for its size, so the hook grows by 18%.
+        new = f"""@font-face{{font-family:CormorantHead;src:url('file://{FONT_DIR}/CormorantGaramond.ttf');font-weight:300 700}}
+@font-face{{font-family:LatoText;src:url('file://{FONT_DIR}/Lato-Bold.ttf');font-weight:700}}
+.hook{{font-family:CormorantHead;font-weight:700;font-variant-numeric:lining-nums;font-size:{round(hook_px * 1.18)}px}}
+.pill,.band{{font-family:LatoText;font-style:normal;font-weight:700}}
+.pill{{font-size:{round(label_px * .9)}px}}
+.band{{font-size:32px}}
+"""
     bottom = (
         f'<div class="band">{e(label)}</div>' if band else f'<div class="pill">{e(label)}</div>'
     ) if label else ""
@@ -74,7 +86,7 @@ body{{width:{W}px;height:{H}px;overflow:hidden;background:#d8cbb8 url('{base_uri
  line-height:1.2;color:#3B302A;text-align:center;text-wrap:balance;box-shadow:0 4px 18px rgba(40,30,22,.18)}}
 .band{{position:absolute;bottom:52px;left:0;right:0;padding:16px 40px;background:rgba(110,96,88,.72);
  font-family:Garamond;font-weight:500;font-size:36px;color:#F6EFE4;text-align:center}}
-</style></head><body>
+{new}</style></head><body>
 {'<div class="veil"></div><div class="hook">' + e(hook) + '</div>' if hook else ''}
 {bottom}
 </body></html>"""
@@ -86,12 +98,13 @@ def main():
     ap.add_argument("--hook", default="", help="question at the top")
     ap.add_argument("--label", default="", help="short line in the bottom label")
     ap.add_argument("--band", action="store_true", help="use the taupe strip instead of the pill")
+    ap.add_argument("--fonts", choices=["cormorant", "garamond"], default="cormorant", help="garamond = the look before 31 Dec 2026")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     ensure_fonts()
     out = pathlib.Path(a.out).resolve()
     src = out.with_suffix(".html")
-    src.write_text(build_html(base_data_uri(a.base), a.hook, a.label, a.band), encoding="utf-8")
+    src.write_text(build_html(base_data_uri(a.base), a.hook, a.label, a.band, a.fonts), encoding="utf-8")
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch()

@@ -8,11 +8,12 @@ then the share cutout. Pictures, cutouts, edge darkening and sound are prepared 
 
 Usage: python3 -I hfreel.py shots.json SOUND.mp4|wav PROJECTDIR OUT.mp4
   SOUND: the directreel render (its audio track is reused, so timing and loudness match).
+  shots.json "fonts": "cormorant" (default: Cormorant Garamond Bold headings, Lato Bold small text) or "inter" (older reels).
 Needs Node 22+, `npm i hyperframes@0.10.58 gsap@3.15.0` in PROJECTDIR's parent (or globally) and FFmpeg.
 """
 import json, pathlib, shutil, subprocess, sys, html as H
 import numpy as np, cv2
-from PIL import Image
+from PIL import Image, ImageFont
 
 spec = json.load(open(sys.argv[1])); base = pathlib.Path(sys.argv[1]).resolve().parent
 sound = pathlib.Path(sys.argv[2]).resolve(); proj = pathlib.Path(sys.argv[3]).resolve(); outmp4 = pathlib.Path(sys.argv[4]).resolve()
@@ -20,7 +21,10 @@ kit = pathlib.Path(__file__).resolve().parent
 W, HH = 1080, 1920
 P = lambda p: p if pathlib.Path(p).is_absolute() else base / p
 A = proj / "assets"; A.mkdir(parents=True, exist_ok=True)
-for f in ["fonts/Inter-SemiBold.otf", "fonts/cinzel-latin-600-normal.woff2", "assets/logo.png"]:
+FSET = spec.get("fonts", "cormorant")
+if FSET not in ("cormorant", "inter"): sys.exit(f'unknown "fonts": {FSET}; use "cormorant" or "inter"')
+NEWF = ["fonts/CormorantGaramond-Bold.ttf", "fonts/Lato-Bold.ttf", "fonts/tiro-devanagari-hindi-devanagari-400-normal.woff2"] if FSET == "cormorant" else []
+for f in ["fonts/Inter-SemiBold.otf", "fonts/cinzel-latin-600-normal.woff2", "assets/logo.png"] + NEWF:
     shutil.copy(kit / f, A)
 gs = next((p for p in [proj.parent / "node_modules/gsap/dist/gsap.min.js", proj / "node_modules/gsap/dist/gsap.min.js"] if p.exists()), None)
 if not gs: sys.exit("gsap not found: npm i gsap@3.15.0 next to the project")
@@ -61,6 +65,15 @@ def md(s):
     return "".join(f'<span class="g">{p}</span>' if i % 2 else p for i, p in enumerate(parts))
 
 
+def headpx(s):
+    """Heading size. Cormorant is small for its size, so head_px grows by 28%, less if a line would pass the 920 px text width."""
+    px = s.get("head_px", 60)
+    if FSET != "cormorant": return px
+    f = ImageFont.truetype(str(kit / "fonts/CormorantGaramond-Bold.ttf"), 200)
+    wide = max(f.getlength(x.replace("**", "")) for l in s["head"] for x in l.split("\n")) / 200
+    return max(px, min(round(px * 1.28), int(910 / wide)))
+
+
 body, js, T = [], [], 0.0
 cuts = []
 for i, s in enumerate(spec["shots"]):
@@ -95,7 +108,7 @@ for i, s in enumerate(spec["shots"]):
     h = ""
     if s.get("head"):
         l1, *rest = s["head"]
-        h = (f'<div class="head" style="font-size:{s.get("head_px", 60)}px"><span class="ws" id="{sid}h1">{md(l1)}</span>'
+        h = (f'<div class="head" style="font-size:{headpx(s)}px"><span class="ws" id="{sid}h1">{md(l1)}</span>'
              + "".join(f'<br><span class="ws" id="{sid}h{k + 2}">{md(x)}</span>' for k, x in enumerate(rest)) + "</div>")
         if i == 0:  # text on frame 1: first line already there, later lines land word by word
             for k in range(len(rest)): js.append(f"words('#{sid}h{k + 2}',{T + 0.15 + 0.4 * k},0.12);")
@@ -160,6 +173,7 @@ for c in ([] if spec.get('hard_cuts') else cuts):
     js += [f"tl.to('#black',{{opacity:1,duration:0.25,ease:'none'}},{c - 0.25});", f"tl.to('#black',{{opacity:0,duration:0.25,ease:'none'}},{c});"]
 
 CSS = (kit / "hfreel.css").read_text() + ((kit / "hfreel_talk.css").read_text() if spec.get("hard_cuts") else "")
+if FSET == "cormorant": CSS += (kit / "hfreel_cormorant.css").read_text()
 page = f'''<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
 <script src="assets/gsap.min.js"></script><style>{CSS}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{TOT}" data-width="1080" data-height="1920">
