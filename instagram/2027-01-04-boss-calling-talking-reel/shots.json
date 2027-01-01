@@ -9,12 +9,12 @@
    "say": [
     {
      "msg": "Boss calling · 5:59 PM",
-     "text": "Is Tara still there?",
+     "text": "Is she\n**still there?**",
      "at": 0,
-     "px": 74,
+     "px": 104,
      "box": [
       540,
-      372
+      368
      ],
      "tip": [
       540,
@@ -22,8 +22,10 @@
      ],
      "who": "Boss",
      "to": "the colleague",
-     "shown_by": "the card names Tara, so the call is not to her; his phone rings and he answers it in the next shot",
-     "feeling": "none, text only"
+     "shown_by": "the card says the boss is calling; the colleague’s phone rings and he answers it in the next shot",
+     "feeling": "none, text only",
+     "w": 900,
+     "big": true
     },
     {
      "text": "Tell him\nI’ve left.",
@@ -31,7 +33,7 @@
      "px": 88,
      "box": [
       330,
-      770
+      812
      ],
      "tip": [
       520,

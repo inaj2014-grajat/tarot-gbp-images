@@ -7,7 +7,7 @@
  "slides": [
   {
    "type": "hook",
-   "head": "Is Tara still there?",
+   "head": "Is she still there?",
    "say": [
     {
      "text": "Tell him I’ve left."
@@ -46,5 +46,5 @@
    ]
   }
  ],
- "output": "reel-r2.mp4"
+ "output": "reel-r3.mp4"
 }

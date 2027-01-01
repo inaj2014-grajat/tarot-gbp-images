@@ -5,3 +5,8 @@
 .bw svg{filter:none} .bw svg polygon{stroke:#14110d;stroke-width:5;stroke-linejoin:round;fill:#FFFDF7}
 .msg{position:absolute;transform:translate(-50%,-50%);width:800px;background:#20304A;border:3px solid #6E8BB5;border-radius:36px;padding:26px 38px 32px;box-shadow:0 14px 50px rgba(0,0,0,.55)}
 .msg .from{font-family:Inter;font-size:32px;color:#B9CBE6;margin-bottom:10px} .msg .mt{font-family:Inter;line-height:1.24;color:#fff}
+/* "big": true on a phone card = bold hook headline (Rajat, 1 Jan 2027: "Bold and impactful") */
+@font-face{font-family:InterBlack;src:url(assets/inter-latin-900-normal.woff2) format('woff2')}
+.msg.big{background:#0B1526;border:5px solid #D4AF5A;border-radius:34px;padding:16px 36px 20px;text-align:center;transform-origin:50% 40%}
+.msg.big .from{font-size:34px;margin-bottom:4px;color:#D9E4F5}
+.msg.big .mt{font-family:InterBlack;line-height:.98;letter-spacing:-3px} .msg.big .mt .g{color:#FFC94A}

@@ -24,7 +24,7 @@ A = proj / "assets"; A.mkdir(parents=True, exist_ok=True)
 FSET = spec.get("fonts", "cormorant")
 if FSET not in ("cormorant", "inter"): sys.exit(f'unknown "fonts": {FSET}; use "cormorant" or "inter"')
 NEWF = ["fonts/CormorantGaramond-Bold.ttf", "fonts/Lato-Bold.ttf", "fonts/tiro-devanagari-hindi-devanagari-400-normal.woff2"] if FSET == "cormorant" else []
-for f in ["fonts/Inter-SemiBold.otf", "fonts/cinzel-latin-600-normal.woff2", "assets/logo.png"] + NEWF:
+for f in ["fonts/Inter-SemiBold.otf", "fonts/cinzel-latin-600-normal.woff2", "assets/logo.png", "fonts/inter-latin-900-normal.woff2"] + NEWF:
     shutil.copy(kit / f, A)
 gs = next((p for p in [proj.parent / "node_modules/gsap/dist/gsap.min.js", proj / "node_modules/gsap/dist/gsap.min.js"] if p.exists()), None)
 if not gs: sys.exit("gsap not found: npm i gsap@3.15.0 next to the project")
@@ -119,8 +119,10 @@ for i, s in enumerate(spec["shots"]):
     for j, b in enumerate(s.get("say", [])):
         bid = f"{sid}b{j}"
         if b.get("msg"):  # a text message on her phone, not speech: dark card, sender label, no tail
-            bubs += (f'<div class="bw" id="{bid}" data-tx="{b["tip"][0]}" data-ty="{b["tip"][1]}"><div class="msg" style="left:{b["box"][0]}px;top:{b["box"][1]}px;width:{b.get("w", 800)}px">'
-                     f'<div class="from">{esc(b["msg"])}</div><div class="mt" style="font-size:{b.get("px", 56)}px">{esc(b["text"])}</div></div></div>')
+            bubs += (f'<div class="bw" id="{bid}" data-tx="{b["tip"][0]}" data-ty="{b["tip"][1]}"><div class="msg{" big" if b.get("big") else ""}" style="left:{b["box"][0]}px;top:{b["box"][1]}px;width:{b.get("w", 800)}px">'
+                     f'<div class="from">{esc(b["msg"])}</div><div class="mt" style="font-size:{b.get("px", 56)}px">{md(b["text"]) if b.get("big") else esc(b["text"])}</div></div></div>')
+            if b.get("big") and b["at"] <= 0:  # headline card: readable on frame 1, lands with a small punch
+                js.append(f"tl.fromTo('#{bid} .msg',{{xPercent:-50,yPercent:0,x:0,y:0,scale:1.07}},{{xPercent:-50,yPercent:0,x:0,y:0,scale:1,duration:0.2,ease:'power4.in'}},{T});"); continue
             if b["at"] <= 0:  # message already on screen on frame 1 (question hook, 29 Dec 2026); box y stays its top edge
                 js.append(f"gsap.set('#{bid} .msg',{{xPercent:-50,yPercent:0,x:0,y:0}});"); continue
             js.append(f"tl.fromTo('#{bid} .msg',{{opacity:0,y:36,scale:0.94}},{{opacity:1,y:0,scale:1,duration:0.22,ease:'power3.out'}},{round(T + b['at'], 3)});")
