@@ -313,6 +313,7 @@ He turned down a three-episode story ("None. All seem disconnected"), accepted t
 - Check faces frame by frame in the finished clip, not only in the still. Look for a blink on frame 1, a glare, and tears or sparkles Flow adds by itself.
 - If one moment is wrong, try cutting it before paying for a new take.
 - Faces must carry across a cut. On "The envelope" he said: "Tara seems to have a expression which doesn't continue in 2nd frame" (1 Jan 2027). Put the last second of one shot beside the first second of the next, face by face, before showing him. A face may change only when something in the story changes it. In the Flow prompt, say which expression the person starts with.
+- A slow blink with a head lift reads as a sigh. On "The envelope" he said: "She seems to be sighing towards the end of 1st animation after colleague speaks" (1 Jan 2027). After a line ends, check the listener's face frame by frame; if she should look proud or happy, her eyes stay open and the shot ends soon after the line.
 - Example: `instagram/2027-01-08-the-message-talking-reel/`. Approved by Rajat, not yet proven by the account's numbers.
 
 ## 24. The opening: big words and a close-up, together on frame 1 (Rajat, 1 Jan 2027)

@@ -1,14 +1,14 @@
 import numpy as np,subprocess,sys
 from scipy.io import wavfile
 from scipy.signal import butter,sosfilt
-K=sys.argv[1]; SR=44100; D=[2.25,4.6,2.85,3.6,2.9]; C=np.cumsum([0]+D); N=int(C[-1]*SR); t=np.arange(N)/SR; rng=np.random.default_rng(23); x=np.zeros(N)
+K=sys.argv[1]; SR=44100; D=[1.8,4.6,2.85,3.6,2.9]; C=np.cumsum([0]+D); N=int(C[-1]*SR); t=np.arange(N)/SR; rng=np.random.default_rng(23); x=np.zeros(N)
 def rd(f): subprocess.run(f'ffmpeg -y -v error -i {f}.mp4 -vn -ac 1 -ar 44100 a-{f}.wav'.split(),check=True); return wavfile.read(f'a-{f}.wav')[1]/32768
 i=lambda s:int(s*SR)
 def squeeze(y,a,b,sp):                                 # shorten a silent gap a..b by sp, matching prep.py
     r=i(.02); g=y[i(a):i(a)+i((b-a)/sp)].copy(); k=np.linspace(0,1,r); g[:r]*=k; g[-r:]*=k[::-1]; return np.concatenate([y[:i(a)],g,y[i(b):]])
 def fade(y,a=.02,b=.05): n=len(y); return y*np.interp(np.arange(n)/SR,[0,a,n/SR-b,n/SR],[0,1,1,0])
 know=rd('know'); plan=squeeze(rd('plan'),4.2,4.84,1.4); boss=rd('boss'); torn=squeeze(rd('torn'),1.95,3.1,1.4)
-for y,at,lvl in ((fade(know[i(0):i(2.5)]),0,.12),(fade(plan[i(.9):i(5.95)],.03),C[1]-.24,.13),(fade(boss[i(.4):i(3.08)],.05,.08),C[2],.13),(fade(torn[i(.75):i(4.65)],.05,.3),C[3],.12)):
+for y,at,lvl in ((fade(know[i(0):i(1.36)],.02,.08),0,.12),(fade(plan[i(.9):i(5.95)],.03),C[1]-.24,.13),(fade(boss[i(.4):i(3.08)],.05,.08),C[2],.13),(fade(torn[i(.75):i(4.65)],.05,.3),C[3],.12)):
     e=np.convolve(y**2,np.ones(2205)/2205,'same'); y=y*(lvl/np.sqrt(e[e>e.max()*.05].mean())); j=i(at); y=y[:N-j]; x[j:j+len(y)]+=y
 def add(y,at,g): j=int(at*SR); n=min(len(y),N-j); x[j:j+n]+=y[:n]*g
 hz=lambda m:440*2**((m-69)/12)
@@ -20,9 +20,9 @@ def pluck(f,d,b=.5):
 def buzz(d): q=np.arange(int(d*SR))/SR; w=sum(np.sin(2*np.pi*172*h*q+h)/h**.6 for h in range(1,9)); return w/abs(w).max()*np.minimum(1,np.minimum(q,d-q)/.012)
 def thump(g,at,f=72): q=np.arange(int(.16*SR))/SR; add((np.sin(2*np.pi*f*q)+.5*np.sin(2*np.pi*430*q)*np.exp(-q/.012))*np.exp(-q/.05)*np.minimum(1,q/.004),at,g)
 def paper(d,at,g): n=int(d*SR); q=np.arange(n)/SR; z=sosfilt(butter(2,[1800,7000],'band',fs=SR,output='sos'),rng.normal(0,1,n)); add(z*np.sin(np.pi*q/d)**2*(.5+.5*np.sign(np.sin(2*np.pi*23*q))),at,g)
-for m,at in ((50,.02),(57,.02),(58,1.35)): add(key(m,1.9),at,.055)            # a secret: low, uneasy
+for m,at in ((50,.02),(57,.02),(58,1.25)): add(key(m,1.9),at,.055)            # a secret: low, uneasy
 paper(.3,.12,.03)                                                            # she hugs the envelope
-for at in (1.45,1.66,2.0,2.2): thump(.08,at)                                 # his heartbeat while he waits
+for at in (1.33,1.52): thump(.08,at)                                 # his heartbeat while he waits
 beat=60/108/2; pat=[50,None,57,None,53,None,58,57,50,None,53,None,57,None,61,None]; tune=np.zeros(N); q=C[1]+.05; n=0
 while q<C[2]-.25:                                                            # tiptoe tune while they whisper, trails off as she says "better"
     m=pat[n%16]

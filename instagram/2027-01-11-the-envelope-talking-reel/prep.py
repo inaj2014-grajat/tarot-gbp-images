@@ -24,11 +24,12 @@ up = lambda g: cv2.resize(g, (W, H), interpolation=cv2.INTER_LANCZOS4)
 def seg(fr, a, b, sp=1, last=None):
     n = round((b - a) / sp * F); return [up(fr[min(int(round((a + i * sp / F) * F)), (last if last is not None else len(fr) - 1))]) for i in range(n)]
 sm = lambda z: z * z * (3 - 2 * z)
-S = {'know': seg(know, 0, 3.0),
-     'plan': seg(plan, 1.14, 4.2) + seg(plan, 4.2, 4.84, 1.4) + seg(plan, 4.84, 6.0),
+calm = know[:37] + [know[j] for j in (35, 34, 33, 32, 33, 34, 35, 36) * 3]   # both mouths closed here. After his line she keeps her small smile; the slow blink and head lift that read as a sigh are left out
+S = {'know': [up(g) for g in calm],
+     'plan': [up(plan[j]) for j in range(41, 34, -1)] + seg(plan, 34 / 24, 4.2) + seg(plan, 4.2, 4.84, 1.4) + seg(plan, 4.84, 6.0),
      'boss': seg(boss, .4, 3.5, 1, 73),                                # stops before he repeats his line
      'torn': seg(torn, .75, 1.95) + seg(torn, 1.95, 3.1, 1.4) + seg(torn, 3.1, 5.0)}
-LEN = dict(know=2.25, plan=4.6, boss=2.85, torn=3.6); DIS = dict(plan=6, boss=6, torn=6); prev = None
+LEN = dict(know=1.8, plan=4.6, boss=2.85, torn=3.6); DIS = dict(plan=6, boss=6, torn=6); prev = None
 for k, fr in S.items():
     n = round(LEN[k] * F); m = DIS.get(k, 0); print(k, len(fr), n)
     p = subprocess.Popen(f'ffmpeg -y -v error -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r {F} -i - -c:v libx264 -preset veryfast -crf 14 -pix_fmt yuv420p t-{k}.mp4'.split(), stdin=subprocess.PIPE)
