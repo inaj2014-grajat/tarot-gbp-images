@@ -305,3 +305,11 @@ On the "weekend trip" talking reel he said: "The roommate doesn't sound concerne
 - When a friend finds out something serious, her words, face and voice must all show concern. A joke line cannot be rescued by acting notes.
 - The last spoken exchange should raise the doubt that the end card's question picks up.
 - Example: `instagram/2027-01-15-weekend-trip-talking-reel/`.
+
+## 23. One room, one object, and every face checked (Rajat, 1 Jan 2027)
+He turned down a three-episode story ("None. All seem disconnected"), accepted three standalone scripts ("All 3 are fine") and approved the first, "The message": "This is good. Post it". On the pictures he said: "Make sure that the expressions are right".
+- Tell each reel in one place around one object (a phone, an envelope, a box). Every line answers the line before it. It must make sense to someone who has seen no other reel.
+- Write the expected expression beside every line, for the listener too, and say what it must not look like ("puzzled, not angry"). Put it in the still prompt and again in the clip prompt.
+- Check faces frame by frame in the finished clip, not only in the still. Look for a blink on frame 1, a glare, and tears or sparkles Flow adds by itself.
+- If one moment is wrong, try cutting it before paying for a new take.
+- Example: `instagram/2027-01-08-the-message-talking-reel/`. Approved by Rajat, not yet proven by the account's numbers.

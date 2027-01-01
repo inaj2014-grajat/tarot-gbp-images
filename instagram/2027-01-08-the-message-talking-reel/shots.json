@@ -1,0 +1,247 @@
+{
+ "soft_cuts": true,
+ "hard_cuts": true,
+ "shots": [
+  {
+   "img": "still-ask.jpg",
+   "life": "t-ask.mp4",
+   "dur": 3.2,
+   "say": [
+    {
+     "text": "We need to talk.",
+     "at": 0,
+     "px": 56,
+     "box": [
+      540,
+      385
+     ],
+     "tip": [
+      540,
+      800
+     ],
+     "who": "Tara’s boyfriend",
+     "to": "Tara",
+     "shown_by": "a text on the glowing phone both women are staring at",
+     "feeling": "none, text only",
+     "msg": "Him"
+    },
+    {
+     "text": "Is he breaking\nup with me?",
+     "at": 0,
+     "px": 62,
+     "box": [
+      360,
+      1085
+     ],
+     "tip": [
+      390,
+      905
+     ],
+     "who": "Tara",
+     "to": "the flatmate",
+     "shown_by": "Tara hugs the cushion, eyes on the phone, then turns to the flatmate beside her",
+     "feeling": "anxious: brows pinched, wide eyes"
+    }
+   ]
+  },
+  {
+   "img": "still-nice.jpg",
+   "life": "t-nice.mp4",
+   "dur": 2.8,
+   "say": [
+    {
+     "text": "Did you\ntwo fight?",
+     "at": 0.05,
+     "px": 58,
+     "box": [
+      800,
+      462
+     ],
+     "tip": [
+      860,
+      610
+     ],
+     "who": "Flatmate",
+     "to": "Tara",
+     "shown_by": "she leans towards Tara and looks at her",
+     "feeling": "concerned, curious",
+     "words": [
+      0.09,
+      0.24,
+      0.35,
+      0.48
+     ]
+    },
+    {
+     "text": "He’s been\ntoo nice.",
+     "at": 1.4,
+     "px": 58,
+     "box": [
+      330,
+      462
+     ],
+     "tip": [
+      370,
+      610
+     ],
+     "who": "Tara",
+     "to": "the flatmate",
+     "shown_by": "Tara turns to the flatmate, palm open; the dark phone lies in front of them",
+     "feeling": "puzzled, suspicious: one eyebrow up",
+     "words": [
+      1.5,
+      1.75,
+      1.95,
+      2.12
+     ]
+    }
+   ]
+  },
+  {
+   "img": "still-fear.jpg",
+   "life": "t-fear.mp4",
+   "dur": 3.4,
+   "say": [
+    {
+     "text": "So ask him.",
+     "at": 0.1,
+     "px": 58,
+     "box": [
+      800,
+      490
+     ],
+     "tip": [
+      860,
+      610
+     ],
+     "who": "Flatmate",
+     "to": "Tara",
+     "shown_by": "her hand on Tara’s arm, looking at her",
+     "feeling": "gentle, encouraging",
+     "words": [
+      0.17,
+      0.4,
+      0.76
+     ]
+    },
+    {
+     "text": "What if he\nsays yes?",
+     "at": 1.95,
+     "px": 58,
+     "box": [
+      330,
+      462
+     ],
+     "tip": [
+      370,
+      610
+     ],
+     "who": "Tara",
+     "to": "the flatmate",
+     "shown_by": "Tara holds the phone, thumb frozen over it, eyes on the flatmate",
+     "feeling": "scared of the answer",
+     "words": [
+      2.07,
+      2.31,
+      2.42,
+      2.55,
+      2.82
+     ]
+    }
+   ]
+  },
+  {
+   "img": "still-twist.jpg",
+   "life": "t-twist.mp4",
+   "dur": 4.95,
+   "say": [
+    {
+     "text": "Can I meet\nyour parents?",
+     "at": 0.15,
+     "px": 46,
+     "box": [
+      290,
+      468
+     ],
+     "tip": [
+      540,
+      800
+     ],
+     "who": "Tara’s boyfriend",
+     "to": "Tara",
+     "shown_by": "a text on the phone lit up in Tara’s lap",
+     "feeling": "none, text only",
+     "msg": "Him",
+     "w": 410
+    },
+    {
+     "text": "Isn’t this what\nyou wanted?",
+     "at": 1.5,
+     "px": 50,
+     "box": [
+      790,
+      462
+     ],
+     "tip": [
+      860,
+      610
+     ],
+     "who": "Flatmate",
+     "to": "Tara",
+     "shown_by": "her hand on Tara’s shoulder, looking into her face",
+     "feeling": "worried: brows pulled up",
+     "words": [
+      1.6,
+      1.84,
+      2.03,
+      2.21,
+      2.33
+     ]
+    },
+    {
+     "text": "…I thought so.",
+     "at": 3.75,
+     "px": 58,
+     "box": [
+      330,
+      1085
+     ],
+     "tip": [
+      410,
+      925
+     ],
+     "who": "Tara",
+     "to": "the flatmate",
+     "shown_by": "Tara stares past the phone in her lap",
+     "feeling": "blank, unsure, no smile",
+     "words": [
+      3.84,
+      3.97,
+      4.3
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "dur": 2.9,
+  "lean_at": 0.75,
+  "lean_from": "left",
+  "pop_at": 1.1,
+  "tip": [
+   250,
+   1290
+  ],
+  "question": "Do you really want this?",
+  "share": [
+   "Send this to a friend",
+   "who’s not sure."
+  ],
+  "bubble_top": 1090,
+  "photo": "end-photo.png",
+  "photo_lean": "end-photo-lean.png",
+  "from": "end-from.png"
+ }
+}
