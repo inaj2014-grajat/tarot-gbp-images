@@ -1,4 +1,4 @@
-# Tara: "You got the job. Awaiting confirmation. Please respond asap." (talking reel, final)
+# Tara: "Awaiting confirmation. Please respond asap." (talking reel, final)
 
 **In one sentence:** Tara gets a job offer in Bengaluru, secretly starts packing, and her flatmate finds out from the pressure cooker.
 **Engine:** Flow stills (Nano Banana 2.1), Omni 1.2 Flash clips, `ig-kit/hfreel.py`. **Length:** 16.9 s. **Theme:** Log Kya Kahenge.
@@ -6,7 +6,7 @@
 
 | Shot | Length | Picture | Words |
 |---|---|---|---|
-| 1 | 3.0 s | Night. Close-up of Tara, stunned, phone light on her face | HR, Bengaluru: You got the job. Awaiting confirmation. Please respond asap. |
+| 1 | 3.0 s | Night. Close-up of Tara, stunned, phone light on her face | HR, Bengaluru: Awaiting confirmation. Please respond asap. |
 | 2 | 3.2 s | Day. Tara sits on a stuffed suitcase; flatmate holds the cooker | Flatmate: Why is our cooker in your suitcase? |
 | 3 | 2.4 s | Close-up, the cooker between them | Tara: It's just a weekend trip. |
 | 4 | 5.2 s | Night. Cat asleep in the suitcase; flatmate, worried, holds Tara's phone | Flatmate: You're leaving Delhi? Are you sure about this? / Tara: ...I haven't said yes yet. |

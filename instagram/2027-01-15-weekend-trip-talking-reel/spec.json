@@ -6,7 +6,7 @@
  "slides": [
   {
    "type": "hook",
-   "head": "You got the job. Awaiting confirmation. Please respond asap.",
+   "head": "Awaiting confirmation. Please respond asap.",
    "say": [
     {
      "text": "Why is our cooker in your suitcase?"
@@ -42,5 +42,5 @@
    ]
   }
  ],
- "output": "reel-r3.mp4"
+ "output": "reel-r4.mp4"
 }
