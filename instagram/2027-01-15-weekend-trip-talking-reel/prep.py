@@ -7,9 +7,9 @@ def rd(f):
         k,g=c.read()
         if not k:return o
         o.append(g)
-offer,ask,trip,cat=[rd(f+'.mp4') for f in('clip1-close','clip2-ask','clip3-trip','clip4-sure')]
+offer,ask,trip,cat=[rd(f+'.mp4') for f in('clip1-close','clip2-ask','clip3-trip','clip4-job')]
 up=lambda g:cv2.resize(g,(W,H),interpolation=cv2.INTER_LANCZOS4)
-idx={'offer':[i/F for i in range(200)],'trip':[.7+i/F for i in range(200)],'cat':[.5+i/F for i in range(200)]}
+idx={'offer':[i/F for i in range(200)],'trip':[.7+i/F for i in range(200)],'cat':[.4+i/F for i in range(200)]}
 def askt(t): return .6+t if t<1.65 else (2.25+(t-1.65)*1.35 if t<1.65+.7/1.35 else 2.95+t-1.65-.7/1.35)
 idx['ask']=[askt(i/F) for i in range(200)]
 LEN=[('offer',offer,3.0),('ask',ask,3.2),('trip',trip,2.4),('cat',cat,5.2)]; DIS={'ask':.45,'trip':.25,'cat':.45}

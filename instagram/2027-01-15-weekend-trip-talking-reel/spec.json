@@ -22,7 +22,7 @@
    "head": "",
    "say": [
     {
-     "text": "You’re leaving Delhi? Are you sure about this?"
+     "text": "The Bangalore job… have you decided?"
     },
     {
      "text": "…I haven’t said yes yet."
@@ -42,5 +42,5 @@
    ]
   }
  ],
- "output": "reel-r4.mp4"
+ "output": "reel-r5.mp4"
 }

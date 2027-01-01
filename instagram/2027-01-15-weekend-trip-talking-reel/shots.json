@@ -96,9 +96,9 @@
    "dur": 5.2,
    "say": [
     {
-     "text": "You’re leaving Delhi?\nAre you sure about this?",
-     "at": 0.34,
-     "px": 52,
+     "text": "The Bangalore job…\nhave you decided?",
+     "at": 0.24,
+     "px": 58,
      "box": [
       655,
       600
@@ -107,24 +107,22 @@
       790,
       1090
      ],
-     "who": "Flatmate",
+     "who": "Meera (flatmate)",
      "to": "Tara",
-     "shown_by": "flatmate holds Tara’s phone, so she has read the HR message, and looks straight at Tara",
-     "feeling": "worried: brows drawn together, voice catching",
+     "shown_by": "Meera holds Tara’s phone, so she has read the HR message, and looks straight at Tara",
+     "feeling": "worried: brows drawn together, voice rises on decided",
      "words": [
-      0.39,
-      0.54,
-      0.87,
-      1.73,
-      1.77,
-      1.91,
-      2.24,
-      2.53
+      0.3,
+      0.43,
+      0.94,
+      1.9,
+      2.07,
+      2.17
      ]
     },
     {
      "text": "…I haven’t\nsaid yes yet.",
-     "at": 3.1,
+     "at": 3.78,
      "px": 58,
      "box": [
       330,
@@ -135,15 +133,15 @@
       1110
      ],
      "who": "Tara",
-     "to": "the flatmate",
+     "to": "Meera",
      "shown_by": "Tara looks at the flatmate, one hand on the cat",
      "feeling": "small and unsure; pitch falls on yet",
      "words": [
-      3.17,
-      3.24,
-      3.56,
-      3.75,
-      4.03
+      3.85,
+      3.93,
+      4.28,
+      4.49,
+      4.77
      ]
     }
    ],

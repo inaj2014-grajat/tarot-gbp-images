@@ -2,12 +2,12 @@ import numpy as np,subprocess,sys
 from scipy.io import wavfile
 from scipy.signal import butter,sosfilt
 K=sys.argv[1]; SR=44100; D=[3.0,3.2,2.4,5.2,3.1]; C=np.cumsum([0]+D); N=int(C[-1]*SR); t=np.arange(N)/SR; rng=np.random.default_rng(23); x=np.zeros(N)
-CL=dict(offer='clip1-offer',ask='clip2-ask',trip='clip3-trip',sure='clip4-sure')
+CL=dict(offer='clip1-offer',ask='clip2-ask',trip='clip3-trip',sure='clip4-job')
 def rd(f): subprocess.run(f'ffmpeg -y -v error -i {CL[f]}.mp4 -vn -ac 1 -ar 44100 a-{f}.wav'.split(),check=True); return wavfile.read(f'a-{f}.wav')[1]/32768
 a=rd('ask'); i=lambda s:int(s*SR); room=a[i(2.35):i(2.35)+i(.7/1.35)]; r=i(.02); k=np.linspace(0,1,r); room[:r]*=k; room[-r:]*=k[::-1]
-CAT=rd('sure')
+CAT=wavfile.read('clip4-voice.wav')[1]/32768  # Meera's line lifted by lift.py
 ask=np.concatenate([a[:i(2.25)],room,a[i(2.95):]])
-for y,raw,at,pre,post,end,lvl in ((rd('offer'),.15,0,.01,.5,C[1],.07),(ask,.6,C[1],.2,.08,C[2],.13),(rd('trip'),.7,C[2],.1,.4,C[3],.13),(CAT,.5,C[3],.2,.5,C[4],.13)):
+for y,raw,at,pre,post,end,lvl in ((rd('offer'),.15,0,.01,.5,C[1],.07),(ask,.6,C[1],.2,.08,C[2],.13),(rd('trip'),.7,C[2],.1,.4,C[3],.13),(CAT,.4,C[3],.2,.5,C[4],.13)):
     e=np.convolve(y**2,np.ones(2205)/2205,'same'); y=y*(lvl/np.sqrt(e[e>e.max()*.05].mean())); y=y[i(raw-pre):]; n=min(len(y),i(end-at+pre+post)); y=y[:n]*np.interp(np.arange(n)/SR,[0,pre+.02,n/SR-post,n/SR],[0,1,1,0]); j=i(at-pre); j0=max(j,0); y=y[j0-j:]; y=y[:N-j0]; x[j0:j0+len(y)]+=y
 def add(y,at,g): j=int(at*SR); n=min(len(y),N-j); x[j:j+n]+=y[:n]*g
 hz=lambda m:440*2**((m-69)/12)
