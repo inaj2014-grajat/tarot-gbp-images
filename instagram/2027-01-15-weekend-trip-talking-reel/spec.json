@@ -1,0 +1,46 @@
+{
+ "format": "reel",
+ "series": "tara",
+ "engine": "hyperframes",
+ "ai_generated": true,
+ "slides": [
+  {
+   "type": "hook",
+   "head": "You got the job. Reply by tomorrow?",
+   "say": [
+    {
+     "text": "Why is our cooker in your suitcase?"
+    },
+    {
+     "text": "It’s just a weekend trip."
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "name": "turn",
+   "head": "",
+   "say": [
+    {
+     "text": "You’re leaving Delhi? Are you sure about this?"
+    },
+    {
+     "text": "…I haven’t said yes yet."
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "quote": "Ask Charu.",
+   "label": "Should you leave Delhi?",
+   "line": "So that you know. Just for yourself.",
+   "cta": "Call or WhatsApp 99108 40042",
+   "say": [
+    {
+     "text": "Send this to a friend who’s half packed."
+    }
+   ]
+  }
+ ],
+ "output": "reel.mp4"
+}

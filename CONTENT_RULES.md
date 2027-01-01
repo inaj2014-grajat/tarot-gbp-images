@@ -299,3 +299,9 @@ He said: "There is no anticipation in the reels for users to stick around". The 
 - Keep the end card to about 3 s.
 - Status: a rule Rajat approved, not yet proven by this account's numbers. Compare average watch time after 7 days.
 - Example: `instagram/2027-01-06-plumber-ji-talking-reel/` (54 Flow credits). A phone card in shots.json can take `"w"`, its width, so it does not cover a face.
+
+## 22. Worried lines must sound worried, and lead to Ask Charu (Rajat, 1 Jan 2027)
+On the "weekend trip" talking reel he said: "The roommate doesn't sound concerned". Her line was a tease ("Who gets the cat?"). He chose "You're leaving Delhi? Are you sure about this?" and gave the reason: "b as it then connects with ask charu".
+- When a friend finds out something serious, her words, face and voice must all show concern. A joke line cannot be rescued by acting notes.
+- The last spoken exchange should raise the doubt that the end card's question picks up.
+- Example: `instagram/2027-01-15-weekend-trip-talking-reel/`.

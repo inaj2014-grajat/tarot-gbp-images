@@ -1,0 +1,174 @@
+{
+ "soft_cuts": true,
+ "shots": [
+  {
+   "img": "still-offer.jpg",
+   "dur": 3.0,
+   "say": [
+    {
+     "text": "You got the job.\nReply by tomorrow?",
+     "at": 0,
+     "px": 66,
+     "box": [
+      540,
+      440
+     ],
+     "tip": [
+      540,
+      800
+     ],
+     "who": "HR in Bengaluru",
+     "to": "Tara",
+     "shown_by": "a text on the phone Tara is staring at",
+     "feeling": "stunned: wide eyes, lips parted",
+     "msg": "HR, Bengaluru"
+    }
+   ],
+   "life": "t-offer.mp4"
+  },
+  {
+   "img": "still-ask.jpg",
+   "dur": 3.2,
+   "say": [
+    {
+     "text": "Why is our cooker\nin your suitcase?",
+     "at": 0.3,
+     "px": 60,
+     "box": [
+      600,
+      455
+     ],
+     "tip": [
+      790,
+      720
+     ],
+     "who": "Flatmate",
+     "to": "Tara",
+     "shown_by": "flatmate holds the cooker and looks down at Tara, who sits on the stuffed suitcase",
+     "feeling": "amused, puzzled: one hand out",
+     "words": [
+      0.33,
+      0.62,
+      0.8,
+      0.98,
+      2.27,
+      2.43,
+      2.7
+     ]
+    }
+   ],
+   "life": "t-ask.mp4"
+  },
+  {
+   "img": "still-trip.jpg",
+   "dur": 2.4,
+   "say": [
+    {
+     "text": "It’s just a\nweekend trip.",
+     "at": 0.38,
+     "px": 62,
+     "box": [
+      330,
+      790
+     ],
+     "tip": [
+      320,
+      1000
+     ],
+     "who": "Tara",
+     "to": "the flatmate",
+     "shown_by": "Tara looks up sideways at the flatmate, the cooker between them",
+     "feeling": "caught, bluffing: tight guilty mouth",
+     "words": [
+      0.43,
+      0.7,
+      1.0,
+      1.03,
+      1.5
+     ]
+    }
+   ],
+   "life": "t-trip.mp4"
+  },
+  {
+   "img": "still-cat.jpg",
+   "dur": 5.2,
+   "say": [
+    {
+     "text": "You’re leaving Delhi?\nAre you sure about this?",
+     "at": 0.34,
+     "px": 52,
+     "box": [
+      655,
+      600
+     ],
+     "tip": [
+      790,
+      1090
+     ],
+     "who": "Flatmate",
+     "to": "Tara",
+     "shown_by": "flatmate holds Tara’s phone, so she has read the HR message, and looks straight at Tara",
+     "feeling": "worried: brows drawn together, voice catching",
+     "words": [
+      0.39,
+      0.54,
+      0.87,
+      1.73,
+      1.77,
+      1.91,
+      2.24,
+      2.53
+     ]
+    },
+    {
+     "text": "…I haven’t\nsaid yes yet.",
+     "at": 3.1,
+     "px": 58,
+     "box": [
+      330,
+      825
+     ],
+     "tip": [
+      350,
+      1110
+     ],
+     "who": "Tara",
+     "to": "the flatmate",
+     "shown_by": "Tara looks at the flatmate, one hand on the cat",
+     "feeling": "small and unsure; pitch falls on yet",
+     "words": [
+      3.17,
+      3.24,
+      3.56,
+      3.75,
+      4.03
+     ]
+    }
+   ],
+   "life": "t-cat.mp4"
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "dur": 3.1,
+  "lean_at": 0.8,
+  "lean_from": "left",
+  "pop_at": 1.15,
+  "tip": [
+   250,
+   1290
+  ],
+  "question": "Should you leave Delhi?",
+  "share": [
+   "Send this to a friend",
+   "who’s half packed."
+  ],
+  "bubble_top": 1090,
+  "photo": "end-photo.png",
+  "photo_lean": "end-photo-lean.png",
+  "from": "end-from.png"
+ },
+ "hard_cuts": true
+}
