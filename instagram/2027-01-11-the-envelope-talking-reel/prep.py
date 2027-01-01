@@ -25,10 +25,10 @@ def seg(fr, a, b, sp=1, last=None):
     n = round((b - a) / sp * F); return [up(fr[min(int(round((a + i * sp / F) * F)), (last if last is not None else len(fr) - 1))]) for i in range(n)]
 sm = lambda z: z * z * (3 - 2 * z)
 S = {'know': seg(know, 0, 3.0),
-     'plan': seg(plan, .15, 4.2) + seg(plan, 4.2, 4.84, 1.4) + seg(plan, 4.84, 6.0),
+     'plan': seg(plan, 1.14, 4.2) + seg(plan, 4.2, 4.84, 1.4) + seg(plan, 4.84, 6.0),
      'boss': seg(boss, .4, 3.5, 1, 73),                                # stops before he repeats his line
      'torn': seg(torn, .75, 1.95) + seg(torn, 1.95, 3.1, 1.4) + seg(torn, 3.1, 5.0)}
-LEN = dict(know=2.25, plan=5.6, boss=2.85, torn=3.6); DIS = dict(plan=6, boss=6, torn=6); prev = None
+LEN = dict(know=2.25, plan=4.6, boss=2.85, torn=3.6); DIS = dict(plan=6, boss=6, torn=6); prev = None
 for k, fr in S.items():
     n = round(LEN[k] * F); m = DIS.get(k, 0); print(k, len(fr), n)
     p = subprocess.Popen(f'ffmpeg -y -v error -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r {F} -i - -c:v libx264 -preset veryfast -crf 14 -pix_fmt yuv420p t-{k}.mp4'.split(), stdin=subprocess.PIPE)
