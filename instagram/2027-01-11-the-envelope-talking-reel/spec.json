@@ -1,0 +1,35 @@
+{
+ "format": "reel",
+ "series": "tara",
+ "ai_generated": true,
+ "slides": [
+  {
+   "type": "hook",
+   "head": "Are you resigning today?"
+  },
+  {
+   "type": "card",
+   "head": "",
+   "say": [
+    {
+     "text": "The minute the boss walks in."
+    },
+    {
+     "text": "I’m leaving. They want you in my chair."
+    },
+    {
+     "text": "So… are you still resigning?"
+    },
+    {
+     "text": "…Ask me tomorrow."
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "msg_label": "Should you stay?",
+   "quote": "Ask Charu.",
+   "cta": "Call or WhatsApp 99108 40042"
+  }
+ ]
+}
