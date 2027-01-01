@@ -119,7 +119,7 @@ for i, s in enumerate(spec["shots"]):
     for j, b in enumerate(s.get("say", [])):
         bid = f"{sid}b{j}"
         if b.get("msg"):  # a text message on her phone, not speech: dark card, sender label, no tail
-            bubs += (f'<div class="bw" id="{bid}" data-tx="{b["tip"][0]}" data-ty="{b["tip"][1]}"><div class="msg" style="left:{b["box"][0]}px;top:{b["box"][1]}px">'
+            bubs += (f'<div class="bw" id="{bid}" data-tx="{b["tip"][0]}" data-ty="{b["tip"][1]}"><div class="msg" style="left:{b["box"][0]}px;top:{b["box"][1]}px;width:{b.get("w", 800)}px">'
                      f'<div class="from">{esc(b["msg"])}</div><div class="mt" style="font-size:{b.get("px", 56)}px">{esc(b["text"])}</div></div></div>')
             if b["at"] <= 0:  # message already on screen on frame 1 (question hook, 29 Dec 2026); box y stays its top edge
                 js.append(f"gsap.set('#{bid} .msg',{{xPercent:-50,yPercent:0,x:0,y:0}});"); continue

@@ -266,7 +266,7 @@ On the career reel he asked: "Who is he telling. I don't see any phone etc", the
 ## 18. Every hook is a question (Rajat, 29 Dec 2026)
 Reviewing the six Tara reel scripts he said: "Every hook needs to be a question". This applies to every new Instagram hook from that date.
 - The on-screen line on frame 1 ends in a question mark and can be read on mute. The spoken line plays against it (hook “Is he just a friend?”, Tara says “We're just friends.”).
-- Prefer a question a client could bring to a reading ("Should I leave Delhi?"). A curiosity question is fine when the next shot answers it ("Who is Tara Plumber?").
+- Prefer a question a client could bring to a reading ("Should I leave Delhi?"). A curiosity question is fine when it is answered in the last third of the reel, never in the next shot (changed by Rajat, 1 Jan 2027; see section 21).
 - The end card asks a different question from the hook, and neither is answered with a prediction.
 - Statement hooks in older sections ("I'm not jealous.", "1 AM. Cake number 14.") are no longer the model for new posts.
 
@@ -288,3 +288,14 @@ He proposed the pair for the cream, dark brown and amber gold look, saw it teste
 - **Posts made before this change keep their fonts, also when revised.** Google: add `--fonts garamond`. Reels: `"fonts": "inter"` in shots.json, already set on the existing hfreel reels. Never re-render an approved or scheduled post only to change its font.
 - When starting a new reel from an older shots.json, delete its `"fonts": "inter"` line.
 - Not changed: `render.py` carousels and the preview or backup reel scripts (`directreel.py`, `stillreel.py`, `talkreel.py`, `endcard*.py`) still draw Inter or Cinzel. Deliver new reels through `hfreel.py`.
+
+## 21. Make them wait for the answer (Rajat, 29 Dec 2026; rule approved 1 Jan 2027)
+He said: "There is no anticipation in the reels for users to stick around". The first Tara Plumber reel asked its question and answered it at 2.8 s. He approved "Plumber Ji" in its place, where the answer comes at 11.6 s of 17.
+- One question per reel. Ask it on frame 1, add a wrong answer or a clue in the middle, and answer it in the last third. Do not build a reel from separate small jokes that each finish in their own shot.
+- Test before spending credits: pause at 3 s. If the viewer can already tell how it ends, rewrite.
+- The person who asks must really not know. On an earlier draft he said: "But wouldn't Tara know already she would have made those missed calls." Write down what each character and the viewer knows, and check every line against it.
+- Nothing gives the answer away early: not a name on a phone, the cover or the caption's first line.
+- Give each camera move a job in the story (push in on a clue, whip pan for panic, over the shoulder when someone is caught), one per shot.
+- Keep the end card to about 3 s.
+- Status: a rule Rajat approved, not yet proven by this account's numbers. Compare average watch time after 7 days.
+- Example: `instagram/2027-01-06-plumber-ji-talking-reel/` (54 Flow credits). A phone card in shots.json can take `"w"`, its width, so it does not cover a face.

@@ -1,0 +1,196 @@
+{
+ "fonts": "inter",
+ "hard_cuts": true,
+ "soft_cuts": true,
+ "shots": [
+  {
+   "img": "img-ask.jpg",
+   "dur": 2.5,
+   "say": [
+    {
+     "text": "Plumber Ji",
+     "at": 0,
+     "px": 58,
+     "box": [
+      800,
+      1062
+     ],
+     "tip": [
+      800,
+      1400
+     ],
+     "who": "his phone",
+     "to": "his Mummy, who is reading it",
+     "shown_by": "the phone lies ringing on the table right under her eyes",
+     "feeling": "none, text only",
+     "msg": "Calling…",
+     "w": 400
+    },
+    {
+     "text": "Why does your plumber\ncall every night?",
+     "at": 0,
+     "px": 56,
+     "box": [
+      500,
+      468
+     ],
+     "tip": [
+      440,
+      640
+     ],
+     "who": "his Mummy",
+     "to": "her son",
+     "shown_by": "he is the only other person in the room, frozen behind her with a plate; she turns to him",
+     "feeling": "curious, puzzled: eyebrows up"
+    }
+   ],
+   "life": "t-ask.mp4"
+  },
+  {
+   "img": "img-panic.jpg",
+   "dur": 3.2,
+   "say": [
+    {
+     "text": "The tap, Mummy.\nIt’s still leaking.",
+     "at": 0.72,
+     "px": 60,
+     "box": [
+      540,
+      1075
+     ],
+     "tip": [
+      570,
+      850
+     ],
+     "who": "the son",
+     "to": "his Mummy",
+     "shown_by": "the camera swings from her face to his; he looks at her",
+     "feeling": "panic: wide eyes, then a too-quick smile",
+     "words": [
+      0.8,
+      0.98,
+      1.39,
+      2.07,
+      2.2,
+      2.4
+     ]
+    }
+   ],
+   "life": "t-panic.mp4"
+  },
+  {
+   "img": "img-tap.jpg",
+   "dur": 2.75,
+   "say": [
+    {
+     "text": "This tap?",
+     "at": 1.72,
+     "px": 72,
+     "box": [
+      790,
+      620
+     ],
+     "tip": [
+      790,
+      770
+     ],
+     "who": "his Mummy",
+     "to": "her son",
+     "shown_by": "she looks straight at him, hand on the dry tap",
+     "feeling": "amused, suspicious: caught him out",
+     "words": [
+      1.81,
+      2.13
+     ]
+    }
+   ],
+   "life": "t-tap.mp4"
+  },
+  {
+   "img": "img-balcony.jpg",
+   "dur": 2.4,
+   "say": [
+    {
+     "text": "Hello, Plumber Ji.",
+     "at": 1.12,
+     "px": 62,
+     "box": [
+      390,
+      1172
+     ],
+     "tip": [
+      620,
+      1050
+     ],
+     "who": "the son",
+     "to": "the caller",
+     "shown_by": "phone in his hand at his mouth, other hand hiding it, lit doorway behind him",
+     "feeling": "nervous then tender: whispering",
+     "words": [
+      1.2,
+      1.47,
+      1.81
+     ]
+    }
+   ],
+   "life": "t-balcony.mp4"
+  },
+  {
+   "img": "img-close.jpg",
+   "dur": 0.75,
+   "say": [],
+   "life": "t-close.mp4"
+  },
+  {
+   "img": "img-tara.jpg",
+   "dur": 2.5,
+   "say": [
+    {
+     "text": "Still the plumber?",
+     "at": 0.12,
+     "px": 62,
+     "box": [
+      430,
+      530
+     ],
+     "tip": [
+      420,
+      660
+     ],
+     "who": "Tara",
+     "to": "her boyfriend on the phone",
+     "shown_by": "her own phone is at her ear",
+     "feeling": "wry, a little fed up; the smile fades into a sigh",
+     "words": [
+      0.2,
+      0.46,
+      0.55
+     ]
+    }
+   ],
+   "life": "t-tara.mp4"
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "dur": 2.9,
+  "lean_at": 0.7,
+  "lean_from": "left",
+  "pop_at": 1.1,
+  "tip": [
+   300,
+   1036
+  ],
+  "question": "Is he serious about you?",
+  "share": [
+   "Send this to a friend",
+   "he’s hiding."
+  ],
+  "bubble_top": 826,
+  "photo": "end-photo.png",
+  "photo_lean": "end-photo-lean.png",
+  "who_mask": "who-mask.png",
+  "from": "end-from.png"
+ }
+}
