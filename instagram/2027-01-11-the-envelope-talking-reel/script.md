@@ -1,13 +1,27 @@
-# The envelope (talking reel, DRAFT, no clips made)
+# The envelope (talking reel, rev 1, waiting for Rajat's approval)
 
-**Planned date:** Mon 11 January 2027, 7:30 PM IST. **Theme:** Office Life. **Status:** script approved ("All 3 are fine"); updated pictures waiting for Rajat's yes; no Flow credits spent.
+**Planned date:** Mon 11 January 2027, 7:30 PM IST. **Theme:** Office Life. **Length:** 17.2 s. **Flow credits:** 54 (3 + 6 + 4 + 5 s).
+**In one sentence:** Tara is about to hand in her resignation; her boss resigns first and gives her his job.
 
-| Shot | Line | Faces | Flow picture ("Woman holding envelope in office") |
+| Shot | Length | Line | Faces |
 |---|---|---|---|
-| 1 | Colleague: Are you resigning today? (big card on frame 1) | he is shocked, she is proud | version 9, new close-up |
-| 2 | Tara: The minute the boss walks in. / Colleague: What will you say? / Tara: That I deserve better. | she is brave, he is worried | version 2 |
-| 3 | Boss: I'm leaving. They want you in my chair. | he is warm and tired, she is stunned | version 3 |
-| 4 | Colleague: So... are you still resigning? / Tara: ...Ask me tomorrow. | he is worried, she is torn | version 10, new close-up |
-| 5 | Should you stay? / Ask Charu. / Call or WhatsApp 99108 40042 / Send this to a friend with a letter in her drafts. | colleague leans in | version 8; paint out the white mark on Tara's cheek |
+| 1 | 2.25 s | Colleague, whispering: Does the boss know? (big card, close-up, frame 1) | he is shocked, she is proud |
+| 2 | 5.6 s | Tara: He will, the minute he walks in. / Colleague: What will you say? / Tara: That I quit. I deserve better. | she is brave, he is worried |
+| 3 | 2.85 s | Boss: I've resigned. You're the new boss. | he is warm, she is stunned and hides the envelope |
+| 4 | 3.6 s | Colleague: So... you still quitting? / Tara: ...Ask me tomorrow. | he is worried, she is torn |
+| 5 | 2.9 s | Should you stay? / Ask Charu. / Call or WhatsApp 99108 40042 / Send this to a friend with a letter in her drafts. | colleague leans in |
 
-The boss leaves before shot 4, so he does not hear the question. Estimated length 18 s: trim pauses first. Estimated Flow cost: about 54 credits.
+## Rajat's changes
+- "I want you in my chair needs to change to something else. Are you resigning needs to be something more impactful for attention". He said "Ok" to "Does the boss know?" and "I've resigned. You're the new boss."
+- "Update the pics etc as per latest standards": close-up opening and close-up shot 4.
+
+## Made in the edit
+- The boss said his second sentence twice in the clip; the repeat is cut.
+- Shot 4's first line is spoken very fast. "So... are you still quitting?" was asked for; the recogniser's best match is "you still quitting", so the bubble follows that.
+- Stray sparkles and a tear-like mark painted out; Flow's own mark untouched.
+
+## Checks
+`audit_reel.py` PASS, two warnings (shot 2 is about 0.1 s short on reading time; 17.2 s is over 17 s). `lint_ig.py` pass. -14 LUFS. Claude cannot hear audio.
+
+## Rebuild
+`prep.py`, then `mix.py KIT`, then `ig-kit/hfreel.py`.

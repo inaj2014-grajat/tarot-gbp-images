@@ -5,20 +5,29 @@
  "slides": [
   {
    "type": "hook",
-   "head": "Are you resigning today?"
+   "head": "Does the boss know?",
+   "say": [
+    {
+     "text": "He will, the minute he walks in."
+    },
+    {
+     "text": "What will you say?"
+    },
+    {
+     "text": "That I quit. I deserve better."
+    }
+   ]
   },
   {
-   "type": "card",
+   "type": "hook",
+   "name": "turn",
    "head": "",
    "say": [
     {
-     "text": "The minute the boss walks in."
+     "text": "I’ve resigned. You’re the new boss."
     },
     {
-     "text": "I’m leaving. They want you in my chair."
-    },
-    {
-     "text": "So… are you still resigning?"
+     "text": "So… you still quitting?"
     },
     {
      "text": "…Ask me tomorrow."
@@ -27,9 +36,17 @@
   },
   {
    "type": "message",
-   "msg_label": "Should you stay?",
    "quote": "Ask Charu.",
-   "cta": "Call or WhatsApp 99108 40042"
+   "label": "Should you stay?",
+   "line": "So that you know. Just for yourself.",
+   "cta": "Call or WhatsApp 99108 40042",
+   "say": [
+    {
+     "text": "Send this to a friend with a letter in her drafts."
+    }
+   ]
   }
- ]
+ ],
+ "engine": "hyperframes",
+ "output": "reel.mp4"
 }

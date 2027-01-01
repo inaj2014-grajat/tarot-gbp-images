@@ -1,0 +1,219 @@
+{
+ "soft_cuts": true,
+ "hard_cuts": true,
+ "shots": [
+  {
+   "img": "still-know.jpg",
+   "life": "t-know.mp4",
+   "dur": 2.25,
+   "say": [
+    {
+     "text": "Does the\n**boss know?**",
+     "at": 0,
+     "px": 96,
+     "w": 700,
+     "big": true,
+     "msg": "Colleague, whispering",
+     "box": [
+      445,
+      368
+     ],
+     "tip": [
+      820,
+      1180
+     ],
+     "who": "Colleague",
+     "to": "Tara",
+     "shown_by": "he leans over her shoulder, mouth open, eyes on the envelope she is hugging",
+     "feeling": "shocked, worried; she is proud"
+    }
+   ]
+  },
+  {
+   "img": "still-plan.jpg",
+   "life": "t-plan.mp4",
+   "dur": 5.6,
+   "say": [
+    {
+     "text": "He will, the minute\nhe walks in.",
+     "at": 0.1,
+     "px": 46,
+     "box": [
+      345,
+      470
+     ],
+     "tip": [
+      440,
+      930
+     ],
+     "who": "Tara",
+     "to": "the colleague",
+     "shown_by": "she looks up at him, envelope in both hands",
+     "feeling": "brave, a little nervous",
+     "words": [
+      0.15,
+      0.35,
+      0.79,
+      0.87,
+      1.23,
+      1.33,
+      1.66
+     ]
+    },
+    {
+     "text": "What will\nyou say?",
+     "at": 2.06,
+     "px": 50,
+     "box": [
+      840,
+      470
+     ],
+     "tip": [
+      830,
+      650
+     ],
+     "who": "Colleague",
+     "to": "Tara",
+     "shown_by": "he leans on the partition, looking at her",
+     "feeling": "worried for her",
+     "words": [
+      2.14,
+      2.35,
+      2.47,
+      2.6
+     ]
+    },
+    {
+     "text": "That I quit.\nI deserve better.",
+     "at": 3.16,
+     "px": 50,
+     "box": [
+      330,
+      730
+     ],
+     "tip": [
+      440,
+      930
+     ],
+     "who": "Tara",
+     "to": "the colleague",
+     "shown_by": "chin up, envelope in both hands",
+     "feeling": "proud",
+     "words": [
+      3.25,
+      3.42,
+      3.6,
+      4.55,
+      4.68,
+      5.07
+     ]
+    }
+   ]
+  },
+  {
+   "img": "still-boss.jpg",
+   "life": "t-boss.mp4",
+   "dur": 2.85,
+   "say": [
+    {
+     "text": "I’ve resigned.\nYou’re the new boss.",
+     "at": 0.26,
+     "px": 54,
+     "box": [
+      670,
+      480
+     ],
+     "tip": [
+      830,
+      645
+     ],
+     "who": "Boss",
+     "to": "Tara",
+     "shown_by": "grey hair and blazer, leaning on the partition and looking down at her",
+     "feeling": "warm, tired; she is stunned",
+     "words": [
+      0.33,
+      0.51,
+      1.54,
+      1.72,
+      1.84,
+      2.03
+     ]
+    }
+   ]
+  },
+  {
+   "img": "still-torn.jpg",
+   "life": "t-torn.mp4",
+   "dur": 3.6,
+   "say": [
+    {
+     "text": "So… you\nstill quitting?",
+     "at": 0.28,
+     "px": 52,
+     "box": [
+      770,
+      460
+     ],
+     "tip": [
+      820,
+      620
+     ],
+     "who": "Colleague",
+     "to": "Tara",
+     "shown_by": "close behind her shoulder, looking at her face",
+     "feeling": "worried",
+     "words": [
+      0.36,
+      0.47,
+      0.6,
+      0.75
+     ]
+    },
+    {
+     "text": "…Ask me\ntomorrow.",
+     "at": 2.1,
+     "px": 54,
+     "box": [
+      270,
+      700
+     ],
+     "tip": [
+      420,
+      840
+     ],
+     "who": "Tara",
+     "to": "the colleague",
+     "shown_by": "she looks down at the envelope in her hands",
+     "feeling": "torn, unsure; not crying",
+     "words": [
+      2.18,
+      2.37,
+      2.47
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "dur": 2.9,
+  "lean_at": 0.75,
+  "lean_from": "left",
+  "pop_at": 1.1,
+  "tip": [
+   385,
+   1076
+  ],
+  "question": "Should you stay?",
+  "share": [
+   "Send this to a friend with",
+   "a letter in her drafts."
+  ],
+  "bubble_top": 872,
+  "photo": "end-photo.png",
+  "photo_lean": "end-photo-lean.png",
+  "from": "end-from.png",
+  "base": "end-base.png",
+  "lean": "end-lean.png"
+ }
+}
