@@ -12,11 +12,11 @@ s=json.load(open(sys.argv[1])); F=[]; W=[]; T=0; rows=[]
 for i,h in enumerate(s["shots"],1):
     words=0; boxes=[]
     for b in h.get("say",[]):
-        t=b["text"].replace("\n"," "); words+=len(re.findall(r"\w[\w’':]*",t+" "+b.get("msg","")))
+        t=b["text"].replace("\n"," ").replace("**",""); words+=len(re.findall(r"\w[\w’':]*",t+" "+b.get("msg","")))
         for k in ("who","to","shown_by","feeling"):
             if not str(b.get(k,"")).strip(): F.append(f'shot {i} “{t}”: "{k}" not answered')
         lines=b["text"].count("\n")+1; px=b.get("px",50); w=b.get("w",800) if b.get("msg") else max(ImageFont.truetype(FONT,px).getlength(l) for l in b["text"].split("\n"))+78
-        hh=lines*px*1.22+(110 if b.get("msg") else 50); x,y=b["box"]; top=y if b.get("msg") else y-hh/2
+        hh=(lines*px*.98+96) if b.get("big") else lines*px*1.22+(110 if b.get("msg") else 50); x,y=b["box"]; top=y if b.get("msg") else y-hh/2
         r=(x-w/2,top,x+w/2,top+hh); 
         if r[1]<270 or r[3]>1250 or r[0]<65 or r[2]>1015: F.append(f"shot {i} “{t}”: outside the safe area")
         for q,u in boxes:

@@ -313,3 +313,10 @@ He turned down a three-episode story ("None. All seem disconnected"), accepted t
 - Check faces frame by frame in the finished clip, not only in the still. Look for a blink on frame 1, a glare, and tears or sparkles Flow adds by itself.
 - If one moment is wrong, try cutting it before paying for a new take.
 - Example: `instagram/2027-01-08-the-message-talking-reel/`. Approved by Rajat, not yet proven by the account's numbers.
+
+## 24. The opening: big words and a close-up, together on frame 1 (Rajat, 1 Jan 2027)
+On the 4 Jan reel he said "Change it to Is She still there?" and "Bold and impactful". On the 15 Jan reel: "find a way to close up and show message at the same time".
+- The first line sits on a large card, readable at once. For a headline card use `"big": true` in `shots.json`. It must not cover the logo or a face.
+- Open on a close-up of the face reacting, with the message above it, both on frame 1.
+- A close-up of a silent moment needs no credits: one Flow still with empty wall above the head, plus an edited copy with the eyes closed for blinks. Example: `instagram/2027-01-15-weekend-trip-talking-reel/closeup.py`. Never zoom into an old clip; that crops out the Flow mark.
+- Not yet proven by the account's numbers.

@@ -6,12 +6,12 @@
    "dur": 3.0,
    "say": [
     {
-     "text": "You got the job.\nReply by tomorrow?",
+     "text": "You got the job.\nAwaiting confirmation.\nPlease respond asap.",
      "at": 0,
-     "px": 66,
+     "px": 78,
      "box": [
       540,
-      440
+      410
      ],
      "tip": [
       540,
@@ -21,7 +21,8 @@
      "to": "Tara",
      "shown_by": "a text on the phone Tara is staring at",
      "feeling": "stunned: wide eyes, lips parted",
-     "msg": "HR, Bengaluru"
+     "msg": "HR, Bengaluru",
+     "w": 910
     }
    ],
    "life": "t-offer.mp4"
