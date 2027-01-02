@@ -53,6 +53,8 @@ for k in LEN:
 cv2.imwrite('end-from.png',prev[2])
 for a,b in(('base','end-photo'),('lean','end-photo-lean')):
     im=cv2.imread(a+'.png'); cv2.imwrite(b+'.png',np.pad(im,((0,0),(4,4),(0,0)),'edge'))
+for a,b in(('end-photo','end-base'),('end-photo-lean','end-lean')):  # full-size end card pictures, placed like the ".ph" rule in shots.json (top 96, height 1936)
+    im=cv2.imread(a+'.png'); im=cv2.resize(im,(round(im.shape[1]*1936/im.shape[0]),1936),interpolation=cv2.INTER_LANCZOS4); x=(im.shape[1]-1080)//2; c=np.zeros((1920,1080,3),'uint8'); c[96:]=im[:1824,x:x+1080]; cv2.imwrite(b+'.png',c)
 # Meera's cutout for the end card: a low threshold, because her rust kurta is close to the wood behind it
 e,l=[cv2.imread(f).astype(int) for f in('end-base.png','end-lean.png')]; d=cv2.GaussianBlur(np.abs(l-e).max(2).astype('uint8'),(5,5),0); m=(d>11).astype('uint8'); m[:,760:]=0
 m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,cv2.getStructuringElement(2,(25,25))); m=cv2.morphologyEx(m,cv2.MORPH_OPEN,np.ones((9,9),'uint8')); n,L,st,_=cv2.connectedComponentsWithStats(m); m=(L==1+int(np.argmax(st[1:,4]))).astype('uint8')
