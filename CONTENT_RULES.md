@@ -351,21 +351,20 @@ Keep everything in this picture exactly the same: both women, their faces, expre
 
 ## 27. One voice per character (Rajat, 2 Jan 2027)
 On the "1 AM cake" cut he said: "The accents and voices changed", then "I think we already had voices finalized in ElevenLabs" and "Check the skills and memory. This should not be happening". Cause: every clip used the voice Flow invented for it. The saved ElevenLabs voices were written down only in the ApartmentIQ rules, so Tarot reels never used them.
-- Flow's own voice is never the final voice. Flow gives the acting and the lip timing. Each spoken line then goes through ElevenLabs Voice Changer into that character's saved voice ("My voices"), before mixing.
+- Flow's own voice is never the final voice, and is never run through Voice Changer either: the accent carries over. Flow gives only the lip timing.
 - **Cast voices (My voices read 2 Jan 2027, 31 voices):**
 
 | Character | Saved voice | Status |
 |---|---|---|
-| Meera, the flatmate | not chosen | Rajat is comparing the saved "Meera" and "Riya Rao" on the 20 Jan reel |
-| Tara | not chosen | Rajat is comparing "Kanika" and "Riya Rao" on the 20 Jan reel |
+| Meera, the flatmate | "Meera" (the designed Delhi voice, also used on ApartmentIQ) | Approved: Rajat chose V1, 2 Jan 2027 |
+| Tara | "Kanika – Most Popular Social Media Voice" | Approved: Rajat chose V1, 2 Jan 2027 |
 | Anyone else who speaks | none for Tarot | Rajat must hear and pick one |
 
 - **Do not use the clones "Tarot Tara" and "Tarot Meera" (Rajat, 2 Jan 2027: "Still not right. Even meeras accent is going to us timerimes").** They were cloned from Flow speech that itself drifts American, and Voice Changer keeps the source's delivery. Changing the accent settings did not fix it. This replaces his earlier choice of "B".
-- **Being tested:** speak every line fresh with Eleven v4 text to speech in an Indian voice, with "[Indian accent, Delhi]" and an acting tag per line, then fit it to the lips with `ig-kit/voice/tts/fit.py` and `build.py`. No Flow speech stays in the mix.
+- **The approved method (V1, 2 Jan 2027):** speak every line fresh with Eleven v4 text to speech in an Indian voice, with "[Indian accent, Delhi]" and an acting tag per line, then fit it to the lips with `ig-kit/voice/tts/fit.py` and `build.py`. No Flow speech stays in the mix.
 - Use a voice only after Rajat has heard and approved it for that character. No approved voice: stop and ask. Never substitute one.
-- Before any Voice Changer run, check that the ElevenLabs plan is paid and active (Starter on 2 Jan 2027, renews 9 January). Never pay or subscribe. Audio made on the Free plan has no commercial licence.
-- Settings used on the 18 Jan test: Voice Changer v2, Cadence 0 and Melody 0 (keeps lip timing; lines came back 20 to 30 ms late, so shift them 25 ms earlier), accent strength 100: "Voice's own" for Tara, "Indian" for Meera. ElevenLabs labelled the cloned Meera's own accent American, so never leave her on "Voice's own".
-- Put one character's lines in one file, with silence between them, and convert that. Never convert two people in one pass. Then check the words by speech-to-text in each clip and again in the final mix, and check that the timing still fits the lips.
+- Before any ElevenLabs run, check that the ElevenLabs plan is paid and active (Starter on 2 Jan 2027, renews 9 January). Never pay or subscribe. Audio made on the Free plan has no commercial licence.
+- One run per character, all lines together, "[long pause]" between them. Each run gives two takes: keep both, and pick the clearer take for each line. Check "can't" especially, because "can" flips the meaning. Then check the words by speech-to-text in each clip and again in the final mix, and check that the timing still fits the lips.
 - Before showing a reel, compare each character's voice across its clips and with the last reel. Measured likeness on short lines is a rough guide; his ear decides.
 - Applies to the 18 and 20 Jan reels and every new one. Of the other January reels (4, 6, 8, 11, 13, 15) he said "Others were fine": leave their voices alone.
-- Worked example: `instagram/2027-01-20-1am-cake-talking-reel` (`mix-r2.py`, `voiced-*.flac`); scripts in `ig-kit/voice/`.
+- Worked example: `instagram/2027-01-20-1am-cake-talking-reel` (`mix-r3.py`, `voiced-*.flac`); scripts in `ig-kit/voice/tts/`.
