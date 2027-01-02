@@ -12,6 +12,6 @@
 | End base.png, lean.png | What do you really want? / Ask Charu. / Send this to the friend who keeps saying "next year". | Tara thoughtful, hopeful; Mummy warm | 0.4 s dissolve |
 
 Light: golden late afternoon from the window on the left, in every shot.
-Pictures: Flow project "Tarot cast - style stills", 0 credits. lean.png is lean0.png's Mummy set lower by end.py; the Flow mark is unchanged.
-Voices: Tara = Kanika (approved). Mummy = waiting for Rajat's pick.
+Pictures: Flow project "Tarot cast - style stills", 0 credits. lean.png is mum.png's Mummy (made from shot 4) cut out by end.py; the Flow mark is unchanged.
+Voices: Tara = Kanika (approved). Mummy = waiting for Rajat's pick, B Devika or C Saanu (A dropped: never says beta clearly).
 Clips planned: 4, 5, 5 and 6 s = 20 s = 60 credits at 3 a second. Needs Rajat's yes.

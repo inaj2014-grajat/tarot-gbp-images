@@ -19,7 +19,7 @@ chip=f'<div class=chip><img src="file://{K}assets/logo.png">TAROT BY CHARU</div>
 pic=lambda k:f'<img class=pic src="file:///home/claude/p22/f-{k}.jpg">'+chip
 fr={
 '1':pic('s1')+msg('Tara','Mummy, what\nare you **hiding?**',(540,362),136,860,'big corm'),
-'2':pic('s2')+say('Nothing, beta.',(330,720),(380,980))+say('Another engineer\nfor me?',(740,500),(830,800)),
+'2':pic('s2')+say('Nothing, beta.',(300,690),(345,850))+say('Another engineer\nfor me?',(740,500),(830,800)),
 '3':pic('s3')+say('It’s not for you.',(310,500),(345,770))+say('Then who\nis it for?',(770,452),(790,740)),
 '4':pic('s4')+say('Me. Goa.\nI waited thirty years.',(405,455),(350,640))+say('What are you\nwaiting for?',(300,655),(335,850)),
 '5':f'''<img class=ph src="file:///home/claude/p22/lean.png"><div class=eg></div><div class=brand><img src="file://{K}assets/logo.png">TAROT BY CHARU</div><div class=q>What do you really want?</div><div class=h>Ask Charu.</div><div class=s>So that you know. Just for yourself.</div><div class=cta style="transform:translateX(-50%)">Call or WhatsApp 99108 40042</div><div class=esay style="top:838px;left:66px;font-size:42px">Send this to the friend<br>who keeps saying “next year”.</div>'''}

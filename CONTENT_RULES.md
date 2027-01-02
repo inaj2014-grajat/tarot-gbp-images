@@ -368,3 +368,13 @@ On the "1 AM cake" cut he said: "The accents and voices changed", then "I think 
 - Before showing a reel, compare each character's voice across its clips and with the last reel. Measured likeness on short lines is a rough guide; his ear decides.
 - Applies to the 18 and 20 Jan reels and every new one. Of the other January reels (4, 6, 8, 11, 13, 15) he said "Others were fine": leave their voices alone.
 - Worked example: `instagram/2027-01-20-1am-cake-talking-reel` (`mix-r3.py`, `voiced-*.flac`); scripts in `ig-kit/voice/tts/`.
+
+## 28. Mummy must look like a mother, and like the same woman in every frame (Rajat, 2 Jan 2027)
+On the "Mummy's laptop" storyboard he said: "Dadi image is different in last frame. And make sure that the audio is correct". Two faults: the lean-in Mummy was drawn separately and came out as another woman, and the grey-haired Mummy read as Dadi, which section 10 (7 Dec 2026) already warned about.
+- **Mummy's look (waiting for his yes on the new storyboard):** early fifties; mostly black hair in a low bun with a silver streak on each side of the parting; smooth forehead; small maroon bindi; pearl earrings; mustard kurta and dupatta. Reference: `ig-kit/photos/mummy-reference.jpg`. The older core-four sheet makes her look like Dadi: don't use it for Mummy.
+- Make one picture with the right face first, then edit every other picture from that one. Never ask for the end-card person in a picture that doesn't already contain her.
+- For the lean-in, ask Flow for her alone on a flat teal background, starting from a story picture, and cut her out with `end.py` in `instagram/2027-01-22-mummys-laptop-talking-reel/`. Match the skin tone to the last story shot.
+- Before showing a storyboard, crop each character's face from every frame, put the crops side by side and look.
+- Props stay on the same side of the table from shot to shot.
+- **Hear every take with Whisper** (`ig-kit/voice/hear.py`, large-v3-turbo) line by line and again as a whole. It caught what the old checker missed: an added "Nahin", "Delhi" read aloud from the accent tag, a stutter, and "Mommy" for "Mummy". Any added, missing or changed word rejects the take. It cannot judge the accent; his ear does.
+- In the text given to ElevenLabs, write Hindi words in Devanagari (मम्मी) when the Roman spelling comes out wrong, and compare both.
