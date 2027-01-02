@@ -1,0 +1,214 @@
+{
+ "soft_cuts": true,
+ "hard_cuts": true,
+ "css": ".ph{top:96px;height:1936px}.eg{background:linear-gradient(to bottom,#0d0a08 0%,#0d0a08 30%,rgba(13,10,8,.9) 40%,rgba(13,10,8,.35) 46%,rgba(13,10,8,0) 51%)}.esay{font-size:42px;left:66px}",
+ "shots": [
+  {
+   "img": "still-smell.jpg",
+   "life": "t-smell.mp4",
+   "dur": 2.35,
+   "say": [
+    {
+     "text": "Why do I\nsmell **cake?**",
+     "at": 0,
+     "px": 150,
+     "w": 800,
+     "big": true,
+     "serif": true,
+     "msg": "Meera",
+     "box": [
+      540,
+      362
+     ],
+     "tip": [
+      700,
+      1260
+     ],
+     "who": "Meera",
+     "to": "herself",
+     "shown_by": "her lips move, nose lifted towards the light from the kitchen door",
+     "feeling": "sleepy, puzzled"
+    }
+   ]
+  },
+  {
+   "img": "still-candle.jpg",
+   "life": "t-candle.mp4",
+   "dur": 3.6,
+   "say": [
+    {
+     "text": "It’s a candle.",
+     "at": 0.11,
+     "px": 54,
+     "box": [
+      330,
+      418
+     ],
+     "tip": [
+      330,
+      660
+     ],
+     "words": [
+      0.15,
+      0.31,
+      0.4
+     ],
+     "who": "Tara",
+     "to": "Meera",
+     "shown_by": "lips moving, eyes on Meera, arms across the door",
+     "feeling": "bright, nervous lie"
+    },
+    {
+     "text": "With flour\non your nose?",
+     "at": 1.86,
+     "px": 54,
+     "box": [
+      745,
+      572
+     ],
+     "tip": [
+      760,
+      900
+     ],
+     "words": [
+      1.9,
+      2.14,
+      2.66,
+      2.8,
+      2.95
+     ],
+     "who": "Meera",
+     "to": "Tara",
+     "shown_by": "she points at Tara’s nose, lips moving",
+     "feeling": "sleepy, teasing"
+    }
+   ]
+  },
+  {
+   "img": "still-boxes.jpg",
+   "life": "t-boxes.mp4",
+   "dur": 3.15,
+   "say": [
+    {
+     "text": "40 boxes by Friday?",
+     "at": 0.12,
+     "px": 56,
+     "msg": "Customer",
+     "box": [
+      340,
+      494
+     ],
+     "tip": [
+      540,
+      900
+     ],
+     "who": "Customer",
+     "to": "Tara",
+     "shown_by": "the lit phone in Tara’s hand, both looking at it",
+     "feeling": "text only; Tara winces",
+     "w": 540
+    },
+    {
+     "text": "Forty boxes\nof what?",
+     "at": 1.07,
+     "px": 54,
+     "box": [
+      810,
+      572
+     ],
+     "tip": [
+      760,
+      900
+     ],
+     "words": [
+      1.11,
+      1.66,
+      2.15,
+      2.23
+     ],
+     "who": "Meera",
+     "to": "Tara",
+     "shown_by": "eyes go from the phone to Tara, lips moving",
+     "feeling": "astonished"
+    }
+   ]
+  },
+  {
+   "img": "still-job.jpg",
+   "life": "t-job.mp4",
+   "dur": 3.95,
+   "say": [
+    {
+     "text": "But you have\na job.",
+     "at": 0.14,
+     "px": 54,
+     "box": [
+      740,
+      468
+     ],
+     "tip": [
+      770,
+      900
+     ],
+     "words": [
+      0.18,
+      0.29,
+      0.41,
+      0.61,
+      0.67
+     ],
+     "who": "Meera",
+     "to": "Tara",
+     "shown_by": "looking at Tara, lips moving, cakes behind them",
+     "feeling": "caring, worried"
+    },
+    {
+     "text": "…I think I\nhave two.",
+     "at": 2.22,
+     "px": 54,
+     "box": [
+      300,
+      610
+     ],
+     "tip": [
+      340,
+      900
+     ],
+     "words": [
+      2.26,
+      2.32,
+      2.55,
+      2.61,
+      2.83
+     ],
+     "who": "Tara",
+     "to": "Meera",
+     "shown_by": "hugging a cake box, looking up at Meera, lips moving",
+     "feeling": "scared and proud"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "photo": "end-photo.png",
+  "photo_lean": "end-photo-lean.png",
+  "dur": 2.9,
+  "lean_at": 0.75,
+  "lean_from": "left",
+  "pop_at": 1.1,
+  "tip": [
+   300,
+   1030
+  ],
+  "question": "Should you start your own thing?",
+  "share": [
+   "Send this to the friend",
+   "who bakes at 1 AM."
+  ],
+  "bubble_top": 838,
+  "from": "end-from.png",
+  "who_mask": "who-mask.png"
+ }
+}

@@ -1,6 +1,6 @@
-# 1 AM cake (talking reel, pictures ready, waiting for Rajat's yes to paid clips)
+# 1 AM cake (talking reel, built, waiting for Rajat's approval)
 
-**Planned date:** Wed 20 January 2027, 7:30 PM IST. **Theme:** Office Life. **Target length:** 17 s. Not scheduled.
+**Planned date:** Wed 20 January 2027, 7:30 PM IST. **Theme:** Office Life. **Length:** 16 s. Not scheduled.
 **In one sentence:** Tara hides a growing cake business behind the kitchen door, until an order gives her away.
 
 | Shot | Lines | Faces | Cut and sound |
@@ -13,4 +13,6 @@
 
 Night look (CONTENT_RULES.md section 25), no rain: night-blue corridor, one warm light from the kitchen.
 Pictures: Flow project "Tarot cast - style stills", 0 credits. lean.png is lean0.png's Meera set lower by end.py; the Flow mark is unchanged. Shot 1's top edge is extended along the door frame's own slant (preview_text.py), not mirrored.
-Clips to buy (Omni 1.2 Flash 720p, 3 credits a second): shots 1 and 3 (4 s), 2 and 4 (5 s), about 54 credits. Limit 60.
+Clips: shots 1 and 3 (4 s), 2 and 4 (5 s), Omni 1.2 Flash 720p, 54 credits, no retries.
+Cleaned in prep.py: Flow's stray sparkles over the door in shot 1 (only those pixels are repainted; the step takes about 9 minutes). Flow's own mark is untouched.
+Build: end.py, prep.py, mix.py ../../ig-kit, then hfreel.py shots.json sound.wav PROJECTDIR reel.mp4.
