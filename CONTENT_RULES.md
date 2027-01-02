@@ -322,3 +322,14 @@ On the 4 Jan reel he said "Change it to Is She still there?" and "Bold and impac
 - Open on a close-up of the face reacting, with the message above it, both on frame 1.
 - A close-up of a silent moment needs no credits: one Flow still with empty wall above the head, plus an edited copy with the eyes closed for blinks. Example: `instagram/2027-01-15-weekend-trip-talking-reel/closeup.py`. Never zoom into an old clip; that crops out the Flow mark.
 - Not yet proven by the account's numbers.
+
+## 25. Rainy night look for night scenes (Rajat, 2 Jan 2027)
+Shown a before and after of the 2 AM window still, with the recommendation to make it the standard look for night scenes in new Tara reels, he said "Yes". Worked example and script: `instagram/2027-01-02-rainy-night-look-test/`.
+- Night scenes in new Tara reels only. Day scenes, and reels already approved or scheduled, stay as they are. Rain only when it suits the story and a window is in the picture.
+- Light first: night-blue room, one warm lamp, its light on Tara's face. It changes the picture the most. Keep skin natural, not orange.
+- Then weather: thin rain streaks behind the glass and, at most once a shot, a faint car headlight passing over the wall. No dots or beads on the glass: they read as sparkle (section 5). No hard beam of light.
+- Then finish: light grain and slightly darker edges. No glow.
+- Everything you see is heard: rain, the car passing, a few soft notes (section 16).
+- Never touch the Flow mark; the script stops if its pixels change.
+- It works on a still. On a talking clip, mask anyone who crosses the window frame by frame, or use the look only on shots where nobody does.
+- Approved by Rajat, not yet proven by the account's numbers.
