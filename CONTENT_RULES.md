@@ -356,8 +356,8 @@ On the "1 AM cake" cut he said: "The accents and voices changed", then "I think 
 
 | Character | Saved voice | Status |
 |---|---|---|
-| Meera, the flatmate | "Meera" (the ApartmentIQ voice) or "Tarot Meera" (cloned from the 18 Jan reel, 2 Jan 2027) | Waiting: Rajat is comparing both on the 18 Jan reel |
-| Tara | "Tarot Tara" (cloned from the 18 Jan reel at his request, 2 Jan 2027) | Saved. Waiting for him to hear it on the 18 Jan reel |
+| Meera, the flatmate | "Tarot Meera" (cloned from the 18 Jan reel), accent set to Indian, strength 100 | Approved: Rajat chose "B" over the ApartmentIQ "Meera", 2 Jan 2027 |
+| Tara | "Tarot Tara" (cloned from the 18 Jan reel), accent "Voice's own", strength 100 | Heard in the same version B he chose, 2 Jan 2027 |
 | Anyone else who speaks | none for Tarot | Rajat must hear and pick one |
 
 - Use a voice only after Rajat has heard and approved it for that character. No approved voice: stop and ask. Never substitute one.
@@ -365,4 +365,5 @@ On the "1 AM cake" cut he said: "The accents and voices changed", then "I think 
 - Settings used on the 18 Jan test: Voice Changer v2, Cadence 0 and Melody 0 (keeps lip timing; lines came back 20 to 30 ms late, so shift them 25 ms earlier), accent strength 100: "Voice's own" for Tara, "Indian" for Meera. ElevenLabs labelled the cloned Meera's own accent American, so never leave her on "Voice's own".
 - Put one character's lines in one file, with silence between them, and convert that. Never convert two people in one pass. Then check the words by speech-to-text in each clip and again in the final mix, and check that the timing still fits the lips.
 - Before showing a reel, compare each character's voice across its clips and with the last reel. Measured likeness on short lines is a rough guide; his ear decides.
-- Until Tara and Meera both have a confirmed voice, do not present a talking reel as finished.
+- Applies to the 18 and 20 Jan reels and every new one. Of the other January reels (4, 6, 8, 11, 13, 15) he said "Others were fine": leave their voices alone.
+- Worked example: `instagram/2027-01-20-1am-cake-talking-reel` (`mix-r2.py`, `voiced-*.flac`); scripts in `ig-kit/voice/`.
