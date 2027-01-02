@@ -1,0 +1,222 @@
+{
+ "soft_cuts": true,
+ "hard_cuts": true,
+ "css": ".ph{top:96px;height:1936px}.eg{background:linear-gradient(to bottom,#0d0a08 0%,#0d0a08 30%,rgba(13,10,8,.9) 40%,rgba(13,10,8,.35) 46%,rgba(13,10,8,0) 51%)}.esay{font-size:42px;left:66px}",
+ "shots": [
+  {
+   "img": "still-who.jpg",
+   "life": "t-who.mp4",
+   "dur": 2.4,
+   "say": [
+    {
+     "text": "Who invited\nmy **ex?**",
+     "at": 0,
+     "px": 146,
+     "w": 800,
+     "big": true,
+     "serif": true,
+     "msg": "Tara",
+     "box": [
+      540,
+      362
+     ],
+     "tip": [
+      540,
+      1070
+     ],
+     "who": "Tara",
+     "to": "herself",
+     "shown_by": "her lips move, she hides behind the flowers, eyes on someone to the right",
+     "feeling": "scandalised"
+    }
+   ]
+  },
+  {
+   "img": "still-eat.jpg",
+   "life": "t-eat.mp4",
+   "dur": 4.0,
+   "say": [
+    {
+     "text": "Maybe he\ncame for you.",
+     "at": 0.18,
+     "px": 54,
+     "box": [
+      700,
+      468
+     ],
+     "tip": [
+      611,
+      1000
+     ],
+     "words": [
+      0.22,
+      0.56,
+      0.71,
+      0.97,
+      1.11
+     ],
+     "who": "Meera",
+     "to": "Tara",
+     "shown_by": "she leans to Tara’s ear, lips moving",
+     "feeling": "teasing"
+    },
+    {
+     "text": "Then why is\nhe eating?",
+     "at": 2.05,
+     "px": 54,
+     "box": [
+      325,
+      664
+     ],
+     "tip": [
+      330,
+      1020
+     ],
+     "words": [
+      2.09,
+      2.34,
+      2.55,
+      2.68,
+      2.84
+     ],
+     "who": "Tara",
+     "to": "Meera",
+     "shown_by": "lips moving, eyes on the man eating behind them",
+     "feeling": "offended"
+    }
+   ]
+  },
+  {
+   "img": "still-bride.jpg",
+   "life": "t-bride.mp4",
+   "dur": 4.3,
+   "say": [
+    {
+     "text": "Did the bride\ncall him?",
+     "at": 0.1,
+     "px": 54,
+     "box": [
+      745,
+      468
+     ],
+     "tip": [
+      707,
+      1040
+     ],
+     "words": [
+      0.13,
+      0.28,
+      0.36,
+      0.73,
+      0.97
+     ],
+     "who": "Meera",
+     "to": "Tara",
+     "shown_by": "lips moving as she scrolls Tara’s phone",
+     "feeling": "puzzled"
+    },
+    {
+     "text": "She can’t\nstand him.",
+     "at": 2.22,
+     "px": 54,
+     "box": [
+      300,
+      640
+     ],
+     "tip": [
+      339,
+      980
+     ],
+     "words": [
+      2.26,
+      2.5,
+      2.8,
+      3.24
+     ],
+     "who": "Tara",
+     "to": "Meera",
+     "shown_by": "she looks at Meera, lips moving",
+     "feeling": "smug"
+    }
+   ]
+  },
+  {
+   "img": "still-phone.jpg",
+   "life": "t-phone.mp4",
+   "dur": 4.3,
+   "say": [
+    {
+     "text": "You did. You invited\nyour whole phone.",
+     "at": 0.1,
+     "px": 54,
+     "box": [
+      715,
+      458
+     ],
+     "tip": [
+      793,
+      1300
+     ],
+     "words": [
+      0.14,
+      0.26,
+      1.08,
+      1.18,
+      1.6,
+      1.72,
+      1.98
+     ],
+     "who": "Meera",
+     "to": "Tara",
+     "shown_by": "she holds the phone up to Tara, looking at her",
+     "feeling": "kind, worried"
+    },
+    {
+     "text": "…I never\ndeleted him.",
+     "at": 2.9,
+     "px": 54,
+     "box": [
+      290,
+      650
+     ],
+     "tip": [
+      279,
+      1330
+     ],
+     "words": [
+      2.95,
+      3.01,
+      3.34,
+      3.77
+     ],
+     "who": "Tara",
+     "to": "Meera",
+     "shown_by": "lips moving, eyes sliding past Meera towards him",
+     "feeling": "caught out"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "photo": "end-photo.png",
+  "photo_lean": "end-photo-lean.png",
+  "dur": 2.9,
+  "lean_at": 0.75,
+  "lean_from": "left",
+  "pop_at": 1.1,
+  "tip": [
+   335,
+   1030
+  ],
+  "question": "Is it really over?",
+  "share": [
+   "Send this to the friend who’d",
+   "hide in the flowers with you."
+  ],
+  "bubble_top": 838,
+  "from": "end-from.png",
+  "who_mask": "who-mask.png"
+ }
+}
