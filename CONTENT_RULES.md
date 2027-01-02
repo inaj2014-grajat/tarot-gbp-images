@@ -356,10 +356,12 @@ On the "1 AM cake" cut he said: "The accents and voices changed", then "I think 
 
 | Character | Saved voice | Status |
 |---|---|---|
-| Meera, the flatmate | "Tarot Meera" (cloned from the 18 Jan reel), accent set to Indian, strength 100 | Approved: Rajat chose "B" over the ApartmentIQ "Meera", 2 Jan 2027 |
-| Tara | "Tarot Tara" (cloned from the 18 Jan reel), accent "Voice's own", strength 100 | Heard in the same version B he chose, 2 Jan 2027 |
+| Meera, the flatmate | not chosen | Rajat is comparing the saved "Meera" and "Riya Rao" on the 20 Jan reel |
+| Tara | not chosen | Rajat is comparing "Kanika" and "Riya Rao" on the 20 Jan reel |
 | Anyone else who speaks | none for Tarot | Rajat must hear and pick one |
 
+- **Do not use the clones "Tarot Tara" and "Tarot Meera" (Rajat, 2 Jan 2027: "Still not right. Even meeras accent is going to us timerimes").** They were cloned from Flow speech that itself drifts American, and Voice Changer keeps the source's delivery. Changing the accent settings did not fix it. This replaces his earlier choice of "B".
+- **Being tested:** speak every line fresh with Eleven v4 text to speech in an Indian voice, with "[Indian accent, Delhi]" and an acting tag per line, then fit it to the lips with `ig-kit/voice/tts/fit.py` and `build.py`. No Flow speech stays in the mix.
 - Use a voice only after Rajat has heard and approved it for that character. No approved voice: stop and ask. Never substitute one.
 - Before any Voice Changer run, check that the ElevenLabs plan is paid and active (Starter on 2 Jan 2027, renews 9 January). Never pay or subscribe. Audio made on the Free plan has no commercial licence.
 - Settings used on the 18 Jan test: Voice Changer v2, Cadence 0 and Melody 0 (keeps lip timing; lines came back 20 to 30 ms late, so shift them 25 ms earlier), accent strength 100: "Voice's own" for Tara, "Indian" for Meera. ElevenLabs labelled the cloned Meera's own accent American, so never leave her on "Voice's own".
