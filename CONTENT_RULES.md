@@ -2,7 +2,7 @@
 
 Read this file at the start of every draft and revise run, for Instagram and Google. These rules come from Rajat's own feedback, and they sit on top of each skill's brand canon. When a skill default conflicts with this file, this file wins. Add new rules here whenever Rajat rejects or reworks something, quoting his words, so the same rework never happens twice.
 
-Last updated: 20 Dec 2026.
+Last updated: 2 Jan 2027.
 
 ## 1. Every post ends on hope
 Every post and video, whatever the theme, must leave her feeling good, or hopeful that talking to Charu will help.
@@ -333,3 +333,18 @@ Shown a before and after of the 2 AM window still, with the recommendation to ma
 - Never touch the Flow mark; the script stops if its pixels change.
 - It works on a still. On a talking clip, mask anyone who crosses the window frame by frame, or use the look only on shots where nobody does.
 - Approved by Rajat, not yet proven by the account's numbers.
+
+## 26. Golden hour, an option for late-afternoon scenes (Rajat, 2 Jan 2027)
+Shown one bedroom still in three lights (original daylight, golden hour with a warm wall, golden hour with a grey-olive wall), with the recommendation to use the warm wall, he said "Yes" to this rule.
+- An option for a whole late-afternoon scene in new Tara reels, usually the hopeful last one. Normal daylight stays the default. Night scenes follow section 25. Reels already approved or scheduled do not change.
+- Light the whole scene this way. Do not switch from daylight to golden hour inside one scene: in the test Tara's emerald kurta drifted towards leaf green and her black hair towards brown, so the cut can look like a change of clothes.
+- Low warm sun from a window out of frame on one side, across Tara's face, with a soft shadow on her far cheek. Every face stays readable. The wall is a darker, muted terracotta-beige. Not grey-olive: it made the scene heavier (section 1).
+- No lens flare, glow, sparkle, haze or light beams (section 5).
+- Relight an existing still with a Flow edit, so faces, poses and framing hold. Ask for black hair and a deep emerald kurta by name, then compare both with the original, because asking did not fully stop the drift.
+- Text: plain white on this wall measured 2.94:1, below the limits in section 4. Use dark text, cream bubbles or the kit's dark band.
+- Tested on stills only. Not checked on a talking clip, and not proven by the account's numbers.
+
+Flow edit prompt (the tested one, plus a line asking for the original colours):
+```
+Keep everything in this picture exactly the same: both women, their faces, expressions, poses, hands, clothes, all objects, the framing and the flat 2D gouache style. Change only the light. It is now late afternoon. Low warm golden sun comes from a window out of frame on the left and falls across the seated woman's face, neck and emerald kurta, with a soft shadow on her far cheek. Softer warm light reaches the standing woman's face, which stays clearly readable. Keep the original colours: both women's hair stays black with only a thin warm edge, the emerald kurta stays deep emerald green, the other kurta stays rust. The cream wall behind them becomes a darker, plain, muted terracotta-beige, with one soft-edged patch of window light low on the wall. Long soft shadows fall to the right. No lens flare, no glow, no sparkles, no haze, no light beams, no text, no new objects.
+```
