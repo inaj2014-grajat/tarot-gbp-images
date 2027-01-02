@@ -1,0 +1,16 @@
+# The heart parathas (talking reel, pictures ready, waiting for Rajat's yes to paid clips)
+
+**Planned date:** Wed 13 January 2027, 7:30 PM IST. **Theme:** Dil Ki Baat. **Target length:** 16.9 s. Not scheduled.
+**In one sentence:** Tara says he is just a friend, until he asks her to pack one extra for his girlfriend.
+
+| Shot | Time | Lines | Faces | Cut and sound |
+|---|---|---|---|---|
+| 1 | 0-2.6 s | Meera: Just a friend? (headline card, frame 1) / Tara: Obviously. | Meera teasing, never stern; Tara too innocent, small closed smile | Slow push towards the heart; kitchen room tone, lid scrape |
+| 2 | 2.6-6.0 s | Meera: Then why heart-shaped parathas? / Tara: That's how they turn out. | Tara breezy, bluffing, not worried; Meera holds back a laugh | 0.25 s dissolve, lid clink carries over; camera holds |
+| 3 | 6.0-10.0 s | Kabir (text): Pack one extra? / My girlfriend's joining. | Warm smile, then it falls. No tears | Buzz starts before the picture; music fades under line 2; no cut |
+| 4 | 10.0-13.9 s | Meera: Does he know how you feel? / Tara: ...I only found out now. | Meera kind and concerned; Tara surprised at herself | 0.45 s dissolve; a breath, then soft piano |
+| End | 13.9-16.9 s | Should you say something? / Ask Charu. / Send this to the friend who packs for two. | Tara thoughtful, hopeful; Meera warm | 0.4 s dissolve |
+
+Headline: Cormorant Garamond Bold on the big card (CONTENT_RULES.md section 20), 164 px, one line. `hfreel.py`'s "big" card still uses Inter Black, so the build needs this set.
+Pictures: Flow project "Tarot cast - style stills", item "Two women sharing parathas" (versions: heart opening, wide with two-burner stove and wide tiffin, phone sad, phone smile, close-up with hand on shoulder, end card, end card lean-in). 0 credits.
+Clips to buy: shots 1 (4 s), 2 (5 s) and 4 (5 s), about 42 credits at 3 a second. Shot 3 is free: the two phone stills line up, so her face changes in the edit.
