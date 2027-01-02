@@ -349,8 +349,19 @@ Flow edit prompt (the tested one, plus a line asking for the original colours):
 Keep everything in this picture exactly the same: both women, their faces, expressions, poses, hands, clothes, all objects, the framing and the flat 2D gouache style. Change only the light. It is now late afternoon. Low warm golden sun comes from a window out of frame on the left and falls across the seated woman's face, neck and emerald kurta, with a soft shadow on her far cheek. Softer warm light reaches the standing woman's face, which stays clearly readable. Keep the original colours: both women's hair stays black with only a thin warm edge, the emerald kurta stays deep emerald green, the other kurta stays rust. The cream wall behind them becomes a darker, plain, muted terracotta-beige, with one soft-edged patch of window light low on the wall. Long soft shadows fall to the right. No lens flare, no glow, no sparkles, no haze, no light beams, no text, no new objects.
 ```
 
-## 26. One voice per character (Rajat, 2 Jan 2027)
-On the "1 AM cake" cut he said: "The accents and voices changed". Cause: every clip was made from a still in Flow's Animate panel with no voice reference, so Flow invented new voices for each clip. A speaker comparison of the 13, 18 and 20 January clips found Meera no more like herself from clip to clip than she is like Tara.
-- Before showing a talking reel, compare each character's voice across its clips, and with the last reel, not only the words. Measured likeness on short lines is a rough guide; his ear decides.
-- Flow's help says a voice reference keeps a voice across clips, but only in Ingredients mode, not from a start frame. Not tested here.
-- The fix (one fixed voice each for Tara and Meera) is waiting for Rajat's choice. Until then, do not present a new talking reel as finished.
+## 27. One voice per character (Rajat, 2 Jan 2027)
+On the "1 AM cake" cut he said: "The accents and voices changed", then "I think we already had voices finalized in ElevenLabs" and "Check the skills and memory. This should not be happening". Cause: every clip used the voice Flow invented for it. The saved ElevenLabs voices were written down only in the ApartmentIQ rules, so Tarot reels never used them.
+- Flow's own voice is never the final voice. Flow gives the acting and the lip timing. Each spoken line then goes through ElevenLabs Voice Changer into that character's saved voice ("My voices"), before mixing.
+- **Cast voices (My voices read 2 Jan 2027, 31 voices):**
+
+| Character | Saved voice | Status |
+|---|---|---|
+| Meera, the flatmate | "Meera" | Approved by Rajat for ApartmentIQ, 9 Dec 2026. Use on Tarot waits for his yes |
+| Tara | none saved | Rajat must hear and pick one |
+| Anyone else who speaks | none for Tarot | Rajat must hear and pick one |
+
+- Use a voice only after Rajat has heard and approved it for that character. No approved voice: stop and ask. Never substitute one.
+- Before any Voice Changer run, check that the ElevenLabs plan is paid and active (Starter on 2 Jan 2027, renews 9 January). Never pay or subscribe. Audio made on the Free plan has no commercial licence.
+- Convert each line separately when two people speak in one clip. Then check the words by speech-to-text in each clip and again in the final mix, and check that the timing still fits the lips.
+- Before showing a reel, compare each character's voice across its clips and with the last reel. Measured likeness on short lines is a rough guide; his ear decides.
+- Until Tara and Meera both have a confirmed voice, do not present a talking reel as finished.
