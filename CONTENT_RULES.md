@@ -356,12 +356,13 @@ On the "1 AM cake" cut he said: "The accents and voices changed", then "I think 
 
 | Character | Saved voice | Status |
 |---|---|---|
-| Meera, the flatmate | "Meera" | Approved by Rajat for ApartmentIQ, 9 Dec 2026. Use on Tarot waits for his yes |
-| Tara | none saved | Rajat must hear and pick one |
+| Meera, the flatmate | "Meera" (the ApartmentIQ voice) or "Tarot Meera" (cloned from the 18 Jan reel, 2 Jan 2027) | Waiting: Rajat is comparing both on the 18 Jan reel |
+| Tara | "Tarot Tara" (cloned from the 18 Jan reel at his request, 2 Jan 2027) | Saved. Waiting for him to hear it on the 18 Jan reel |
 | Anyone else who speaks | none for Tarot | Rajat must hear and pick one |
 
 - Use a voice only after Rajat has heard and approved it for that character. No approved voice: stop and ask. Never substitute one.
 - Before any Voice Changer run, check that the ElevenLabs plan is paid and active (Starter on 2 Jan 2027, renews 9 January). Never pay or subscribe. Audio made on the Free plan has no commercial licence.
-- Convert each line separately when two people speak in one clip. Then check the words by speech-to-text in each clip and again in the final mix, and check that the timing still fits the lips.
+- Settings used on the 18 Jan test: Voice Changer v2, Cadence 0 and Melody 0 (keeps lip timing; lines came back 20 to 30 ms late, so shift them 25 ms earlier), accent strength 100: "Voice's own" for Tara, "Indian" for Meera. ElevenLabs labelled the cloned Meera's own accent American, so never leave her on "Voice's own".
+- Put one character's lines in one file, with silence between them, and convert that. Never convert two people in one pass. Then check the words by speech-to-text in each clip and again in the final mix, and check that the timing still fits the lips.
 - Before showing a reel, compare each character's voice across its clips and with the last reel. Measured likeness on short lines is a rough guide; his ear decides.
 - Until Tara and Meera both have a confirmed voice, do not present a talking reel as finished.
