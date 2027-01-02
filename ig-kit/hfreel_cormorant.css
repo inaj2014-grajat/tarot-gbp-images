@@ -7,3 +7,6 @@
 .head{top:362px;line-height:1.02}
 .h{top:424px;font-size:172px;line-height:1.15}
 .q,.s,.say,.cta,.esay,.msg .from,.msg .mt{font-family:TiroHi,LatoText}
+/* "serif": true on a "big" card = headline in Cormorant Garamond Bold (Rajat, 2 Jan 2027: "Remember the font rules") */
+.msg.big.serif{padding:10px 20px 26px} .msg.big.serif .mt{font-family:TiroHi,CormorantHead;letter-spacing:-2px;line-height:.86;white-space:nowrap}
+.then{position:relative;height:1.24em} .then span{position:absolute;left:0;top:0;white-space:nowrap}

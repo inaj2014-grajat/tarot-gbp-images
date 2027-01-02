@@ -1,0 +1,38 @@
+{
+ "format": "reel",
+ "series": "tara",
+ "ai_generated": true,
+ "slides": [
+  {
+   "type": "hook",
+   "head": "Just a friend?"
+  },
+  {
+   "type": "card",
+   "head": "",
+   "say": [
+    {
+     "text": "Then why heart-shaped parathas?"
+    },
+    {
+     "text": "That’s how they turn out."
+    },
+    {
+     "text": "Pack one extra? My girlfriend’s joining."
+    },
+    {
+     "text": "Does he know how you feel?"
+    },
+    {
+     "text": "…I only found out now."
+    }
+   ]
+  },
+  {
+   "type": "message",
+   "msg_label": "Should you say something?",
+   "quote": "Ask Charu.",
+   "cta": "Call or WhatsApp 99108 40042"
+  }
+ ]
+}

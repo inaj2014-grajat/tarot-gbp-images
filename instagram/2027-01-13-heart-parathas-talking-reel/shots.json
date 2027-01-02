@@ -1,0 +1,218 @@
+{
+ "soft_cuts": true,
+ "hard_cuts": true,
+ "css": ".ph{top:96px;height:1936px}.eg{background:linear-gradient(to bottom,#0d0a08 0%,#0d0a08 30%,rgba(13,10,8,.9) 40%,rgba(13,10,8,.35) 46%,rgba(13,10,8,0) 51%)}.esay{font-size:42px;left:66px}",
+ "shots": [
+  {
+   "img": "still-joke.jpg",
+   "life": "t-joke.mp4",
+   "dur": 2.85,
+   "say": [
+    {
+     "text": "Just a **friend?**",
+     "at": 0,
+     "px": 153,
+     "w": 886,
+     "big": true,
+     "serif": true,
+     "msg": "Meera",
+     "box": [
+      540,
+      362
+     ],
+     "tip": [
+      720,
+      960
+     ],
+     "who": "Meera",
+     "to": "Tara",
+     "shown_by": "she leans on Tara’s shoulder, eyes on Tara, mouth moving, one eyebrow up over the heart paratha",
+     "feeling": "teasing"
+    },
+    {
+     "text": "Obviously.",
+     "at": 1.42,
+     "px": 54,
+     "box": [
+      262,
+      1190
+     ],
+     "tip": [
+      400,
+      985
+     ],
+     "words": [
+      1.47
+     ],
+     "who": "Tara",
+     "to": "Meera",
+     "shown_by": "her eyes go to Meera, mouth moving",
+     "feeling": "too innocent, nervous smile"
+    }
+   ]
+  },
+  {
+   "img": "still-bluff.jpg",
+   "life": "t-bluff.mp4",
+   "dur": 4.0,
+   "say": [
+    {
+     "text": "Then why heart-\nshaped parathas?",
+     "at": 0.14,
+     "px": 54,
+     "box": [
+      700,
+      468
+     ],
+     "tip": [
+      722,
+      930
+     ],
+     "words": [
+      0.18,
+      0.43,
+      0.69,
+      0.99,
+      1.27
+     ],
+     "who": "Meera",
+     "to": "Tara",
+     "shown_by": "she looks at Tara and the tiffin in Tara’s arms",
+     "feeling": "holding back a laugh"
+    },
+    {
+     "text": "That’s how\nthey turn out.",
+     "at": 2.34,
+     "px": 54,
+     "box": [
+      325,
+      664
+     ],
+     "tip": [
+      408,
+      925
+     ],
+     "words": [
+      2.4,
+      2.69,
+      2.85,
+      2.98,
+      3.21
+     ],
+     "who": "Tara",
+     "to": "Meera",
+     "shown_by": "chin up, looking at Meera, hugging the closed tiffin",
+     "feeling": "breezy bluff"
+    }
+   ]
+  },
+  {
+   "img": "still-phone.jpg",
+   "life": "t-phone.mp4",
+   "dur": 3.25,
+   "say": [
+    {
+     "text": "Pack one extra?",
+     "at": 0.12,
+     "px": 56,
+     "msg": "Kabir",
+     "box": [
+      540,
+      490
+     ],
+     "tip": [
+      540,
+      900
+     ],
+     "then": {
+      "text": "My girlfriend’s joining.",
+      "dots": 0.55,
+      "at": 1.2
+     },
+     "who": "Kabir",
+     "to": "Tara",
+     "shown_by": "the phone in her hand, her eyes on it",
+     "feeling": "text only; her smile falls"
+    }
+   ]
+  },
+  {
+   "img": "still-truth.jpg",
+   "life": "t-truth.mp4",
+   "dur": 4.05,
+   "say": [
+    {
+     "text": "Does he know\nhow you feel?",
+     "at": 0.17,
+     "px": 54,
+     "box": [
+      778,
+      458
+     ],
+     "tip": [
+      780,
+      1100
+     ],
+     "words": [
+      0.21,
+      0.41,
+      0.55,
+      0.75,
+      0.9,
+      1.06
+     ],
+     "who": "Meera",
+     "to": "Tara",
+     "shown_by": "her hand on Tara’s shoulder, looking at her",
+     "feeling": "kind, concerned"
+    },
+    {
+     "text": "…I only found\nout now.",
+     "at": 2.58,
+     "px": 54,
+     "box": [
+      298,
+      600
+     ],
+     "tip": [
+      360,
+      1110
+     ],
+     "words": [
+      2.63,
+      2.76,
+      3.01,
+      3.31,
+      3.49
+     ],
+     "who": "Tara",
+     "to": "Meera",
+     "shown_by": "phone against her chest, mouth moving",
+     "feeling": "surprised at herself"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "base": "end-base.png",
+  "lean": "end-lean.png",
+  "photo": "end-photo.png",
+  "photo_lean": "end-photo-lean.png",
+  "dur": 2.9,
+  "lean_at": 0.75,
+  "lean_from": "left",
+  "pop_at": 1.1,
+  "tip": [
+   300,
+   1032
+  ],
+  "question": "Should you say something?",
+  "share": [
+   "Send this to the friend",
+   "who packs for two."
+  ],
+  "bubble_top": 838,
+  "from": "end-from.png",
+  "who_mask": "who-mask.png"
+ }
+}

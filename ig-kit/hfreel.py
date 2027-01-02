@@ -118,9 +118,13 @@ for i, s in enumerate(spec["shots"]):
     bubs = ""
     for j, b in enumerate(s.get("say", [])):
         bid = f"{sid}b{j}"
+        then = f'<div class="then"><span id="{bid}d">•&#8202;•&#8202;•</span><span id="{bid}t">{esc(b["then"]["text"])}</span></div>' if b.get("then") else ""
         if b.get("msg"):  # a text message on her phone, not speech: dark card, sender label, no tail
-            bubs += (f'<div class="bw" id="{bid}" data-tx="{b["tip"][0]}" data-ty="{b["tip"][1]}"><div class="msg{" big" if b.get("big") else ""}" style="left:{b["box"][0]}px;top:{b["box"][1]}px;width:{b.get("w", 800)}px">'
-                     f'<div class="from">{esc(b["msg"])}</div><div class="mt" style="font-size:{b.get("px", 56)}px">{md(b["text"]) if b.get("big") else esc(b["text"])}</div></div></div>')
+            bubs += (f'<div class="bw" id="{bid}" data-tx="{b["tip"][0]}" data-ty="{b["tip"][1]}"><div class="msg{" big" if b.get("big") else ""}{" serif" if b.get("serif") else ""}" style="left:{b["box"][0]}px;top:{b["box"][1]}px;width:{b.get("w", 800)}px">'
+                     f'<div class="from">{esc(b["msg"])}</div><div class="mt" style="font-size:{b.get("px", 56)}px">{md(b["text"]) if b.get("big") else esc(b["text"])}{then}</div></div></div>')
+            if b.get("then"):  # a second message lands on the same card after typing dots (13 Jan 2027, "The heart parathas")
+                th = b["then"]; js.append(f"gsap.set('#{bid}t',{{opacity:0}});tl.fromTo('#{bid}d',{{opacity:0}},{{opacity:.75,duration:0.12,yoyo:true,repeat:{max(1, int((th['at'] - th['dots']) / .24) | 1)},ease:'sine.inOut'}},{round(T + th['dots'], 3)});")
+                js.append(f"tl.set('#{bid}d',{{opacity:0}},{round(T + th['at'], 3)});tl.fromTo('#{bid}t',{{opacity:0,y:22}},{{opacity:1,y:0,duration:0.2,ease:'power3.out'}},{round(T + th['at'], 3)});")
             if b.get("big") and b["at"] <= 0:  # headline card: readable on frame 1, lands with a small punch
                 js.append(f"tl.fromTo('#{bid} .msg',{{xPercent:-50,yPercent:0,x:0,y:0,scale:1.07}},{{xPercent:-50,yPercent:0,x:0,y:0,scale:1,duration:0.2,ease:'power4.in'}},{T});"); continue
             if b["at"] <= 0:  # message already on screen on frame 1 (question hook, 29 Dec 2026); box y stays its top edge
@@ -176,6 +180,7 @@ for c in ([] if spec.get('hard_cuts') else cuts):
 
 CSS = (kit / "hfreel.css").read_text() + ((kit / "hfreel_talk.css").read_text() if spec.get("hard_cuts") else "")
 if FSET == "cormorant": CSS += (kit / "hfreel_cormorant.css").read_text()
+CSS += spec.get("css", "")
 page = f'''<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
 <script src="assets/gsap.min.js"></script><style>{CSS}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{TOT}" data-width="1080" data-height="1920">
