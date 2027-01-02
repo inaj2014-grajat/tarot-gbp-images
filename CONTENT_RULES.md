@@ -348,3 +348,9 @@ Flow edit prompt (the tested one, plus a line asking for the original colours):
 ```
 Keep everything in this picture exactly the same: both women, their faces, expressions, poses, hands, clothes, all objects, the framing and the flat 2D gouache style. Change only the light. It is now late afternoon. Low warm golden sun comes from a window out of frame on the left and falls across the seated woman's face, neck and emerald kurta, with a soft shadow on her far cheek. Softer warm light reaches the standing woman's face, which stays clearly readable. Keep the original colours: both women's hair stays black with only a thin warm edge, the emerald kurta stays deep emerald green, the other kurta stays rust. The cream wall behind them becomes a darker, plain, muted terracotta-beige, with one soft-edged patch of window light low on the wall. Long soft shadows fall to the right. No lens flare, no glow, no sparkles, no haze, no light beams, no text, no new objects.
 ```
+
+## 26. One voice per character (Rajat, 2 Jan 2027)
+On the "1 AM cake" cut he said: "The accents and voices changed". Cause: every clip was made from a still in Flow's Animate panel with no voice reference, so Flow invented new voices for each clip. A speaker comparison of the 13, 18 and 20 January clips found Meera no more like herself from clip to clip than she is like Tara.
+- Before showing a talking reel, compare each character's voice across its clips, and with the last reel, not only the words. Measured likeness on short lines is a rough guide; his ear decides.
+- Flow's help says a voice reference keeps a voice across clips, but only in Ingredients mode, not from a start frame. Not tested here.
+- The fix (one fixed voice each for Tara and Meera) is waiting for Rajat's choice. Until then, do not present a new talking reel as finished.
